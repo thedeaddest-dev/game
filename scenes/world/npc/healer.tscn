@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://bshkebifl21cv"]
+
+[ext_resource type="PackedScene" uid="uid://bx4taj8uus2ov" path="res://scenes/world/base_objects/base_npc.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://xnim0368om46" path="res://assets/scenes/world/npc/healer.png" id="2"]
+
+[node name="base_npc" instance=ExtResource("1")]
+display_text = "Miscrit Healer"
+npc_dialogue_name = "Miscrit Healer"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(8, -56)
+texture = ExtResource("2")
+
+[node name="target" parent="." index="2"]
+position = Vector2(-117, 68)

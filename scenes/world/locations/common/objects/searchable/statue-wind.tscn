@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://dqxle76cchntq"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://dtm8crnuxryn" path="res://assets/scenes/world/locations/common/interiors/statue-wind.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(3, -78)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-49, -1, -34, -26, -31, -73, -52, -92, -20, -112, -23, -192, 31, -192, 27, -106, 52, -93, 36, -74, 38, -32, 56, -2, 2, 23)

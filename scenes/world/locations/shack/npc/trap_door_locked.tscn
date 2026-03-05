@@ -1,0 +1,32 @@
+[gd_scene load_steps=5 format=3 uid="uid://cegntgj1drt3e"]
+
+[ext_resource type="PackedScene" uid="uid://bx4taj8uus2ov" path="res://scenes/world/base_objects/base_npc.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://tlemjvqx0q0n" path="res://assets/scenes/world/locations/shack/buildings/trap_door.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://ch5uogl6rsj31" path="res://assets/common/Radial Gradient.png" id="3"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_ba3rp"]
+blend_mode = 1
+
+[node name="trap_door_locked" instance=ExtResource("1")]
+hover_text = "Basement Door"
+display_text = "Basement Door"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-17, -10)
+texture = ExtResource("2")
+
+[node name="polygon" parent="." index="1"]
+offset_left = -132.0
+offset_top = -87.0
+offset_right = 119.0
+offset_bottom = 54.0
+
+[node name="target" parent="." index="2"]
+position = Vector2(-106, 60)
+
+[node name="glow" type="Sprite2D" parent="." index="3"]
+self_modulate = Color(0.470588, 0.560784, 0.262745, 0.243137)
+material = SubResource("CanvasItemMaterial_ba3rp")
+position = Vector2(0.999998, -11)
+scale = Vector2(18.8475, 12.8693)
+texture = ExtResource("3")

@@ -1,0 +1,531 @@
+[gd_scene load_steps=30 format=3 uid="uid://bco21sg6mklv7"]
+
+[ext_resource type="Script" uid="uid://oyk801xlah2e" path="res://scenes/filters/filters.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://khe5t65bvedc" path="res://assets/scenes/filters/FilterFrame.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://c004polniurau" path="res://assets/scenes/filters/shadow.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://d0pj7a2ldwul3" path="res://assets/scenes/common/ButtonBGDarkGreen.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://ddy4mihqk2vow" path="res://assets/scenes/common/TextField.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://b8olimsvb66cd" path="res://assets/scenes/filters/SearchIcon.png" id="6"]
+[ext_resource type="FontFile" uid="uid://bhv8fefp3sdev" path="res://assets/fonts/1_BorisBlackBloxxFont_BorisBlackBloxx.ttf" id="7"]
+[ext_resource type="Texture2D" uid="uid://bqsedird07f72" path="res://assets/scenes/login/line2.png" id="8"]
+[ext_resource type="PackedScene" uid="uid://0uk4cfy8aphq" path="res://scenes/common_ui/element_icon.tscn" id="9"]
+[ext_resource type="Texture2D" uid="uid://bnkuhsl8jsady" path="res://assets/scenes/common/elements/large/fire.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://ckojgj6a152yg" path="res://assets/scenes/common/elements/large/water.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://bb6proejlc7nu" path="res://assets/scenes/common/elements/large/nature.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://bv3hu071cydju" path="res://assets/scenes/common/elements/large/wind.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://nnkgvmg8b356" path="res://assets/scenes/common/elements/large/earth.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://brmv3j1pmhqfn" path="res://assets/scenes/common/elements/large/lightning.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://dsjlvyqhcfbh1" path="res://assets/scenes/common/elements/large/waterearth.png" id="16"]
+[ext_resource type="PackedScene" uid="uid://b68tvbhiiksoj" path="res://scenes/common_ui/buttons/gray.tscn" id="17"]
+[ext_resource type="Texture2D" uid="uid://7jw6j13ba0hq" path="res://assets/scenes/filters/CheckboxChecked.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://nbc56nu5r0vs" path="res://assets/scenes/filters/Checkbox.png" id="19"]
+[ext_resource type="PackedScene" uid="uid://bf37hewqfeg27" path="res://scenes/filters/filter_choice.tscn" id="20"]
+[ext_resource type="PackedScene" uid="uid://bd6i2sh1lgewl" path="res://scenes/filters/relic_filter.tscn" id="21"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2pa3w"]
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_hfcv3"]
+content_margin_left = 10.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ib58u"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_y1wb3"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_y2py1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yky7l"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ldbdc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7ge8v"]
+
+[node name="Filters" type="Control"]
+custom_minimum_size = Vector2(220, 590)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 220.0
+offset_bottom = 590.0
+script = ExtResource("1")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 7.0
+offset_top = -34.0
+offset_right = -7.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("3")
+stretch_mode = 2
+
+[node name="title" type="NinePatchRect" parent="NinePatchRect"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 4.0
+offset_top = -34.0
+offset_right = 174.0
+offset_bottom = 26.0
+texture = ExtResource("4")
+patch_margin_left = 6
+patch_margin_top = 7
+patch_margin_right = 6
+patch_margin_bottom = 7
+
+[node name="value" type="Label" parent="NinePatchRect/title"]
+layout_mode = 0
+offset_right = 170.0
+offset_bottom = 42.0
+theme_override_colors/font_outline_color = Color(0.188235, 0.262745, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 18
+text = "UFILTERS_HEADER"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 10.0
+offset_bottom = 109.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 3
+vertical_scroll_mode = 3
+
+[node name="content" type="Control" parent="ScrollContainer"]
+custom_minimum_size = Vector2(0, 575)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="search" type="NinePatchRect" parent="ScrollContainer/content"]
+custom_minimum_size = Vector2(190, 30)
+layout_mode = 0
+offset_left = 15.0
+offset_top = 11.0
+offset_right = 205.0
+offset_bottom = 43.0
+size_flags_horizontal = 4
+texture = ExtResource("5")
+patch_margin_left = 5
+patch_margin_top = 5
+patch_margin_right = 5
+patch_margin_bottom = 5
+
+[node name="icon" type="TextureRect" parent="ScrollContainer/content/search"]
+layout_mode = 1
+offset_left = 8.0
+offset_top = 7.0
+offset_right = 24.0
+offset_bottom = 23.0
+texture = ExtResource("6")
+stretch_mode = 2
+
+[node name="search_input" type="LineEdit" parent="ScrollContainer/content/search"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = 2.0
+offset_right = -6.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/caret_width = 2
+theme_override_fonts/font = ExtResource("7")
+theme_override_font_sizes/font_size = 12
+theme_override_styles/focus = SubResource("StyleBoxEmpty_2pa3w")
+theme_override_styles/normal = SubResource("StyleBoxLine_hfcv3")
+placeholder_text = "UFILTERS_SEARCH_MISCRITS"
+clear_button_enabled = true
+flat = true
+caret_blink = true
+
+[node name="line" type="TextureRect" parent="ScrollContainer/content"]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 49.0
+offset_right = 205.0
+offset_bottom = 54.0
+texture = ExtResource("8")
+expand_mode = 1
+
+[node name="elements" type="Control" parent="ScrollContainer/content"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(190, 88)
+anchors_preset = 0
+offset_left = 15.0
+offset_top = 57.0
+offset_right = 205.0
+offset_bottom = 145.0
+
+[node name="Fire" parent="ScrollContainer/content/elements" instance=ExtResource("9")]
+modulate = Color(0.8, 0.8, 0.8, 1)
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 0
+offset_left = 7.5
+offset_right = 47.5
+offset_bottom = 40.0
+mouse_default_cursor_shape = 2
+texture = ExtResource("10")
+expand_mode = 1
+border = false
+dim = true
+large = true
+
+[node name="Water" parent="ScrollContainer/content/elements" instance=ExtResource("9")]
+modulate = Color(0.8, 0.8, 0.8, 1)
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 0
+offset_left = 52.5
+offset_right = 92.5
+offset_bottom = 40.0
+mouse_default_cursor_shape = 2
+texture = ExtResource("11")
+expand_mode = 1
+element = "Water"
+border = false
+dim = true
+large = true
+
+[node name="Nature" parent="ScrollContainer/content/elements" instance=ExtResource("9")]
+modulate = Color(0.8, 0.8, 0.8, 1)
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 0
+offset_left = 97.5
+offset_right = 137.5
+offset_bottom = 40.0
+mouse_default_cursor_shape = 2
+texture = ExtResource("12")
+expand_mode = 1
+element = "Nature"
+border = false
+dim = true
+large = true
+
+[node name="Wind" parent="ScrollContainer/content/elements" instance=ExtResource("9")]
+modulate = Color(0.8, 0.8, 0.8, 1)
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 0
+offset_left = 142.5
+offset_right = 182.5
+offset_bottom = 40.0
+mouse_default_cursor_shape = 2
+texture = ExtResource("13")
+expand_mode = 1
+element = "Wind"
+border = false
+dim = true
+large = true
+
+[node name="Earth" parent="ScrollContainer/content/elements" instance=ExtResource("9")]
+modulate = Color(0.8, 0.8, 0.8, 1)
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 0
+offset_left = 26.0
+offset_top = 48.0
+offset_right = 66.0
+offset_bottom = 88.0
+mouse_default_cursor_shape = 2
+texture = ExtResource("14")
+expand_mode = 1
+element = "Earth"
+border = false
+dim = true
+large = true
+
+[node name="Lightning" parent="ScrollContainer/content/elements" instance=ExtResource("9")]
+modulate = Color(0.8, 0.8, 0.8, 1)
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 0
+offset_left = 72.0
+offset_top = 48.0
+offset_right = 112.0
+offset_bottom = 88.0
+mouse_default_cursor_shape = 2
+texture = ExtResource("15")
+expand_mode = 1
+element = "Lightning"
+border = false
+dim = true
+large = true
+
+[node name="Dual" parent="ScrollContainer/content/elements" instance=ExtResource("9")]
+modulate = Color(0.8, 0.8, 0.8, 1)
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 0
+offset_left = 118.0
+offset_top = 48.0
+offset_right = 158.0
+offset_bottom = 88.0
+mouse_default_cursor_shape = 2
+texture = ExtResource("16")
+expand_mode = 1
+element = "WaterEarth"
+border = false
+dim = true
+large = true
+
+[node name="reset_elements" parent="ScrollContainer/content" instance=ExtResource("17")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(190, 36)
+layout_mode = 0
+offset_left = 15.0
+offset_top = 153.0
+offset_right = 205.0
+offset_bottom = 189.0
+theme_override_colors/font_disabled_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_colors/font_hover_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_colors/font_focus_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_colors/font_pressed_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+text = "UFILTERS_DESELECT_ALL"
+text_overrun_behavior = 1
+
+[node name="line2" type="TextureRect" parent="ScrollContainer/content"]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 196.0
+offset_right = 205.0
+offset_bottom = 201.0
+texture = ExtResource("8")
+expand_mode = 1
+
+[node name="rarity" type="GridContainer" parent="ScrollContainer/content"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 15.0
+offset_top = 207.0
+offset_right = 205.0
+offset_bottom = 320.0
+columns = 2
+
+[node name="None" parent="ScrollContainer/content/rarity" instance=ExtResource("17")]
+custom_minimum_size = Vector2(93, 35)
+layout_mode = 2
+theme_override_colors/font_disabled_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_colors/font_hover_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_colors/font_focus_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_colors/font_pressed_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 12
+text = "UFILTERS_SELECT_NONE"
+text_overrun_behavior = 1
+
+[node name="Common" parent="ScrollContainer/content/rarity" instance=ExtResource("17")]
+custom_minimum_size = Vector2(93, 35)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 8
+text = "CRCOMMON"
+text_overrun_behavior = 1
+
+[node name="Rare" parent="ScrollContainer/content/rarity" instance=ExtResource("17")]
+custom_minimum_size = Vector2(93, 35)
+layout_mode = 2
+theme_override_colors/font_disabled_color = Color(0.2, 0.4, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.2, 0.4, 1, 1)
+theme_override_colors/font_hover_color = Color(0.2, 0.4, 1, 1)
+theme_override_colors/font_outline_color = Color(0.172549, 0.2, 0.258824, 1)
+theme_override_colors/font_color = Color(0.2, 0.4, 1, 1)
+theme_override_colors/font_focus_color = Color(0.2, 0.4, 1, 1)
+theme_override_colors/font_pressed_color = Color(0.2, 0.4, 1, 1)
+theme_override_constants/outline_size = 8
+text = "CRRARE"
+text_overrun_behavior = 1
+
+[node name="Epic" parent="ScrollContainer/content/rarity" instance=ExtResource("17")]
+custom_minimum_size = Vector2(93, 35)
+layout_mode = 2
+theme_override_colors/font_disabled_color = Color(0.00784314, 0.788235, 0.0117647, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.00784314, 0.788235, 0.0117647, 1)
+theme_override_colors/font_hover_color = Color(0.00784314, 0.788235, 0.0117647, 1)
+theme_override_colors/font_outline_color = Color(0.172549, 0.2, 0.258824, 1)
+theme_override_colors/font_color = Color(0.00784314, 0.788235, 0.0117647, 1)
+theme_override_colors/font_focus_color = Color(0.00784314, 0.788235, 0.0117647, 1)
+theme_override_colors/font_pressed_color = Color(0.00784314, 0.788235, 0.0117647, 1)
+theme_override_constants/outline_size = 8
+text = "CREPIC"
+text_overrun_behavior = 1
+
+[node name="Exotic" parent="ScrollContainer/content/rarity" instance=ExtResource("17")]
+custom_minimum_size = Vector2(93, 35)
+layout_mode = 2
+theme_override_colors/font_disabled_color = Color(0.752941, 0.0196078, 0.764706, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.752941, 0.0196078, 0.764706, 1)
+theme_override_colors/font_hover_color = Color(0.752941, 0.0196078, 0.764706, 1)
+theme_override_colors/font_outline_color = Color(0.172549, 0.2, 0.258824, 1)
+theme_override_colors/font_color = Color(0.752941, 0.0196078, 0.764706, 1)
+theme_override_colors/font_focus_color = Color(0.752941, 0.0196078, 0.764706, 1)
+theme_override_colors/font_pressed_color = Color(0.752941, 0.0196078, 0.764706, 1)
+theme_override_constants/outline_size = 8
+text = "CREXOTIC"
+text_overrun_behavior = 1
+
+[node name="Legendary" parent="ScrollContainer/content/rarity" instance=ExtResource("17")]
+custom_minimum_size = Vector2(93, 35)
+layout_mode = 2
+theme_override_colors/font_disabled_color = Color(1, 0.6, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 0.6, 0, 1)
+theme_override_colors/font_hover_color = Color(1, 0.6, 0, 1)
+theme_override_colors/font_outline_color = Color(0.172549, 0.2, 0.258824, 1)
+theme_override_colors/font_color = Color(1, 0.6, 0, 1)
+theme_override_colors/font_focus_color = Color(1, 0.6, 0, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.6, 0, 1)
+theme_override_constants/outline_size = 8
+text = "CRLEGENDARY"
+text_overrun_behavior = 1
+
+[node name="line3" type="TextureRect" parent="ScrollContainer/content"]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 332.0
+offset_right = 205.0
+offset_bottom = 337.0
+texture = ExtResource("8")
+expand_mode = 1
+
+[node name="favorites" type="HBoxContainer" parent="ScrollContainer/content"]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 338.0
+offset_right = 151.0
+offset_bottom = 369.0
+
+[node name="favorite" type="CheckBox" parent="ScrollContainer/content/favorites"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+mouse_default_cursor_shape = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ib58u")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_y1wb3")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_y2py1")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_yky7l")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ldbdc")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_7ge8v")
+theme_override_icons/checked = ExtResource("18")
+theme_override_icons/unchecked = ExtResource("19")
+
+[node name="type" type="Label" parent="ScrollContainer/content/favorites"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Favorites"
+
+[node name="choices" type="VBoxContainer" parent="ScrollContainer/content"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 15.0
+offset_top = 367.0
+offset_right = 205.0
+offset_bottom = 491.0
+theme_override_constants/separation = 0
+
+[node name="FilterChoice" parent="ScrollContainer/content/choices" instance=ExtResource("20")]
+layout_mode = 2
+type = "Speed"
+val = "Red"
+
+[node name="FilterChoice2" parent="ScrollContainer/content/choices" instance=ExtResource("20")]
+layout_mode = 2
+type = "Speed"
+val = "Green"
+
+[node name="FilterChoice3" parent="ScrollContainer/content/choices" instance=ExtResource("20")]
+layout_mode = 2
+type = "Rating"
+val = "S+"
+
+[node name="FilterChoice4" parent="ScrollContainer/content/choices" instance=ExtResource("20")]
+layout_mode = 2
+type = "Rating"
+val = "B+"
+
+[node name="line4" type="TextureRect" parent="ScrollContainer/content"]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 491.0
+offset_right = 205.0
+offset_bottom = 496.0
+texture = ExtResource("8")
+expand_mode = 1
+
+[node name="relics_count" type="Label" parent="ScrollContainer/content"]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 501.0
+offset_right = 185.0
+offset_bottom = 521.0
+theme_override_colors/font_color = Color(0.709804, 0.788235, 0.894118, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 14
+text = "UFILTERS_RELIC_COUNT"
+vertical_alignment = 2
+text_overrun_behavior = 1
+
+[node name="relics" parent="ScrollContainer/content" instance=ExtResource("21")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 15.0
+offset_top = 530.0
+offset_right = 207.0
+offset_bottom = 562.0
+
+[node name="reset" parent="." instance=ExtResource("17")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -109.0
+offset_top = 5.0
+offset_right = 109.0
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_disabled_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_colors/font_hover_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_colors/font_focus_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_colors/font_pressed_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+text = "UFILTERS_RESET_FILTERS"
+text_overrun_behavior = 1
+
+[connection signal="text_changed" from="ScrollContainer/content/search/search_input" to="." method="_on_search_input_text_changed"]
+[connection signal="pressed" from="ScrollContainer/content/reset_elements" to="." method="_on_reset_elements_pressed"]
+[connection signal="pressed" from="ScrollContainer/content/rarity/None" to="." method="_on_rarity_none_pressed"]
+[connection signal="toggled" from="ScrollContainer/content/favorites/favorite" to="." method="_on_favorite_toggled"]
+[connection signal="on_toggle" from="ScrollContainer/content/choices/FilterChoice" to="." method="_on_filter_choice_on_toggle"]
+[connection signal="on_toggle" from="ScrollContainer/content/choices/FilterChoice2" to="." method="_on_filter_choice_on_toggle"]
+[connection signal="on_toggle" from="ScrollContainer/content/choices/FilterChoice3" to="." method="_on_filter_choice_on_toggle"]
+[connection signal="on_toggle" from="ScrollContainer/content/choices/FilterChoice4" to="." method="_on_filter_choice_on_toggle"]
+[connection signal="pressed" from="reset" to="." method="reset_all"]

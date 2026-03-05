@@ -1,0 +1,192 @@
+[gd_scene load_steps=15 format=3 uid="uid://c7e83rwalvrfr"]
+
+[ext_resource type="Texture2D" uid="uid://brg1nywngu07c" path="res://assets/scenes/common/ButtonBGLightBlue.png" id="1"]
+[ext_resource type="Script" uid="uid://dd4vd6px62ne1" path="res://scenes/collections/collection_card.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://cyra5ffhk7tcf" path="res://scenes/common_ui/buttons/miscrit_button.tscn" id="3"]
+[ext_resource type="Script" uid="uid://baffx0iqnp4pl" path="res://singletons/autosizer.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://byuxvb8k8mwrq" path="res://assets/scenes/common/currency_platinum.png" id="5"]
+[ext_resource type="Script" uid="uid://ddg051ir4e0ba" path="res://scenes/common_ui/buttons/default_button.gd" id="6"]
+[ext_resource type="Texture2D" uid="uid://c4c31s2xqrtia" path="res://assets/scenes/common/ButtonBGRed.png" id="7"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_63ds6"]
+bg_color = Color(0.370364, 0.370365, 0.370364, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ikdxa"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_h4pue"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_l0p0m"]
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_r58ty"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xo2jo"]
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pyrpb"]
+
+[node name="CollectionCard" type="NinePatchRect"]
+custom_minimum_size = Vector2(488, 60)
+offset_right = 488.0
+offset_bottom = 60.0
+mouse_filter = 1
+texture = ExtResource("1")
+patch_margin_left = 5
+patch_margin_top = 7
+patch_margin_right = 5
+patch_margin_bottom = 7
+script = ExtResource("2")
+
+[node name="miscrits" type="HBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 14.0
+offset_top = 8.0
+offset_right = 204.0
+offset_bottom = 50.0
+theme_override_constants/separation = 10
+
+[node name="MiscritButton" parent="miscrits" instance=ExtResource("3")]
+visible = false
+layout_mode = 2
+mouse_filter = 1
+rarity = true
+
+[node name="MiscritButton2" parent="miscrits" instance=ExtResource("3")]
+visible = false
+layout_mode = 2
+mouse_filter = 1
+rarity = true
+
+[node name="MiscritButton3" parent="miscrits" instance=ExtResource("3")]
+visible = false
+layout_mode = 2
+mouse_filter = 1
+rarity = true
+
+[node name="MiscritButton4" parent="miscrits" instance=ExtResource("3")]
+visible = false
+layout_mode = 2
+mouse_filter = 1
+rarity = true
+
+[node name="separator" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 213.0
+offset_top = 9.0
+offset_right = 215.0
+offset_bottom = 49.0
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_63ds6")
+
+[node name="name" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 223.0
+offset_top = 11.0
+offset_right = 386.0
+offset_bottom = 29.0
+mouse_filter = 1
+theme_override_font_sizes/font_size = 13
+text = "Parental Bond"
+horizontal_alignment = 1
+vertical_alignment = 2
+script = ExtResource("4")
+max_width = 163
+max_height = 18
+max_lines = 1
+metadata/_custom_type_script = "uid://baffx0iqnp4pl"
+
+[node name="reward" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 221.0
+offset_top = 31.0
+offset_right = 388.0
+offset_bottom = 49.0
+alignment = 1
+
+[node name="Label" type="Label" parent="reward"]
+layout_mode = 2
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 10
+text = "Reward:"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="reward"]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="amount" type="Label" parent="reward/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 1
+theme_override_font_sizes/font_size = 10
+text = "1"
+
+[node name="reward" type="TextureRect" parent="reward/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+texture = ExtResource("5")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="exchange" type="Button" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(90, 35)
+layout_mode = 0
+offset_left = 390.0
+offset_top = 12.0
+offset_right = 480.0
+offset_bottom = 47.0
+theme_override_colors/font_outline_color = Color(0.4, 0.0117647, 0.0117647, 1)
+theme_override_colors/font_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_font_sizes/font_size = 12
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ikdxa")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_h4pue")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_l0p0m")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_r58ty")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_xo2jo")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pyrpb")
+text = "Exchange"
+flat = true
+text_overrun_behavior = 1
+script = ExtResource("6")
+metadata/_custom_type_script = "uid://ddg051ir4e0ba"
+
+[node name="NinePatchRect" type="NinePatchRect" parent="exchange"]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("7")
+patch_margin_left = 8
+patch_margin_top = 6
+patch_margin_right = 8
+patch_margin_bottom = 6
+
+[node name="claimed" type="Label" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 396.0
+offset_top = 7.0
+offset_right = 474.0
+offset_bottom = 56.0
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.912516, 0.732071, 0, 1)
+theme_override_colors/font_outline_color = Color(0.504058, 0.248246, 2.40654e-07, 1)
+theme_override_constants/outline_size = 5
+text = "Claimed!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="exchange" to="." method="_on_exchange_pressed"]

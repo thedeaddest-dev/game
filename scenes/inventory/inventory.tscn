@@ -1,0 +1,317 @@
+[gd_scene load_steps=13 format=3 uid="uid://cutcx06rkyl2i"]
+
+[ext_resource type="Script" uid="uid://bkjdcsmymy5ox" path="res://scenes/inventory/inventory.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b0pbusw3hjdt2" path="res://assets/scenes/common/ButtonBGDarkLightBlue3Corner.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://d0pj7a2ldwul3" path="res://assets/scenes/common/ButtonBGDarkGreen.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://drhjoj51kpeqe" path="res://scenes/common_ui/buttons/close_button.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://chb2rgfp5s4mn" path="res://scenes/common_ui/currency_panel.tscn" id="5"]
+[ext_resource type="Texture2D" uid="uid://oafpmiwfu5o3" path="res://assets/scenes/common/currency_gold.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://byuxvb8k8mwrq" path="res://assets/scenes/common/currency_platinum.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://dnrxse03uttwj" path="res://assets/scenes/common/currency_gems.png" id="8"]
+[ext_resource type="PackedScene" uid="uid://ddqv0b4bjeb1r" path="res://scenes/inventory/inventory_tab.tscn" id="9"]
+[ext_resource type="Texture2D" uid="uid://bjv1kiu73ccmc" path="res://assets/scenes/common/taparrow_2.png" id="10"]
+[ext_resource type="Script" uid="uid://b2p5js1fxyhh4" path="res://scenes/common_ui/buttons/default_changer.gd" id="11"]
+[ext_resource type="Script" uid="uid://dcoqdsgcqobl6" path="res://addons/tattomoosa.spinner/spinner.gd" id="12"]
+
+[node name="Inventory" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.333333)
+
+[node name="popup" type="NinePatchRect" parent="bg"]
+unique_name_in_owner = true
+top_level = true
+custom_minimum_size = Vector2(735, 568)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -367.5
+offset_top = -284.0
+offset_right = 367.5
+offset_bottom = 284.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+patch_margin_left = 26
+patch_margin_top = 21
+patch_margin_right = 10
+patch_margin_bottom = 7
+
+[node name="title" type="NinePatchRect" parent="bg/popup"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 6.0
+offset_top = -34.0
+offset_right = 156.0
+offset_bottom = 29.0
+texture = ExtResource("3")
+patch_margin_left = 6
+patch_margin_top = 7
+patch_margin_right = 6
+patch_margin_bottom = 7
+
+[node name="title_text" type="Label" parent="bg/popup/title"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 147.0
+offset_bottom = 42.0
+theme_override_colors/font_outline_color = Color(0.188235, 0.262745, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 18
+text = "UINVENTORY_HEADER"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="close" parent="bg/popup" instance=ExtResource("4")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 708.5
+offset_top = -20.0
+offset_right = 755.5
+offset_bottom = 31.0
+
+[node name="currencies" type="HBoxContainer" parent="bg/popup"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 25.0
+offset_top = 15.0
+offset_right = 731.0
+offset_bottom = 44.0
+theme_override_constants/separation = 40
+alignment = 1
+
+[node name="gold" parent="bg/popup/currencies" instance=ExtResource("5")]
+layout_mode = 2
+icon = ExtResource("6")
+shop = true
+
+[node name="platinum" parent="bg/popup/currencies" instance=ExtResource("5")]
+layout_mode = 2
+icon = ExtResource("7")
+shop = true
+
+[node name="gems" parent="bg/popup/currencies" instance=ExtResource("5")]
+layout_mode = 2
+icon = ExtResource("8")
+shop = true
+
+[node name="tabs" type="Control" parent="bg/popup"]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_left = 14.0
+offset_top = 65.0
+offset_right = 54.0
+offset_bottom = 105.0
+
+[node name="relics" parent="bg/popup/tabs" instance=ExtResource("9")]
+layout_mode = 0
+theme_override_colors/font_disabled_color = Color(0.14902, 0.227451, 0.305882, 1)
+theme_override_colors/font_color = Color(0.14902, 0.227451, 0.305882, 1)
+disabled = true
+button_pressed = true
+text = "GRELICS"
+selected = true
+
+[node name="potions" parent="bg/popup/tabs" instance=ExtResource("9")]
+layout_mode = 0
+offset_left = 160.0
+offset_right = 310.0
+text = "GPOTIONS"
+
+[node name="packs" parent="bg/popup/tabs" instance=ExtResource("9")]
+layout_mode = 0
+offset_left = 320.0
+offset_right = 470.0
+text = "GPACKS"
+
+[node name="others" parent="bg/popup/tabs" instance=ExtResource("9")]
+layout_mode = 0
+offset_left = 480.0
+offset_right = 630.0
+text = "Others"
+
+[node name="container" type="MarginContainer" parent="bg/popup"]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 132.0
+offset_right = 722.0
+offset_bottom = 551.0
+
+[node name="items" type="GridContainer" parent="bg/popup/container"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 15
+theme_override_constants/v_separation = 60
+columns = 3
+
+[node name="left" type="TextureButton" parent="bg/popup"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -60.0
+offset_top = -54.0
+offset_right = -11.0
+offset_bottom = 54.0
+grow_vertical = 2
+texture_normal = ExtResource("10")
+flip_h = true
+script = ExtResource("11")
+metadata/_custom_type_script = "uid://b2p5js1fxyhh4"
+
+[node name="right" type="TextureButton" parent="bg/popup"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 11.0
+offset_top = -54.0
+offset_right = 60.0
+offset_bottom = 54.0
+grow_horizontal = 0
+grow_vertical = 2
+texture_normal = ExtResource("10")
+script = ExtResource("11")
+metadata/_custom_type_script = "uid://b2p5js1fxyhh4"
+
+[node name="progress" type="Control" parent="bg/popup"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Spinner" type="Range" parent="bg/popup/progress"]
+_import_path = NodePath("")
+unique_name_in_owner = false
+process_mode = 0
+process_priority = 0
+process_physics_priority = 0
+process_thread_group = 0
+physics_interpolation_mode = 2
+auto_translate_mode = 0
+editor_description = ""
+visible = true
+modulate = Color(1, 1, 1, 1)
+self_modulate = Color(1, 1, 1, 1)
+show_behind_parent = false
+top_level = false
+clip_children = 0
+light_mask = 1
+visibility_layer = 1
+z_index = 0
+z_as_relative = true
+y_sort_enabled = false
+texture_filter = 0
+texture_repeat = 0
+material = null
+use_parent_material = false
+clip_contents = true
+custom_minimum_size = Vector2(16, 16)
+layout_direction = 0
+layout_mode = 0
+anchors_preset = 0
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 40.0
+offset_bottom = 40.0
+grow_horizontal = 1
+grow_vertical = 1
+rotation = 0.0
+scale = Vector2(1, 1)
+pivot_offset = Vector2(0, 0)
+size_flags_horizontal = 1
+size_flags_vertical = 1
+size_flags_stretch_ratio = 1.0
+localize_numeral_system = true
+tooltip_text = ""
+tooltip_auto_translate_mode = 0
+focus_neighbor_left = NodePath("")
+focus_neighbor_top = NodePath("")
+focus_neighbor_right = NodePath("")
+focus_neighbor_bottom = NodePath("")
+focus_next = NodePath("")
+focus_previous = NodePath("")
+focus_mode = 0
+mouse_filter = 0
+mouse_force_pass_scroll_events = true
+mouse_default_cursor_shape = 0
+theme = null
+theme_type_variation = &""
+min_value = 0.0
+max_value = 100.0
+step = 1.0
+value = 0.0
+exp_edit = false
+rounded = false
+allow_greater = false
+allow_lesser = false
+script = ExtResource("12")
+color_progress = Color(0.14902, 0.227451, 0.305882, 1)
+color_background = Color(0, 0, 0, 0)
+metadata/_custom_type_script = "uid://dcoqdsgcqobl6"
+
+[node name="Label" type="Label" parent="bg/popup/progress"]
+layout_mode = 0
+offset_left = -27.0
+offset_top = 49.0
+offset_right = 75.0
+offset_bottom = 72.0
+theme_override_font_sizes/font_size = 20
+text = "GLOADING"
+text_overrun_behavior = 1
+
+[node name="none" type="Label" parent="bg/popup"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -9.0
+offset_right = 20.0
+offset_bottom = 9.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.505882, 0.607843, 0.694118, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 70
+text = "GNO_ITEMS"
+
+[connection signal="pressed" from="bg/popup/close" to="." method="_on_exit_pressed"]

@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://dh21nyaxxqyko"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://cbb74lemaoip4" path="res://assets/scenes/world/locations/gemma/objects/crystals5_foil.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(4, -7)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-11, -8, -17, -27, -10, -45, 0, -30, 6, -17, 6, -37, 24, -52, 27, -26, 16, -5, 21, 8, -18, 9)

@@ -1,0 +1,57 @@
+[gd_scene load_steps=8 format=3 uid="uid://b0tploe42y10d"]
+
+[ext_resource type="PackedScene" uid="uid://c5xreyuepkjrc" path="res://scenes/world/base_objects/base_building.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://bb5rfkv58dey4" path="res://assets/scenes/world/locations/vi_town/buildings/battle_arena.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://calqufjnwcsti" path="res://scenes/world/locations/vi_town/animated_arena_flags/flag_1.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://jc45ldm6r700" path="res://scenes/world/locations/vi_town/animated_arena_flags/flag_2_middle.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://cpnqg1u5mtde6" path="res://scenes/world/locations/vi_town/animated_arena_flags/flag_3_back.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://divhe5cjmfnx0" path="res://scenes/world/locations/vi_town/animated_arena_flags/flag_4_front.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://cmtr0k2pr3b84" path="res://scenes/world/locations/vi_town/animated_arena_flags/flag_4_very_back.tscn" id="7"]
+
+[node name="battle_arena" instance=ExtResource("1")]
+display_text = "Volcano Island Battle Arena"
+location = "vi_town"
+area = 2
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-2, -164)
+texture = ExtResource("2")
+
+[node name="AnimatedSpriteRandomized" parent="Sprite2D" index="0" instance=ExtResource("3")]
+position = Vector2(-252, 69)
+
+[node name="AnimatedSpriteRandomized2" parent="Sprite2D" index="1" instance=ExtResource("3")]
+position = Vector2(252, 65)
+flip_h = true
+
+[node name="AnimatedSpriteRandomized3" parent="Sprite2D" index="2" instance=ExtResource("4")]
+position = Vector2(-359, -75)
+
+[node name="AnimatedSpriteRandomized4" parent="Sprite2D" index="3" instance=ExtResource("4")]
+position = Vector2(373, -68)
+flip_h = true
+
+[node name="AnimatedSpriteRandomized5" parent="Sprite2D" index="4" instance=ExtResource("5")]
+show_behind_parent = true
+position = Vector2(-266, -258)
+
+[node name="AnimatedSpriteRandomized6" parent="Sprite2D" index="5" instance=ExtResource("5")]
+show_behind_parent = true
+position = Vector2(275, -257)
+flip_h = true
+
+[node name="AnimatedSpriteRandomized7" parent="Sprite2D" index="6" instance=ExtResource("6")]
+position = Vector2(11, 123)
+
+[node name="AnimatedSpriteRandomized8" parent="Sprite2D" index="7" instance=ExtResource("7")]
+show_behind_parent = true
+position = Vector2(15, -351)
+
+[node name="Marker2D" parent="." index="1"]
+position = Vector2(1, 172)
+
+[node name="capture_mouse" parent="." index="2"]
+offset_left = -283.0
+offset_top = -374.0
+offset_right = 286.0
+offset_bottom = 126.0

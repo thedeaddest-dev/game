@@ -1,0 +1,236 @@
+[gd_scene load_steps=18 format=3 uid="uid://dno4m0b0larv"]
+
+[ext_resource type="Texture2D" uid="uid://bdlcbinpnodvt" path="res://assets/scenes/common/ContentBGDark.png" id="1"]
+[ext_resource type="Script" uid="uid://bkoicychl1akd" path="res://scenes/train/stats_panel.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://frwa51qxeeh7" path="res://assets/scenes/common/arrow-one.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://bnoom8fns2xy5" path="res://assets/scenes/common/stats/hp.png" id="4"]
+[ext_resource type="PackedScene" uid="uid://wlja6x26uuhj" path="res://scenes/common_ui/stat_rating.tscn" id="5"]
+[ext_resource type="Texture2D" uid="uid://bi6mwwquigq3e" path="res://assets/scenes/common/stats/spd.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://diyckho07covr" path="res://assets/scenes/common/stats/ea.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://dke3g27ki8pkt" path="res://assets/scenes/common/stats/pa.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://caisabcsejygl" path="res://assets/scenes/common/stats/ed.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://djgalwnu7tmit" path="res://assets/scenes/common/stats/pd.png" id="10"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jbhhc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1vuw6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jq56w"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_uvjxl"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sk3wp"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_00uqo"]
+
+[sub_resource type="GDScript" id="GDScript_jbhhc"]
+script/source = "extends DefaultChanger
+"
+
+[node name="Stats" type="NinePatchRect"]
+offset_right = 84.0
+offset_bottom = 161.0
+mouse_filter = 1
+theme_type_variation = &"BlackPanel"
+texture = ExtResource("1")
+patch_margin_left = 5
+patch_margin_top = 4
+patch_margin_right = 5
+patch_margin_bottom = 4
+script = ExtResource("2")
+
+[node name="label" type="Button" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 1.0
+offset_top = -27.0
+offset_right = -19.0
+offset_bottom = -1.0
+grow_horizontal = 2
+mouse_filter = 1
+mouse_default_cursor_shape = 2
+theme_override_colors/font_disabled_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 15
+theme_override_styles/focus = SubResource("StyleBoxEmpty_jbhhc")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_1vuw6")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_jq56w")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_uvjxl")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_sk3wp")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_00uqo")
+text = "Stats"
+flat = true
+
+[node name="changer" type="TextureButton" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 63.0
+offset_top = -21.0
+offset_right = 78.0
+offset_bottom = -7.0
+texture_normal = ExtResource("3")
+ignore_texture_size = true
+stretch_mode = 5
+flip_h = true
+script = SubResource("GDScript_jbhhc")
+
+[node name="GridContainer" type="GridContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = 4.0
+offset_right = -2.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+theme_override_constants/h_separation = 4
+theme_override_constants/v_separation = 2
+columns = 3
+
+[node name="hp" type="TextureRect" parent="GridContainer"]
+layout_mode = 2
+texture = ExtResource("4")
+stretch_mode = 5
+
+[node name="hp_val" type="Label" parent="GridContainer"]
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 1
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 14
+text = "15"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="hp_rating" parent="GridContainer" instance=ExtResource("5")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+stretch_mode = 3
+
+[node name="spd" type="TextureRect" parent="GridContainer"]
+layout_mode = 2
+texture = ExtResource("6")
+
+[node name="spd_val" type="Label" parent="GridContainer"]
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 14
+text = "5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="spd_rating" parent="GridContainer" instance=ExtResource("5")]
+layout_mode = 2
+size_flags_horizontal = 4
+stretch_mode = 3
+
+[node name="ea" type="TextureRect" parent="GridContainer"]
+layout_mode = 2
+texture = ExtResource("7")
+
+[node name="ea_val" type="Label" parent="GridContainer"]
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 14
+text = "6"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ea_rating" parent="GridContainer" instance=ExtResource("5")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+stretch_mode = 3
+
+[node name="pa" type="TextureRect" parent="GridContainer"]
+layout_mode = 2
+texture = ExtResource("8")
+
+[node name="pa_val" type="Label" parent="GridContainer"]
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 14
+text = "7"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="pa_rating" parent="GridContainer" instance=ExtResource("5")]
+layout_mode = 2
+size_flags_horizontal = 4
+stretch_mode = 3
+
+[node name="ed" type="TextureRect" parent="GridContainer"]
+layout_mode = 2
+texture = ExtResource("9")
+
+[node name="ed_val" type="Label" parent="GridContainer"]
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 14
+text = "5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ed_rating" parent="GridContainer" instance=ExtResource("5")]
+layout_mode = 2
+size_flags_horizontal = 4
+stretch_mode = 3
+
+[node name="pd" type="TextureRect" parent="GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("10")
+stretch_mode = 2
+
+[node name="pd_val" type="Label" parent="GridContainer"]
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 14
+text = "2"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="pd_rating" parent="GridContainer" instance=ExtResource("5")]
+layout_mode = 2
+size_flags_horizontal = 4
+stretch_mode = 3
+
+[node name="StatsChanger" type="TextureButton" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[connection signal="mouse_entered" from="label" to="." method="_on_label_mouse_entered"]
+[connection signal="mouse_exited" from="label" to="." method="_on_label_mouse_exited"]
+[connection signal="pressed" from="label" to="." method="_on_changer_pressed"]
+[connection signal="mouse_entered" from="changer" to="." method="_on_label_mouse_entered"]
+[connection signal="mouse_exited" from="changer" to="." method="_on_label_mouse_exited"]
+[connection signal="pressed" from="changer" to="." method="_on_changer_pressed"]

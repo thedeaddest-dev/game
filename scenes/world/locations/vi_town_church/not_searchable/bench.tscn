@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://kjf1dhbovpew"]
+
+[ext_resource type="Texture2D" uid="uid://bikkice0ot3k5" path="res://assets/scenes/world/locations/common/interiors/vi_church_bench.png" id="1"]
+
+[node name="not_searchable" type="Sprite2D"]
+texture = ExtResource("1")
+offset = Vector2(0, -20)

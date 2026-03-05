@@ -1,0 +1,225 @@
+[gd_scene load_steps=9 format=3 uid="uid://fmvmg5a87t7g"]
+
+[ext_resource type="Script" uid="uid://dcb8esfh1aub4" path="res://scenes/common_ui/settings/profile_settings.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://mfjmrg6fspq4" path="res://assets/scenes/common/ContentBGDarker.png" id="2"]
+[ext_resource type="FontFile" uid="uid://bhv8fefp3sdev" path="res://assets/fonts/1_BorisBlackBloxxFont_BorisBlackBloxx.ttf" id="3"]
+[ext_resource type="Texture2D" uid="uid://c2lv1qv7kcr1b" path="res://assets/scenes/main_ui/siloption_2.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://d04qreyr4vrm1" path="res://assets/scenes/common/pencil.png" id="5"]
+[ext_resource type="Script" uid="uid://dcoqdsgcqobl6" path="res://addons/tattomoosa.spinner/spinner.gd" id="6"]
+[ext_resource type="PackedScene" uid="uid://biwfupci7ogut" path="res://scenes/common_ui/buttons/light_green.tscn" id="7"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sj130"]
+
+[node name="ProfileSettings" type="Control"]
+custom_minimum_size = Vector2(412, 0)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 485.0
+offset_bottom = 395.0
+script = ExtResource("1")
+
+[node name="display_name" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_top = 1.0
+offset_right = 618.0
+offset_bottom = 41.0
+theme_override_constants/separation = 40
+
+[node name="Label" type="Label" parent="display_name"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "USETTINGS_DISPLAY_NAME"
+
+[node name="content_input" type="NinePatchRect" parent="display_name"]
+custom_minimum_size = Vector2(300, 30)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("2")
+patch_margin_left = 2
+patch_margin_top = 4
+patch_margin_right = 2
+patch_margin_bottom = 5
+
+[node name="input" type="LineEdit" parent="display_name/content_input"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(312, 36)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -156.0
+offset_top = -18.0
+offset_right = 156.0
+offset_bottom = 18.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/focus = SubResource("StyleBoxEmpty_sj130")
+alignment = 1
+max_length = 30
+flat = true
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_top = 91.0
+offset_right = 301.0
+offset_bottom = 111.0
+theme_override_font_sizes/font_size = 16
+text = "USETTINGS_DISPLAY_PICTURE"
+
+[node name="pfp" type="TextureButton" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 0
+offset_left = 163.0
+offset_top = 85.0
+offset_right = 238.0
+offset_bottom = 160.0
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("4")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="hover" type="ColorRect" parent="pfp"]
+unique_name_in_owner = true
+visible = false
+self_modulate = Color(0.0923971, 0.0923971, 0.0923971, 0.764706)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="TextureRect2" type="TextureRect" parent="pfp/hover"]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -12.0
+offset_top = -12.0
+offset_right = 12.0
+offset_bottom = 12.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5")
+expand_mode = 1
+
+[node name="loading" type="Range" parent="pfp"]
+_import_path = NodePath("")
+unique_name_in_owner = true
+process_mode = 0
+process_priority = 0
+process_physics_priority = 0
+process_thread_group = 0
+physics_interpolation_mode = 2
+auto_translate_mode = 0
+editor_description = ""
+visible = false
+modulate = Color(1, 1, 1, 1)
+self_modulate = Color(1, 1, 1, 1)
+show_behind_parent = false
+top_level = false
+clip_children = 0
+light_mask = 1
+visibility_layer = 1
+z_index = 0
+z_as_relative = true
+y_sort_enabled = false
+texture_filter = 0
+texture_repeat = 0
+material = null
+use_parent_material = false
+clip_contents = true
+custom_minimum_size = Vector2(16, 16)
+layout_direction = 0
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -13.0
+offset_top = -14.0
+offset_right = 13.0
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 0.0
+scale = Vector2(1, 1)
+pivot_offset = Vector2(0, 0)
+size_flags_horizontal = 1
+size_flags_vertical = 1
+size_flags_stretch_ratio = 1.0
+localize_numeral_system = true
+tooltip_text = ""
+tooltip_auto_translate_mode = 0
+focus_neighbor_left = NodePath("")
+focus_neighbor_top = NodePath("")
+focus_neighbor_right = NodePath("")
+focus_neighbor_bottom = NodePath("")
+focus_next = NodePath("")
+focus_previous = NodePath("")
+focus_mode = 0
+mouse_filter = 0
+mouse_force_pass_scroll_events = true
+mouse_default_cursor_shape = 0
+theme = null
+theme_type_variation = &""
+min_value = 0.0
+max_value = 100.0
+step = 1.0
+value = 0.0
+exp_edit = false
+rounded = false
+allow_greater = false
+allow_lesser = false
+script = ExtResource("6")
+color_progress = Color(1, 1, 1, 1)
+metadata/_custom_type_script = "uid://dcoqdsgcqobl6"
+
+[node name="Label2" type="Label" parent="."]
+layout_mode = 0
+offset_left = 163.0
+offset_top = 170.0
+offset_right = 403.0
+offset_bottom = 205.0
+theme_override_colors/font_color = Color(0.254902, 0.309804, 0.384314, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 14
+text = "USETTINGS_DISPLAY_PICTURE_REQUIREMENTS"
+autowrap_mode = 2
+
+[node name="Label3" type="Label" parent="."]
+layout_mode = 0
+offset_left = 160.0
+offset_top = 43.0
+offset_right = 503.0
+offset_bottom = 78.0
+theme_override_colors/font_color = Color(0.254902, 0.309804, 0.384314, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 14
+text = "USETTINGS_DISPLAY_NAME_MESSAGE"
+autowrap_mode = 2
+
+[node name="save" parent="." instance=ExtResource("7")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 90.0
+offset_top = 240.0
+offset_right = 323.0
+offset_bottom = 276.0
+text = "USETTINGS_SAVE_PROFILE"
+
+[connection signal="text_changed" from="display_name/content_input/input" to="." method="_on_input_text_changed"]
+[connection signal="mouse_entered" from="pfp" to="." method="_on_pfp_mouse_entered"]
+[connection signal="mouse_exited" from="pfp" to="." method="_on_pfp_mouse_exited"]
+[connection signal="pressed" from="pfp" to="." method="_on_pfp_pressed"]
+[connection signal="pressed" from="save" to="." method="_on_save_pressed"]

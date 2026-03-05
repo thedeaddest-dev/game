@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://blawkoiniwi42"]
+
+[ext_resource type="PackedScene" uid="uid://dfe36tnbgx64p" path="res://scenes/world/base_objects/base_post.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://byxh0flkymxoi" path="res://assets/scenes/world/locations/vi_town/element_posts/cove-element-post-fire.png" id="2"]
+
+[node name="fire" instance=ExtResource("1")]
+
+[node name="post" parent="." index="0"]
+position = Vector2(1, -83)
+texture = ExtResource("2")
+flip_h = true
+
+[node name="element" parent="post" index="0"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(-1, -125)
+autoplay = "fire"
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-27, 0, -15, -155, -57, -190, -38, -225, 39, -226, 63, -192, 14, -155, 27, -1)

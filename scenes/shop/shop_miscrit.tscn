@@ -1,0 +1,246 @@
+[gd_scene load_steps=16 format=3 uid="uid://bhy4tjc7plaqu"]
+
+[ext_resource type="Script" uid="uid://5ypgnm08qi22" path="res://scenes/shop/shop_miscrit.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://brg1nywngu07c" path="res://assets/scenes/common/ButtonBGLightBlue.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://h86mrtoj7x2c" path="res://assets/scenes/shop/ShopSpecialBGRelic.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://bjkx834fta4ap" path="res://assets/scenes/shop/ShopSpecialHeader.png" id="4"]
+[ext_resource type="Script" uid="uid://bsstqmipyqnuk" path="res://addons/label_font_auto_sizer/label_auto_sizer.gd" id="5"]
+[ext_resource type="Texture2D" uid="uid://cyiqcnx15vw2m" path="res://assets/scenes/miscripedia/IconContainer.png" id="6"]
+[ext_resource type="PackedScene" uid="uid://0uk4cfy8aphq" path="res://scenes/common_ui/element_icon.tscn" id="7"]
+[ext_resource type="Texture2D" uid="uid://bnkuhsl8jsady" path="res://assets/scenes/common/elements/large/fire.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://mfjmrg6fspq4" path="res://assets/scenes/common/ContentBGDarker.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://2vfgdjmmqlh7" path="res://assets/scenes/common/ContentBGGold.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://bmuq3x2573l25" path="res://assets/scenes/common/rarity/Legendary.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://nujvf76rhqpa" path="res://assets/scenes/shop/statsicon1.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://dbnbgmvu51j2x" path="res://assets/scenes/shop/statsicon2_toggle.png" id="13"]
+[ext_resource type="PackedScene" uid="uid://bieplkpjs4q6" path="res://scenes/shop/shop_button.tscn" id="14"]
+[ext_resource type="Texture2D" uid="uid://cgh8d70hge7xd" path="res://assets/scenes/shop/ShopButtonBuyMiscritGems.png" id="15"]
+
+[node name="ShopMiscrit" type="Control"]
+custom_minimum_size = Vector2(223, 83)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 223.0
+offset_bottom = 83.0
+script = ExtResource("1")
+
+[node name="panel" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="normal" type="NinePatchRect" parent="panel"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+patch_margin_left = 5
+patch_margin_top = 7
+patch_margin_right = 5
+patch_margin_bottom = 7
+
+[node name="special" type="TextureRect" parent="panel"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3")
+
+[node name="title" type="Control" parent="."]
+show_behind_parent = true
+anchors_preset = 0
+offset_left = 5.0
+offset_top = -20.0
+offset_right = 150.0
+offset_bottom = 10.0
+
+[node name="titlebg" type="NinePatchRect" parent="title"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+patch_margin_left = 5
+patch_margin_top = 7
+patch_margin_right = 5
+patch_margin_bottom = 7
+
+[node name="specialbg" type="TextureRect" parent="title"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_right = 145.0
+offset_bottom = 40.0
+texture = ExtResource("4")
+stretch_mode = 2
+
+[node name="name" type="Label" parent="title"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 8.0
+offset_top = 4.0
+offset_right = 141.0
+offset_bottom = 19.0
+theme_override_colors/font_color = Color(0.254902, 0.309804, 0.384314, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 11
+text = "Elite Cadbunny"
+vertical_alignment = 1
+autowrap_mode = 3
+clip_text = true
+script = ExtResource("5")
+_max_size = 11
+_min_size = 6
+_current_font_size = 11
+_editor_defaults_set = true
+metadata/_custom_type_script = "uid://bsstqmipyqnuk"
+
+[node name="icon_bg" type="TextureRect" parent="."]
+self_modulate = Color(0.113725, 0.2, 0.278431, 1)
+layout_mode = 0
+offset_left = 204.0
+offset_top = -12.0
+offset_right = 234.0
+offset_bottom = 18.0
+texture = ExtResource("6")
+expand_mode = 1
+
+[node name="element_icon" parent="icon_bg" instance=ExtResource("7")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -14.0
+offset_top = -14.0
+offset_right = 14.0
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8")
+expand_mode = 1
+border = false
+border_modulate = Color(0.113725, 0.2, 0.278431, 1)
+large = true
+
+[node name="miscrit" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 9.0
+offset_top = 10.0
+offset_right = 69.0
+offset_bottom = 73.0
+
+[node name="miscritbg" type="NinePatchRect" parent="miscrit"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("9")
+patch_margin_left = 2
+patch_margin_top = 4
+patch_margin_right = 2
+patch_margin_bottom = 5
+
+[node name="specialmiscritbg" type="NinePatchRect" parent="miscrit"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("10")
+patch_margin_left = 2
+patch_margin_top = 4
+patch_margin_right = 2
+patch_margin_bottom = 4
+
+[node name="image" type="TextureRect" parent="miscrit"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 5.0
+offset_top = 6.0
+offset_right = 45.0
+offset_bottom = 46.0
+stretch_mode = 2
+
+[node name="rarity" type="TextureRect" parent="miscrit/image"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("11")
+stretch_mode = 2
+
+[node name="description" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 74.0
+offset_top = 12.0
+offset_right = 211.0
+offset_bottom = 74.0
+theme_override_colors/font_color = Color(0.360784, 0.478431, 0.572549, 1)
+theme_override_constants/line_spacing = 0
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 9
+text = "Cadbunny's ooey, gooey center leaves a sweet and shining trail behind wherever it goes."
+autowrap_mode = 2
+text_overrun_behavior = 3
+
+[node name="buttons" type="HBoxContainer" parent="."]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 7.0
+offset_top = 76.0
+offset_right = 216.0
+offset_bottom = 116.0
+theme_override_constants/separation = 8
+alignment = 2
+
+[node name="margin" type="MarginContainer" parent="buttons"]
+layout_mode = 2
+size_flags_horizontal = 2
+theme_override_constants/margin_top = 5
+
+[node name="info" type="TextureButton" parent="buttons/margin"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 2
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("12")
+texture_hover = ExtResource("13")
+
+[node name="buy" parent="buttons" instance=ExtResource("14")]
+unique_name_in_owner = true
+show_behind_parent = true
+layout_mode = 2
+texture_normal = ExtResource("15")
+miscrit = true
+type = "gems"
+
+[connection signal="mouse_entered" from="buttons/margin/info" to="." method="_on_info_mouse_entered"]
+[connection signal="mouse_exited" from="buttons/margin/info" to="." method="_on_info_mouse_exited"]
+[connection signal="pressed" from="buttons/buy" to="." method="_on_purchase"]

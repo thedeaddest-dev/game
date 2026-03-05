@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=3 uid="uid://dyhbyudadgk2e"]
+
+[ext_resource type="PackedScene" uid="uid://d0wqjhej335v5" path="res://scenes/world/base_objects/base_object_searchable_animated.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://coweax0loaglu" path="res://assets/scenes/world/locations/moon/objects/asteroid_shadow.png" id="2"]
+[ext_resource type="SpriteFrames" uid="uid://b5vin5snojsp" path="res://scenes/world/locations/moon/sprite_frames.tres" id="3"]
+[ext_resource type="PackedScene" uid="uid://dplo8jl4yeiqi" path="res://scenes/world/base_objects/decorators/up_down_decorator.tscn" id="4"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="shadow" type="Sprite2D" parent="." index="0"]
+z_index = -1
+scale = Vector2(0.525, 0.525)
+texture = ExtResource("2")
+
+[node name="Sprite2D" parent="." index="1"]
+position = Vector2(3, -56)
+sprite_frames = ExtResource("3")
+animation = &"lithos_object"
+autoplay = "lithos_object"
+
+[node name="CollisionPolygon2D" parent="." index="2"]
+polygon = PackedVector2Array(-29, -18, 4, 18, 32, -32, 25, -133, -31, -69)
+
+[node name="UpDownDecorator" parent="." index="4" instance=ExtResource("4")]
+start_y_offset = 60.0
+max_up = 12.0
+time = 3.0
+random = false

@@ -1,0 +1,64 @@
+[gd_scene load_steps=9 format=3 uid="uid://cu1a42rvv6yjn"]
+
+[ext_resource type="Script" uid="uid://ddob3fr4r4imu" path="res://scenes/tournament/tournament_tab.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bfvuj68auspg1" path="res://assets/scenes/tournament/TabButtonDefault.png" id="2"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_q2m54"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6g326"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_olbpt"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2cu58"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_c5fgc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gaf7p"]
+
+[node name="TournamentTab" type="Button"]
+custom_minimum_size = Vector2(200, 45)
+offset_right = 200.0
+offset_bottom = 45.0
+mouse_default_cursor_shape = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_q2m54")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_6g326")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_olbpt")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_2cu58")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_c5fgc")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_gaf7p")
+flat = true
+script = ExtResource("1")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+unique_name_in_owner = true
+show_behind_parent = true
+custom_minimum_size = Vector2(200, 45)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="name" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -57.5
+offset_top = -10.0
+offset_right = 57.5
+offset_bottom = 10.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Leaderboard"
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3 uid="uid://dahu1k3id3sa"]
+
+[ext_resource type="PackedScene" uid="uid://nwudpsku4h37" path="res://scenes/world/base_objects/base_audio_2d_with_delay.tscn" id="1"]
+[ext_resource type="AudioStream" uid="uid://6rdyl447q0lg" path="res://assets/sounds/world_sfx/ocean_wave2.mp3" id="2"]
+
+[node name="BaseAudio2dWithDelay" instance=ExtResource("1")]
+stream = ExtResource("2")
+max_distance = 1500.0

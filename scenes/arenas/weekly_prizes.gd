@@ -1,0 +1,2 @@
+extends PopupMain
+class_name WeeklyPrizes

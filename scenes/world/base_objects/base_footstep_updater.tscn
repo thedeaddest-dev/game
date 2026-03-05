@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://beinof572xacq"]
+
+[ext_resource type="Script" uid="uid://hx22hksh8b23" path="res://scenes/world/base_objects/base_footstep_updater.gd" id="1"]
+
+[node name="BaseFootstepUpdater" type="Area2D"]
+script = ExtResource("1")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

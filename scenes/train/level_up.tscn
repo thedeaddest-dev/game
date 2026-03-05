@@ -1,0 +1,271 @@
+[gd_scene load_steps=21 format=3 uid="uid://b77rubux5cw4b"]
+
+[ext_resource type="Script" uid="uid://bqo83vvr1fp6i" path="res://scenes/train/level_up.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://tq35mxtrkxvn" path="res://assets/scenes/train/TrainingLevelUpFrame.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://d0pj7a2ldwul3" path="res://assets/scenes/common/ButtonBGDarkGreen.png" id="3"]
+[ext_resource type="Script" uid="uid://bqy8tphph0glv" path="res://scenes/common_ui/auto_label.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://dawly83d1rq1a" path="res://assets/scenes/train/backgrounds/wind.jpg" id="5"]
+[ext_resource type="PackedScene" uid="uid://bdst5dhrqh7ls" path="res://scenes/battle/miscrit_sprite.tscn" id="6"]
+[ext_resource type="Shader" uid="uid://b3ikrbsm3cmuo" path="res://shaders/battle_effects/battle.gdshader" id="7"]
+[ext_resource type="PackedScene" uid="uid://kbkdvg8dicm7" path="res://scenes/train/level_progress.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://d3nga86sga6y6" path="res://scenes/train/level_stats_panel.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://biwfupci7ogut" path="res://scenes/common_ui/buttons/light_green.tscn" id="10"]
+[ext_resource type="Texture2D" uid="uid://byuxvb8k8mwrq" path="res://assets/scenes/common/currency_platinum.png" id="11"]
+[ext_resource type="PackedScene" uid="uid://d2b8mnyltji7h" path="res://scenes/common_ui/buttons/dark_light_blue.tscn" id="12"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_g4vc4"]
+resource_local_to_scene = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_gwmm4"]
+shader = ExtResource("7")
+shader_parameter/overlay_image = null
+shader_parameter/transparency = 0.0
+shader_parameter/offset = Vector2(0, 0)
+shader_parameter/rotation = 0.0
+shader_parameter/blurs = Vector2(0.01, 0.01)
+shader_parameter/overlay_scale = Vector2(1, 1)
+shader_parameter/disable_tiling = false
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7776s"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3fjlb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_36p6v"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3ssc0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_oonnq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_owihc"]
+
+[node name="LevelUp" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.333333)
+
+[node name="popup" type="NinePatchRect" parent="bg"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -255.5
+offset_top = -268.0
+offset_right = 255.5
+offset_bottom = 268.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+patch_margin_left = 96
+patch_margin_top = 45
+patch_margin_right = 105
+patch_margin_bottom = 13
+
+[node name="title" type="NinePatchRect" parent="bg/popup"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 4.0
+offset_top = -34.0
+offset_right = 148.0
+offset_bottom = 24.0
+texture = ExtResource("3")
+patch_margin_left = 6
+patch_margin_top = 7
+patch_margin_right = 6
+patch_margin_bottom = 7
+
+[node name="title_text" type="Label" parent="bg/popup/title"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 141.0
+offset_bottom = 42.0
+theme_override_colors/font_outline_color = Color(0.188235, 0.262745, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 18
+text = "UTRAIN_LEVEL_UP_HEADER"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="message" type="Label" parent="bg/popup"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 97.0
+offset_top = 10.0
+offset_right = 409.0
+offset_bottom = 34.0
+theme_override_font_sizes/font_size = 21
+text = "Topkek is now level 69!"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("4")
+font_size_max = 21
+metadata/_custom_type_script = "uid://bqy8tphph0glv"
+
+[node name="Background" type="TextureRect" parent="bg/popup"]
+show_behind_parent = true
+clip_children = 2
+material = SubResource("ShaderMaterial_g4vc4")
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 7.0
+offset_top = 17.0
+offset_right = -5.0
+offset_bottom = -9.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+
+[node name="bgimage" type="TextureRect" parent="bg/popup/Background"]
+unique_name_in_owner = true
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = -25.0
+offset_right = 1.0
+offset_bottom = 32.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("5")
+stretch_mode = 5
+
+[node name="miscrit_point" type="Node2D" parent="bg/popup/Background/bgimage"]
+position = Vector2(254.5, 343)
+
+[node name="miscrit" parent="bg/popup/Background/bgimage/miscrit_point" instance=ExtResource("6")]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_gwmm4")
+position = Vector2(0, 0)
+texture = null
+offset = Vector2(0, 0)
+skip = true
+max_height = 255
+
+[node name="LevelProgress" parent="bg/popup" instance=ExtResource("8")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 31.5
+offset_top = 33.0
+offset_right = 473.5
+offset_bottom = 83.0
+
+[node name="LevelStatsPanel" parent="bg/popup" instance=ExtResource("9")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 12.5
+offset_top = 344.0
+offset_right = 497.5
+offset_bottom = 523.0
+
+[node name="buttons" type="HBoxContainer" parent="bg/popup"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 63.5
+offset_top = 532.0
+offset_right = 448.5
+offset_bottom = 572.0
+theme_override_constants/separation = 15
+alignment = 1
+metadata/_edit_group_ = true
+
+[node name="bonus" parent="bg/popup/buttons" instance=ExtResource("10")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(245, 0)
+layout_mode = 2
+text = ""
+currency = "platinum"
+
+[node name="hbox" type="HBoxContainer" parent="bg/popup/buttons/bonus"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="bonus_amount" type="Label" parent="bg/popup/buttons/bonus/hbox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.0117647, 0.270588, 0.0980392, 1)
+theme_override_font_sizes/font_size = 14
+
+[node name="TextureRect" type="TextureRect" parent="bg/popup/buttons/bonus/hbox"]
+custom_minimum_size = Vector2(27, 20)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("11")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="keep" parent="bg/popup/buttons" instance=ExtResource("10")]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+text = ""
+
+[node name="hbox" type="HBoxContainer" parent="bg/popup/buttons/keep"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="bonus_amount" type="Label" parent="bg/popup/buttons/keep/hbox"]
+custom_minimum_size = Vector2(110, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.0117647, 0.270588, 0.0980392, 1)
+theme_override_font_sizes/font_size = 14
+text = "UTRAIN_REBONUS_KEEP_NEW"
+horizontal_alignment = 1
+text_overrun_behavior = 1
+
+[node name="continue" parent="bg/popup/buttons" instance=ExtResource("12")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(121, 36)
+layout_mode = 2
+text = "GCONTINUE"
+text_overrun_behavior = 1
+
+[node name="capture" type="Button" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_7776s")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_3fjlb")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_36p6v")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_3ssc0")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_oonnq")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_owihc")
+flat = true
+
+[connection signal="pressed" from="capture" to="." method="_on_capture_pressed"]

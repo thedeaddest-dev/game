@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://d07fkx7sn4qsh"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://bja70ggsxbfq0" path="res://assets/scenes/world/locations/forest/objects/tree4.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(2, -188)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-65, 7, -25, -29, -44, -194, -27, -215, -152, -299, -148, -343, -100, -284, -55, -301, -105, -388, -56, -333, 15, -447, 1, -327, 25, -370, 110, -382, 84, -305, 8, -200, 7, -159, 114, -225, 35, -152, 18, -90, 36, -19, 57, 13, 34, 33, -25, 26)

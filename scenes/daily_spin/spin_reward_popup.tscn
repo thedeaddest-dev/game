@@ -1,0 +1,167 @@
+[gd_scene load_steps=6 format=3 uid="uid://c0dtdct3mx0ci"]
+
+[ext_resource type="Script" uid="uid://c48kj0xba1fw4" path="res://scenes/daily_spin/spin_reward_popup.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dropv5iyls3kg" path="res://assets/scenes/common/ButtonBGDarkLightBlue.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bdlcbinpnodvt" path="res://assets/scenes/common/ContentBGDark.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://biwfupci7ogut" path="res://scenes/common_ui/buttons/light_green.tscn" id="4"]
+[ext_resource type="Texture2D" uid="uid://byuxvb8k8mwrq" path="res://assets/scenes/common/currency_platinum.png" id="5"]
+
+[node name="RewardPopup" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="bg" type="ColorRect" parent="."]
+z_index = 3
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.333333)
+
+[node name="popup" type="NinePatchRect" parent="bg"]
+unique_name_in_owner = true
+top_level = true
+z_index = 3
+custom_minimum_size = Vector2(460, 250)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -230.0
+offset_top = -125.0
+offset_right = 230.0
+offset_bottom = 125.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+patch_margin_left = 6
+patch_margin_top = 8
+patch_margin_right = 6
+patch_margin_bottom = 8
+
+[node name="bg" type="NinePatchRect" parent="bg/popup"]
+custom_minimum_size = Vector2(420, 180)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -210.0
+offset_top = -75.0
+offset_right = 210.0
+offset_bottom = 105.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3")
+patch_margin_left = 4
+patch_margin_top = 5
+patch_margin_right = 4
+patch_margin_bottom = 5
+
+[node name="image" type="TextureRect" parent="bg/popup/bg"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -46.0
+offset_top = -59.0
+offset_right = 44.0
+offset_bottom = 31.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 3
+stretch_mode = 5
+
+[node name="prize" type="Label" parent="bg/popup/bg"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 0
+offset_left = 1.0
+offset_top = 138.0
+offset_right = 420.0
+offset_bottom = 161.0
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 20
+text = "	Your Prize: "
+horizontal_alignment = 1
+text_overrun_behavior = 1
+
+[node name="text" type="Label" parent="bg/popup"]
+custom_minimum_size = Vector2(404, 0)
+layout_mode = 0
+offset_left = 20.0
+offset_top = 14.0
+offset_right = 435.0
+offset_bottom = 43.0
+theme_override_colors/font_color = Color(0.141176, 0.25098, 0.34902, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 26
+text = "UDAILY_SPIN_CONGRATULATIONS"
+horizontal_alignment = 1
+text_overrun_behavior = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="bg/popup"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 2.0
+offset_top = 245.0
+offset_right = 457.0
+offset_bottom = 295.0
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="spin" parent="bg/popup/HBoxContainer" instance=ExtResource("4")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = ""
+icon_alignment = 2
+currency = "platinum"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="bg/popup/HBoxContainer/spin"]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = 198.0
+offset_bottom = 48.0
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Label" type="Label" parent="bg/popup/HBoxContainer/spin/HBoxContainer"]
+custom_minimum_size = Vector2(141, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.00784314, 0.352941, 0.12549, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 20
+text = "UDAILY_SPIN_SPIN_AGAIN"
+
+[node name="TextureRect" type="TextureRect" parent="bg/popup/HBoxContainer/spin/HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("5")
+stretch_mode = 5
+
+[node name="done" parent="bg/popup/HBoxContainer" instance=ExtResource("4")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "UDAILY_SPIN_DONE"
+text_overrun_behavior = 1
+
+[connection signal="pressed" from="bg/popup/HBoxContainer/spin" to="." method="_on_spin_pressed"]
+[connection signal="pressed" from="bg/popup/HBoxContainer/done" to="." method="_on_done_pressed"]

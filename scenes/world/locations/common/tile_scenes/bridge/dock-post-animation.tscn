@@ -1,0 +1,43 @@
+[gd_scene load_steps=7 format=3 uid="uid://b6b2x6vn7pomh"]
+
+[ext_resource type="PackedScene" uid="uid://cyj4vh3o0vvia" path="res://scenes/world/base_objects/base_object_not_searchable_animated.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://dnkprmv8sb86k" path="res://assets/scenes/world/locations/common/common_tiles/bridge/dock-post-animation.png" id="2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rabpf"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 103, 105)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vuqwr"]
+atlas = ExtResource("2")
+region = Rect2(0, 105, 103, 105)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3uyny"]
+atlas = ExtResource("2")
+region = Rect2(0, 210, 103, 105)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_s6ua3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rabpf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vuqwr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3uyny")
+}],
+"loop": true,
+"name": &"dock-post-animation",
+"speed": 5.0
+}]
+
+[node name="object" instance=ExtResource("1")]
+z_index = -1
+
+[node name="sprite" parent="." index="0"]
+z_index = -1
+sprite_frames = SubResource("SpriteFrames_s6ua3")
+animation = &"dock-post-animation"
+autoplay = "dock-post-animation"
+frame_progress = 0.421984

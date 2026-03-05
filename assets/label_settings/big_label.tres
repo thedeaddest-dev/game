@@ -1,0 +1,10 @@
+[gd_resource type="LabelSettings" load_steps=2 format=3 uid="uid://p8ukta53p5pq"]
+
+[ext_resource type="FontFile" uid="uid://r44amt0vnwfi" path="res://assets/fonts/329_Miscria-Medium.ttf" id="1"]
+
+[resource]
+font = ExtResource("1")
+font_size = 33
+font_color = Color(0.996078, 0.996078, 0.996078, 1)
+outline_size = 8
+outline_color = Color(0.113725, 0.2, 0.278431, 1)

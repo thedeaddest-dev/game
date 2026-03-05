@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://b61d6h02arp8u"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://dlkirintpnkt3" path="res://assets/scenes/world/locations/moon/objects/moon_rock1.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-2, -6)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-106, 25, -28, -73, 100, -27, -59, 60)

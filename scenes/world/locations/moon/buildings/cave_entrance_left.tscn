@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3 uid="uid://bjlv0sotjev7b"]
+
+[ext_resource type="PackedScene" uid="uid://c5xreyuepkjrc" path="res://scenes/world/base_objects/base_building.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://2sootln75qbs" path="res://assets/scenes/world/locations/moon/objects/cave_entrance_left.png" id="2"]
+
+[node name="cave_entrance_left" instance=ExtResource("1")]
+display_text = "Go In"
+location = "moon"
+area = 2
+hide_capture_mouse_if_not_clickable = true
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-2, -55)
+texture = ExtResource("2")
+
+[node name="Marker2D" parent="." index="1"]
+position = Vector2(-25, 23)
+
+[node name="capture_mouse" parent="." index="2"]
+offset_left = -50.0
+offset_top = -116.0
+offset_right = 47.0
+offset_bottom = 11.0

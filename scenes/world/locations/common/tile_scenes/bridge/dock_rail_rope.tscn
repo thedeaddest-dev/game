@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://bh73lxwmgs4m7"]
+
+[ext_resource type="PackedScene" uid="uid://ctbhi48oij744" path="res://scenes/world/base_objects/base_object_not_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://cuuywd8q2i4h6" path="res://assets/scenes/world/locations/common/common_tiles/bridge/dock_rail_rope.png" id="2"]
+
+[node name="object" instance=ExtResource("1")]
+
+[node name="sprite" parent="." index="0"]
+position = Vector2(2, -20)
+texture = ExtResource("2")

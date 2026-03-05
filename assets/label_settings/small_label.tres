@@ -1,0 +1,7 @@
+[gd_resource type="LabelSettings" load_steps=2 format=3 uid="uid://b2p2lhjopvuev"]
+
+[ext_resource type="FontFile" uid="uid://bhv8fefp3sdev" path="res://assets/fonts/1_BorisBlackBloxxFont_BorisBlackBloxx.ttf" id="1"]
+
+[resource]
+font = ExtResource("1")
+font_size = 13

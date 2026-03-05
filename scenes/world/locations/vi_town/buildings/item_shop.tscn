@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://wc0jgwfyvp8"]
+
+[ext_resource type="PackedScene" uid="uid://c5xreyuepkjrc" path="res://scenes/world/base_objects/base_building.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://c3k47ymeba6ti" path="res://assets/scenes/world/locations/vi_town/buildings/item_shop.png" id="2"]
+
+[node name="item_shop" instance=ExtResource("1")]
+display_text = "Volcano Island Relics & Items"
+location = "vi_town"
+area = 5
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(3, -232)
+texture = ExtResource("2")
+
+[node name="Marker2D" parent="." index="1"]
+position = Vector2(133, 55)
+
+[node name="capture_mouse" parent="." index="2"]
+offset_left = -149.0
+offset_top = -450.0
+offset_right = 149.0
+offset_bottom = 19.0

@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://fe3ha25b72c1"]
+
+[ext_resource type="PackedScene" uid="uid://dps7x61q82af6" path="res://scenes/world/base_objects/base_explorer.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://ct4uyja6dpvws" path="res://assets/scenes/world/locations/shack/npc/eroom_nosaj.png" id="2"]
+
+[node name="eroom_nosaj_explorer" instance=ExtResource("1")]
+display_text = "Eroom Nosaj"
+npc_dialogue_name = "Eroom Nosaj Explorer"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-3, -66)
+texture = ExtResource("2")
+
+[node name="polygon" parent="." index="1"]
+offset_left = -45.0
+offset_top = -145.0
+offset_bottom = 4.0
+
+[node name="target" parent="." index="2"]
+position = Vector2(29, 22)

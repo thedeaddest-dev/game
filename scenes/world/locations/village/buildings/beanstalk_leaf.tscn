@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=3 uid="uid://cjytaek8ewu06"]
+
+[ext_resource type="PackedScene" uid="uid://c5xreyuepkjrc" path="res://scenes/world/base_objects/base_building.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://bhuyb25hbi12w" path="res://assets/scenes/world/locations/village/buildings/beanstalk_leaf.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://d3yvt6ku85ej8" path="res://assets/scenes/world/locations/village/buildings/beanstalk.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://wmyignw8714a" path="res://assets/scenes/world/locations/village/buildings/stalk_shadow.png" id="4"]
+
+[node name="beanstalk_leaf" instance=ExtResource("1")]
+display_text = "beanstalk_leaf"
+location = "aerobia"
+clickable = false
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-49, 20)
+texture = ExtResource("2")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Sprite2D" index="0"]
+show_behind_parent = true
+position = Vector2(86, -390)
+texture = ExtResource("3")
+
+[node name="Sprite2D3" type="Sprite2D" parent="Sprite2D/Sprite2D2" index="0"]
+show_behind_parent = true
+position = Vector2(-38, 391)
+texture = ExtResource("4")
+
+[node name="Marker2D" parent="." index="1"]
+position = Vector2(-130, 88)

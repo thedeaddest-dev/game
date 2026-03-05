@@ -1,0 +1,31 @@
+[gd_scene load_steps=3 format=3 uid="uid://ddy62p8tfr3eu"]
+
+[ext_resource type="Texture2D" uid="uid://cmvjyvqpljpa5" path="res://assets/scenes/train/TrainingMiscritPanelBGNonTeam.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://cfdnj0kv4bv0p" path="res://assets/scenes/train/TrainingMiscritPanelBGEmpty.png" id="2"]
+
+[node name="TrainingEmptyContainer" type="TextureRect"]
+offset_right = 201.0
+offset_bottom = 44.0
+texture = ExtResource("1")
+stretch_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_top = 2.0
+offset_right = 201.0
+offset_bottom = 46.0
+texture = ExtResource("2")
+stretch_mode = 2
+
+[node name="title" type="Label" parent="."]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 16.0
+offset_right = 180.0
+offset_bottom = 31.0
+theme_override_colors/font_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 13
+text = "UTRAIN_CAPTURE_MORE_MISCRITS"
+horizontal_alignment = 1
+vertical_alignment = 1

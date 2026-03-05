@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://gguf12nfgxs0"]
+
+[ext_resource type="PackedScene" uid="uid://c3lbf0sorwb4s" path="res://scenes/world/base_objects/base_magicite_npc.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://cqn1t856gwco0" path="res://assets/scenes/world/npc/magicite_overlord.png" id="2"]
+
+[node name="magicite_overlord" instance=ExtResource("1")]
+display_text = "Magicite Overlord"
+npc_dialogue_name = "Magicite Overlord"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(0, -55)
+texture = ExtResource("2")
+
+[node name="player_detector" parent="." index="1"]
+position = Vector2(44, -44)
+polygon = PackedVector2Array(-111, -5, 61, 71, 72, 57, -100, -16)
+
+[node name="target" parent="." index="3"]
+position = Vector2(58, -53)

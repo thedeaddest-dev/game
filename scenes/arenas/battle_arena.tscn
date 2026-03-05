@@ -1,0 +1,1002 @@
+[gd_scene load_steps=50 format=3 uid="uid://cynaoyf13veh0"]
+
+[ext_resource type="Script" uid="uid://c3duoypcr7m8w" path="res://scenes/arenas/battle_arena.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b0pbusw3hjdt2" path="res://assets/scenes/common/ButtonBGDarkLightBlue3Corner.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://d0pj7a2ldwul3" path="res://assets/scenes/common/ButtonBGDarkGreen.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://c2lv1qv7kcr1b" path="res://assets/scenes/main_ui/siloption_2.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://bdlcbinpnodvt" path="res://assets/scenes/common/ContentBGDark.png" id="5"]
+[ext_resource type="PackedScene" uid="uid://dyygl6yof1ptu" path="res://scenes/arenas/battle_arena_player.tscn" id="6"]
+[ext_resource type="Script" uid="uid://dcoqdsgcqobl6" path="res://addons/tattomoosa.spinner/spinner.gd" id="7"]
+[ext_resource type="Texture2D" uid="uid://mfjmrg6fspq4" path="res://assets/scenes/common/ContentBGDarker.png" id="8"]
+[ext_resource type="PackedScene" uid="uid://db1f1gmmaisf1" path="res://scenes/arenas/battle_arena_progress.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://ckaskx18pu7n2" path="res://scenes/arenas/battle_arena_reward.tscn" id="10"]
+[ext_resource type="PackedScene" uid="uid://bdst5dhrqh7ls" path="res://scenes/battle/miscrit_sprite.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://biwfupci7ogut" path="res://scenes/common_ui/buttons/light_green.tscn" id="12"]
+[ext_resource type="Texture2D" uid="uid://byuxvb8k8mwrq" path="res://assets/scenes/common/currency_platinum.png" id="13"]
+[ext_resource type="Script" uid="uid://ddg051ir4e0ba" path="res://scenes/common_ui/buttons/default_button.gd" id="14"]
+[ext_resource type="Texture2D" uid="uid://c4c31s2xqrtia" path="res://assets/scenes/common/ButtonBGRed.png" id="15"]
+[ext_resource type="PackedScene" uid="uid://drhjoj51kpeqe" path="res://scenes/common_ui/buttons/close_button.tscn" id="16"]
+[ext_resource type="Texture2D" uid="uid://dropv5iyls3kg" path="res://assets/scenes/common/ButtonBGDarkLightBlue.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://bas0f5yaf0y2q" path="res://assets/scenes/common/arrowup.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://c0nle427mw5ou" path="res://assets/scenes/arenas/ButtonBGGoldTall.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://j7u23d1evgba" path="res://assets/scenes/arenas/BattleArenaRankLeaderboard.png" id="20"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_arewe"]
+bg_color = Color(0.529412, 0.627451, 0.752941, 1)
+corner_radius_top_left = 7
+corner_radius_top_right = 7
+corner_radius_bottom_right = 7
+corner_radius_bottom_left = 7
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bkrnv"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wubqi"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8mxtu"]
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gqpo6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6q45c"]
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_84f1m"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_k8748"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4qkpq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ffr7j"]
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0y00p"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cd228"]
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bncrt"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ls5uk"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_b4ccu"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7el1n"]
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_a2svd"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vuhbm"]
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_d8uqm"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_m6dq6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_n5pqq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_on3wp"]
+content_margin_left = 1.0
+content_margin_top = 1.0
+content_margin_right = 1.0
+content_margin_bottom = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ifey8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_06b7n"]
+content_margin_left = 1.0
+content_margin_top = 1.0
+content_margin_right = 1.0
+content_margin_bottom = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bmrlo"]
+
+[sub_resource type="Animation" id="Animation_8mxtu"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("bg/popup/join:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(107, 389)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("bg/popup/instant_heal:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(124, 395)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("bg/popup/instant_heal:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_wubqi"]
+resource_name = "heal_needed"
+length = 0.3
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("bg/popup/join:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(0.5, 2),
+"update": 0,
+"values": [Vector2(107, 389), Vector2(155, 389)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("bg/popup/instant_heal:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(0.5, 2),
+"update": 0,
+"values": [Vector2(124, 395), Vector2(58, 395)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("bg/popup/instant_heal:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_gqpo6"]
+resource_name = "heal_needed_hide"
+length = 0.3
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("bg/popup/join:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(2, 0.5),
+"update": 0,
+"values": [Vector2(155, 389), Vector2(107, 389)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("bg/popup/instant_heal:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(2, 0.5),
+"update": 0,
+"values": [Vector2(58, 395), Vector2(124, 395)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("bg/popup/instant_heal:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.3),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_gqpo6"]
+_data = {
+&"RESET": SubResource("Animation_8mxtu"),
+&"heal_needed": SubResource("Animation_wubqi"),
+&"heal_needed_hide": SubResource("Animation_gqpo6")
+}
+
+[node name="BattleArena" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.333333)
+
+[node name="popup" type="NinePatchRect" parent="bg"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(730, 574)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -365.0
+offset_top = -287.0
+offset_right = 365.0
+offset_bottom = 287.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+texture = ExtResource("2")
+patch_margin_left = 24
+patch_margin_top = 25
+patch_margin_right = 7
+patch_margin_bottom = 12
+
+[node name="title" type="NinePatchRect" parent="bg/popup"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 6.0
+offset_top = -34.0
+offset_right = 305.0
+offset_bottom = 26.0
+texture = ExtResource("3")
+patch_margin_left = 6
+patch_margin_top = 7
+patch_margin_right = 6
+patch_margin_bottom = 7
+
+[node name="title_text" type="Label" parent="bg/popup/title"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 300.0
+offset_bottom = 42.0
+theme_override_colors/font_outline_color = Color(0.188235, 0.262745, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 18
+text = "UBATTLE_ARENA_SK_HEADER"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="header" type="Panel" parent="bg/popup"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 24.0
+offset_right = 443.0
+offset_bottom = 160.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_arewe")
+
+[node name="avatar" type="TextureRect" parent="bg/popup/header"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 12.0
+offset_top = 11.0
+offset_right = 62.0
+offset_bottom = 61.0
+texture = ExtResource("4")
+expand_mode = 1
+
+[node name="name" type="Label" parent="bg/popup/header"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 70.0
+offset_top = 11.0
+offset_right = 418.0
+offset_bottom = 37.0
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 24
+text_overrun_behavior = 3
+
+[node name="record" type="Label" parent="bg/popup/header"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 70.0
+offset_top = 37.0
+offset_right = 430.0
+offset_bottom = 60.0
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 12
+text = "Lifetime:"
+vertical_alignment = 2
+text_overrun_behavior = 3
+
+[node name="weeklybg" type="NinePatchRect" parent="bg/popup/header"]
+custom_minimum_size = Vector2(409, 54)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 72.0
+offset_right = 421.0
+offset_bottom = 126.0
+texture = ExtResource("5")
+patch_margin_left = 4
+patch_margin_top = 5
+patch_margin_right = 4
+patch_margin_bottom = 5
+metadata/_edit_lock_ = true
+
+[node name="weekly_wins_label" type="Label" parent="bg/popup/header/weeklybg"]
+custom_minimum_size = Vector2(221, 0)
+layout_mode = 0
+offset_left = 64.0
+offset_top = 4.0
+offset_right = 348.0
+offset_bottom = 27.0
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 16
+text = "Weekly Wins"
+horizontal_alignment = 1
+text_overrun_behavior = 1
+
+[node name="weekly_wins" type="Label" parent="bg/popup/header/weeklybg"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(115, 0)
+layout_mode = 0
+offset_left = 2.0
+offset_top = 30.0
+offset_right = 407.0
+offset_bottom = 48.0
+theme_override_colors/font_color = Color(0.721569, 0.792157, 0.882353, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 16
+text = "69 Wins"
+horizontal_alignment = 1
+vertical_alignment = 2
+text_overrun_behavior = 3
+
+[node name="leaderboard" type="Panel" parent="bg/popup"]
+layout_mode = 0
+offset_left = 458.0
+offset_top = 24.0
+offset_right = 720.0
+offset_bottom = 561.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_arewe")
+
+[node name="weeklybg" type="NinePatchRect" parent="bg/popup/leaderboard"]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 7.0
+offset_right = 254.0
+offset_bottom = 47.0
+texture = ExtResource("5")
+patch_margin_left = 4
+patch_margin_top = 5
+patch_margin_right = 4
+patch_margin_bottom = 5
+
+[node name="weekly_wins_label" type="Label" parent="bg/popup/leaderboard/weeklybg"]
+custom_minimum_size = Vector2(221, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -110.5
+offset_top = -9.0
+offset_right = 110.5
+offset_bottom = 9.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 16
+text = "UBATTLE_ARENA_WEEKLY_LB"
+horizontal_alignment = 1
+text_overrun_behavior = 1
+
+[node name="rankings" type="VBoxContainer" parent="bg/popup/leaderboard"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_top = 52.0
+offset_right = 262.0
+offset_bottom = 466.0
+theme_override_constants/separation = 5
+
+[node name="BattleArenaPlayer" parent="bg/popup/leaderboard/rankings" instance=ExtResource("6")]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="BattleArenaPlayer2" parent="bg/popup/leaderboard/rankings" instance=ExtResource("6")]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="BattleArenaPlayer3" parent="bg/popup/leaderboard/rankings" instance=ExtResource("6")]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="BattleArenaPlayer4" parent="bg/popup/leaderboard/rankings" instance=ExtResource("6")]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="BattleArenaPlayer5" parent="bg/popup/leaderboard/rankings" instance=ExtResource("6")]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="BattleArenaPlayer6" parent="bg/popup/leaderboard/rankings" instance=ExtResource("6")]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="BattleArenaPlayer7" parent="bg/popup/leaderboard/rankings" instance=ExtResource("6")]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="loading" type="Control" parent="bg/popup/leaderboard"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Spinner" type="Range" parent="bg/popup/leaderboard/loading"]
+_import_path = NodePath("")
+unique_name_in_owner = false
+process_mode = 0
+process_priority = 0
+process_physics_priority = 0
+process_thread_group = 0
+physics_interpolation_mode = 2
+auto_translate_mode = 0
+editor_description = ""
+visible = true
+modulate = Color(1, 1, 1, 1)
+self_modulate = Color(1, 1, 1, 1)
+show_behind_parent = false
+top_level = false
+clip_children = 0
+light_mask = 1
+visibility_layer = 1
+z_index = 0
+z_as_relative = true
+y_sort_enabled = false
+texture_filter = 0
+texture_repeat = 0
+material = null
+use_parent_material = false
+clip_contents = true
+custom_minimum_size = Vector2(16, 16)
+layout_direction = 0
+layout_mode = 0
+anchors_preset = 0
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 40.0
+offset_bottom = 40.0
+grow_horizontal = 1
+grow_vertical = 1
+rotation = 0.0
+scale = Vector2(1, 1)
+pivot_offset = Vector2(0, 0)
+size_flags_horizontal = 1
+size_flags_vertical = 1
+size_flags_stretch_ratio = 1.0
+localize_numeral_system = true
+tooltip_text = ""
+tooltip_auto_translate_mode = 0
+focus_neighbor_left = NodePath("")
+focus_neighbor_top = NodePath("")
+focus_neighbor_right = NodePath("")
+focus_neighbor_bottom = NodePath("")
+focus_next = NodePath("")
+focus_previous = NodePath("")
+focus_mode = 0
+mouse_filter = 0
+mouse_force_pass_scroll_events = true
+mouse_default_cursor_shape = 0
+theme = null
+theme_type_variation = &""
+min_value = 0.0
+max_value = 100.0
+step = 1.0
+value = 0.0
+exp_edit = false
+rounded = false
+allow_greater = false
+allow_lesser = false
+script = ExtResource("7")
+color_progress = Color(0.14902, 0.227451, 0.305882, 1)
+color_background = Color(0, 0, 0, 0)
+metadata/_custom_type_script = "uid://dcoqdsgcqobl6"
+
+[node name="Label" type="Label" parent="bg/popup/leaderboard/loading"]
+layout_mode = 0
+offset_left = -27.0
+offset_top = 49.0
+offset_right = 75.0
+offset_bottom = 72.0
+theme_override_font_sizes/font_size = 20
+text = "GLOADING"
+horizontal_alignment = 1
+text_overrun_behavior = 1
+
+[node name="footer" type="Panel" parent="bg/popup"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 439.0
+offset_right = 443.0
+offset_bottom = 561.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_arewe")
+
+[node name="this_week_label" type="Label" parent="bg/popup/footer"]
+layout_mode = 0
+offset_left = 101.0
+offset_top = 8.0
+offset_right = 337.0
+offset_bottom = 36.0
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 20
+text = "UBATTLE_ARENA_THIS_WEEKS_REWARD"
+text_overrun_behavior = 1
+
+[node name="reward_bg" type="NinePatchRect" parent="bg/popup/footer"]
+custom_minimum_size = Vector2(60, 63)
+layout_mode = 0
+offset_left = 363.0
+offset_top = 10.0
+offset_right = 423.0
+offset_bottom = 73.0
+texture = ExtResource("8")
+patch_margin_left = 2
+patch_margin_top = 4
+patch_margin_right = 2
+patch_margin_bottom = 5
+
+[node name="rewardimg" type="TextureRect" parent="bg/popup/footer/reward_bg"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 3
+
+[node name="progress" parent="bg/popup/footer" instance=ExtResource("9")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.016
+anchor_top = 0.393
+anchor_right = 0.016
+anchor_bottom = 0.393
+offset_left = 7.072
+offset_top = -1.946
+offset_right = 346.072
+offset_bottom = 15.054
+
+[node name="reward" type="Label" parent="bg/popup/footer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 7.0
+offset_top = 80.0
+offset_right = 425.0
+offset_bottom = 103.0
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 12
+horizontal_alignment = 1
+
+[node name="time_left" type="Label" parent="bg/popup/footer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 7.0
+offset_top = 100.0
+offset_right = 425.0
+offset_bottom = 123.0
+theme_override_colors/font_color = Color(0.192157, 0.333333, 0.458824, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 12
+text = "Time left: 5 Days, 19 Hours, 55 Minutes"
+horizontal_alignment = 1
+
+[node name="timer" type="Timer" parent="bg/popup/footer/time_left"]
+unique_name_in_owner = true
+
+[node name="rewards" type="Control" parent="bg/popup/footer"]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_left = 15.0
+offset_top = 33.0
+offset_right = 352.0
+offset_bottom = 75.0
+
+[node name="BattleArenaReward3" parent="bg/popup/footer/rewards" instance=ExtResource("10")]
+offset_left = 36.0
+offset_right = 66.0
+offset_bottom = 32.0
+count = 5
+
+[node name="BattleArenaReward4" parent="bg/popup/footer/rewards" instance=ExtResource("10")]
+offset_left = 84.0
+offset_right = 114.0
+offset_bottom = 32.0
+count = 10
+
+[node name="BattleArenaReward" parent="bg/popup/footer/rewards" instance=ExtResource("10")]
+offset_left = 132.0
+offset_right = 162.0
+offset_bottom = 32.0
+count = 15
+
+[node name="BattleArenaReward5" parent="bg/popup/footer/rewards" instance=ExtResource("10")]
+offset_left = 180.0
+offset_right = 210.0
+offset_bottom = 32.0
+count = 20
+
+[node name="BattleArenaReward2" parent="bg/popup/footer/rewards" instance=ExtResource("10")]
+offset_left = 228.0
+offset_right = 258.0
+offset_bottom = 32.0
+count = 25
+
+[node name="BattleArenaReward6" parent="bg/popup/footer/rewards" instance=ExtResource("10")]
+offset_left = 275.0
+offset_right = 305.0
+offset_bottom = 32.0
+count = 30
+
+[node name="miscrits" type="Control" parent="bg/popup"]
+anchors_preset = 0
+offset_left = 12.0
+offset_top = 172.0
+offset_right = 443.0
+offset_bottom = 427.0
+
+[node name="miscrit3node" type="Node2D" parent="bg/popup/miscrits"]
+position = Vector2(110, 195)
+
+[node name="miscrit3" parent="bg/popup/miscrits/miscrit3node" instance=ExtResource("11")]
+unique_name_in_owner = true
+material = null
+position = Vector2(0, 0)
+texture = null
+offset = Vector2(0, 0)
+skip = true
+max_height = 195
+max_width = 220
+
+[node name="miscrit4node" type="Node2D" parent="bg/popup/miscrits"]
+position = Vector2(343, 195)
+
+[node name="miscrit4" parent="bg/popup/miscrits/miscrit4node" instance=ExtResource("11")]
+unique_name_in_owner = true
+material = null
+position = Vector2(0, 0)
+texture = null
+offset = Vector2(0, 0)
+skip = true
+max_height = 195
+max_width = 220
+
+[node name="miscrit2node" type="Node2D" parent="bg/popup/miscrits"]
+position = Vector2(281, 210)
+
+[node name="miscrit2" parent="bg/popup/miscrits/miscrit2node" instance=ExtResource("11")]
+unique_name_in_owner = true
+material = null
+position = Vector2(0, 0)
+texture = null
+offset = Vector2(0, 0)
+skip = true
+max_height = 207
+max_width = 220
+
+[node name="miscrit1node" type="Node2D" parent="bg/popup/miscrits"]
+position = Vector2(172, 220)
+
+[node name="miscrit1" parent="bg/popup/miscrits/miscrit1node" instance=ExtResource("11")]
+unique_name_in_owner = true
+material = null
+position = Vector2(0, 0)
+texture = null
+offset = Vector2(0, 0)
+skip = true
+max_height = 220
+max_width = 220
+
+[node name="instant_heal" parent="bg/popup" instance=ExtResource("12")]
+unique_name_in_owner = true
+visible = false
+show_behind_parent = false
+layout_mode = 0
+offset_left = 124.0
+offset_top = 395.0
+offset_right = 234.0
+offset_bottom = 423.0
+text = ""
+text_overrun_behavior = 1
+currency = "platinum"
+tooltip = "GINSTANT_HEAL_TOOLTIP"
+
+[node name="text" type="Label" parent="bg/popup/instant_heal"]
+layout_mode = 0
+offset_left = 11.0
+offset_top = 2.0
+offset_right = 101.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_colors/font_outline_color = Color(0.188235, 0.262745, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 11
+text = "GINSTANT_HEAL"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="TextureRect" type="TextureRect" parent="bg/popup/instant_heal"]
+layout_mode = 0
+offset_left = -10.0
+offset_top = 9.0
+offset_right = 27.0
+offset_bottom = 39.0
+scale = Vector2(0.66, 0.66)
+texture = ExtResource("13")
+
+[node name="join" type="Button" parent="bg/popup"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(239, 42)
+layout_mode = 0
+offset_left = 107.0
+offset_top = 389.0
+offset_right = 346.0
+offset_bottom = 431.0
+theme_override_colors/font_outline_color = Color(0.4, 0.0117647, 0.0117647, 1)
+theme_override_colors/font_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_font_sizes/font_size = 19
+theme_override_styles/focus = SubResource("StyleBoxEmpty_bkrnv")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_wubqi")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_8mxtu")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_gqpo6")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_6q45c")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_84f1m")
+text = "UBATTLE_ARENA_JOIN_BATTLE"
+flat = true
+text_overrun_behavior = 1
+script = ExtResource("14")
+metadata/_custom_type_script = "uid://ddg051ir4e0ba"
+
+[node name="NinePatchRect" type="NinePatchRect" parent="bg/popup/join"]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("15")
+patch_margin_left = 8
+patch_margin_top = 6
+patch_margin_right = 8
+patch_margin_bottom = 6
+
+[node name="close" parent="bg/popup" instance=ExtResource("16")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 707.0
+offset_top = -24.0
+offset_right = 754.0
+offset_bottom = 27.0
+
+[node name="up" type="Button" parent="bg/popup"]
+unique_name_in_owner = true
+show_behind_parent = true
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 0
+offset_left = 726.0
+offset_top = 78.0
+offset_right = 766.0
+offset_bottom = 118.0
+mouse_filter = 1
+mouse_default_cursor_shape = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_k8748")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_4qkpq")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_ffr7j")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_0y00p")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_cd228")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_bncrt")
+flat = true
+script = ExtResource("14")
+metadata/_custom_type_script = "uid://ddg051ir4e0ba"
+
+[node name="NinePatchRect" type="NinePatchRect" parent="bg/popup/up"]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+mouse_default_cursor_shape = 2
+texture = ExtResource("17")
+patch_margin_left = 8
+patch_margin_top = 6
+patch_margin_right = 8
+patch_margin_bottom = 6
+
+[node name="TextureRect" type="TextureRect" parent="bg/popup/up"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 15.0
+offset_top = 12.0
+offset_right = 45.0
+offset_bottom = 37.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(-1, -1)
+mouse_default_cursor_shape = 2
+texture = ExtResource("18")
+expand_mode = 1
+
+[node name="down" type="Button" parent="bg/popup"]
+unique_name_in_owner = true
+show_behind_parent = true
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 0
+offset_left = 725.0
+offset_top = 513.0
+offset_right = 765.0
+offset_bottom = 553.0
+mouse_filter = 1
+mouse_default_cursor_shape = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ls5uk")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_b4ccu")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_7el1n")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_a2svd")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_vuhbm")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_d8uqm")
+flat = true
+script = ExtResource("14")
+metadata/_custom_type_script = "uid://ddg051ir4e0ba"
+
+[node name="NinePatchRect" type="NinePatchRect" parent="bg/popup/down"]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+texture = ExtResource("17")
+patch_margin_left = 8
+patch_margin_top = 6
+patch_margin_right = 8
+patch_margin_bottom = 6
+
+[node name="TextureRect" type="TextureRect" parent="bg/popup/down"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -15.0
+offset_top = -11.0
+offset_right = 15.0
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("18")
+expand_mode = 1
+
+[node name="leaderboard_button" type="Button" parent="bg/popup"]
+show_behind_parent = true
+custom_minimum_size = Vector2(174, 38)
+layout_mode = 0
+offset_left = 517.0
+offset_top = -33.0
+offset_right = 687.0
+offset_bottom = 5.0
+theme_override_styles/focus = SubResource("StyleBoxEmpty_m6dq6")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_n5pqq")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_on3wp")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_ifey8")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_06b7n")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_bmrlo")
+flat = true
+script = ExtResource("14")
+metadata/_custom_type_script = "uid://ddg051ir4e0ba"
+
+[node name="NinePatchRect" type="NinePatchRect" parent="bg/popup/leaderboard_button"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("19")
+patch_margin_left = 7
+patch_margin_top = 7
+patch_margin_right = 7
+patch_margin_bottom = 7
+
+[node name="TextureRect" type="TextureRect" parent="bg/popup/leaderboard_button"]
+custom_minimum_size = Vector2(24, 20)
+layout_mode = 2
+offset_left = 6.0
+offset_right = 30.0
+offset_bottom = 38.0
+texture = ExtResource("20")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="bg/popup/leaderboard_button"]
+layout_mode = 2
+offset_left = 33.0
+offset_top = 11.0
+offset_right = 170.0
+offset_bottom = 28.0
+theme_override_colors/font_outline_color = Color(0.490196, 0.356863, 0.0313726, 1)
+theme_override_font_sizes/font_size = 13
+text = "UARENA_VIEW_LB"
+horizontal_alignment = 1
+text_overrun_behavior = 1
+
+[node name="animation" type="AnimationPlayer" parent="bg"]
+unique_name_in_owner = true
+root_node = NodePath("../..")
+libraries = {
+&"": SubResource("AnimationLibrary_gqpo6")
+}
+
+[node name="mtimer" type="Timer" parent="bg"]
+unique_name_in_owner = true
+one_shot = true
+
+[connection signal="timeout" from="bg/popup/footer/time_left/timer" to="." method="_on_timer_timeout"]
+[connection signal="pressed" from="bg/popup/instant_heal" to="." method="_on_instant_heal_pressed"]
+[connection signal="pressed" from="bg/popup/join" to="." method="_on_join_pressed"]
+[connection signal="pressed" from="bg/popup/close" to="." method="_on_close_pressed"]
+[connection signal="pressed" from="bg/popup/leaderboard_button" to="." method="_on_leaderboard_button_pressed"]
+[connection signal="timeout" from="bg/mtimer" to="." method="_on_mtimer_timeout"]

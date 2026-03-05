@@ -1,0 +1,263 @@
+[gd_scene load_steps=15 format=3 uid="uid://cbmab2uwtaukj"]
+
+[ext_resource type="Script" uid="uid://c304c3mtje36h" path="res://scenes/collections/collections.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b0pbusw3hjdt2" path="res://assets/scenes/common/ButtonBGDarkLightBlue3Corner.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://drhjoj51kpeqe" path="res://scenes/common_ui/buttons/close_button.tscn" id="3"]
+[ext_resource type="Texture2D" uid="uid://d0pj7a2ldwul3" path="res://assets/scenes/common/ButtonBGDarkGreen.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://ffmg3mk046h7" path="res://assets/scenes/manage/CheckboxGreenTrue.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://nbc56nu5r0vs" path="res://assets/scenes/filters/Checkbox.png" id="6"]
+[ext_resource type="Theme" uid="uid://4aauhfxi7pha" path="res://scenes/level/scrollbar.tres" id="7"]
+[ext_resource type="Script" uid="uid://dcoqdsgcqobl6" path="res://addons/tattomoosa.spinner/spinner.gd" id="8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_edff1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2sa1c"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_akphw"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_nqxty"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_u3512"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_42o3s"]
+
+[node name="Collections" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.333333)
+
+[node name="popup" type="NinePatchRect" parent="bg"]
+unique_name_in_owner = true
+top_level = true
+custom_minimum_size = Vector2(332, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -277.5
+offset_top = -206.0
+offset_right = 277.5
+offset_bottom = 206.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+patch_margin_left = 26
+patch_margin_top = 21
+patch_margin_right = 10
+patch_margin_bottom = 7
+
+[node name="close" parent="bg/popup" instance=ExtResource("3")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 530.0
+offset_top = -14.0
+offset_right = 577.0
+offset_bottom = 37.0
+
+[node name="title" type="NinePatchRect" parent="bg/popup"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 4.0
+offset_top = -34.0
+offset_right = 174.0
+offset_bottom = 26.0
+texture = ExtResource("4")
+patch_margin_left = 6
+patch_margin_top = 7
+patch_margin_right = 6
+patch_margin_bottom = 7
+
+[node name="title_text" type="Label" parent="bg/popup/title"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 170.0
+offset_bottom = 42.0
+theme_override_colors/font_outline_color = Color(0.188235, 0.262745, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 18
+text = "Collections"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="hide" type="HBoxContainer" parent="bg/popup"]
+layout_mode = 0
+offset_left = 392.5
+offset_top = 364.0
+offset_right = 518.5
+offset_bottom = 404.0
+theme_override_constants/separation = 8
+
+[node name="checkbox" type="CheckBox" parent="bg/popup/hide"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_edff1")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_2sa1c")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_akphw")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_nqxty")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_u3512")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_42o3s")
+theme_override_icons/checked = ExtResource("5")
+theme_override_icons/unchecked = ExtResource("6")
+theme_override_icons/checked_disabled = ExtResource("5")
+theme_override_icons/unchecked_disabled = ExtResource("6")
+disabled = true
+
+[node name="Label" type="Label" parent="bg/popup/hide"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Hide Claimed"
+
+[node name="scroll" type="ScrollContainer" parent="bg/popup"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -252.5
+offset_top = -151.0
+offset_right = 255.5
+offset_bottom = 154.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("7")
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="collections" type="VBoxContainer" parent="bg/popup/scroll"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="progress" type="Control" parent="bg/popup"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Spinner" type="Range" parent="bg/popup/progress"]
+_import_path = NodePath("")
+unique_name_in_owner = false
+process_mode = 0
+process_priority = 0
+process_physics_priority = 0
+process_thread_group = 0
+physics_interpolation_mode = 2
+auto_translate_mode = 0
+editor_description = ""
+visible = true
+modulate = Color(1, 1, 1, 1)
+self_modulate = Color(1, 1, 1, 1)
+show_behind_parent = false
+top_level = false
+clip_children = 0
+light_mask = 1
+visibility_layer = 1
+z_index = 0
+z_as_relative = true
+y_sort_enabled = false
+texture_filter = 0
+texture_repeat = 0
+material = null
+use_parent_material = false
+clip_contents = true
+custom_minimum_size = Vector2(16, 16)
+layout_direction = 0
+layout_mode = 0
+anchors_preset = 0
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 40.0
+offset_bottom = 40.0
+grow_horizontal = 1
+grow_vertical = 1
+rotation = 0.0
+scale = Vector2(1, 1)
+pivot_offset = Vector2(0, 0)
+size_flags_horizontal = 1
+size_flags_vertical = 1
+size_flags_stretch_ratio = 1.0
+localize_numeral_system = true
+tooltip_text = ""
+tooltip_auto_translate_mode = 0
+focus_neighbor_left = NodePath("")
+focus_neighbor_top = NodePath("")
+focus_neighbor_right = NodePath("")
+focus_neighbor_bottom = NodePath("")
+focus_next = NodePath("")
+focus_previous = NodePath("")
+focus_mode = 0
+mouse_filter = 0
+mouse_force_pass_scroll_events = true
+mouse_default_cursor_shape = 0
+theme = null
+theme_type_variation = &""
+min_value = 0.0
+max_value = 100.0
+step = 1.0
+value = 0.0
+exp_edit = false
+rounded = false
+allow_greater = false
+allow_lesser = false
+script = ExtResource("8")
+color_progress = Color(0.14902, 0.227451, 0.305882, 1)
+color_background = Color(0, 0, 0, 0)
+metadata/_custom_type_script = "uid://dcoqdsgcqobl6"
+
+[node name="progres_label" type="Label" parent="bg/popup/progress"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = -27.0
+offset_top = 49.0
+offset_right = 75.0
+offset_bottom = 72.0
+theme_override_font_sizes/font_size = 20
+text = "GLOADING"
+text_overrun_behavior = 1
+
+[node name="header" type="Label" parent="bg/popup"]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 20.0
+offset_right = 522.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 14
+text = "Exchange groups of Miscrits with the collector and earn Rewards!"
+autowrap_mode = 2
+
+[connection signal="pressed" from="bg/popup/close" to="." method="_on_close_pressed"]
+[connection signal="toggled" from="bg/popup/hide/checkbox" to="." method="_on_checkbox_toggled"]

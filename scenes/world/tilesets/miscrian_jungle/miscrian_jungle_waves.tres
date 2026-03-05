@@ -1,0 +1,40 @@
+[gd_resource type="TileSet" load_steps=18 format=3 uid="uid://ccki45c0mle2f"]
+
+[ext_resource type="PackedScene" uid="uid://bk3ebnmx0xo5d" path="res://scenes/world/locations/miscrian_jungle/effects/river_waves_small_a.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://dkepbnrb5e8tp" path="res://scenes/world/locations/miscrian_jungle/effects/river_waves_small_a_flip_y.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://3glmnlft6c6r" path="res://scenes/world/locations/miscrian_jungle/effects/river_waves_small_b_flip_xy.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://uq10cnyj4b3" path="res://scenes/world/locations/miscrian_jungle/effects/river_waves_small_b_flip_y.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://dhjl6ibelak0l" path="res://scenes/world/locations/miscrian_jungle/effects/river_waves_large_flip_xy.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://sjknvijdlifw" path="res://scenes/world/locations/miscrian_jungle/effects/river_waves_medium_flip_xy.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://x0oho18r2kco" path="res://scenes/world/locations/miscrian_jungle/effects/river_waves_medium_flip_y.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://dy13260wg2cla" path="res://scenes/world/locations/miscrian_jungle/effects/river_waves_large_flip_y.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://bffxnwb86bqk8" path="res://scenes/world/locations/miscrian_jungle/effects/river_waves_small_b.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://cw80e8vompoj1" path="res://scenes/world/locations/miscrian_jungle/effects/river_waves_small_a_flip_x.tscn" id="10"]
+[ext_resource type="PackedScene" uid="uid://p02bbenrfc6s" path="res://scenes/world/locations/miscrian_jungle/effects/river_waves_small_b_flip_x.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://bwbr4ll0obsx" path="res://scenes/world/locations/miscrian_jungle/effects/river_waves_large.tscn" id="12"]
+[ext_resource type="PackedScene" uid="uid://cvct0yqge07g7" path="res://scenes/world/locations/miscrian_jungle/effects/river_waves_medium.tscn" id="13"]
+[ext_resource type="PackedScene" uid="uid://4x11ldwprh7h" path="res://scenes/world/locations/miscrian_jungle/effects/river_waves_large_flip_x.tscn" id="14"]
+[ext_resource type="PackedScene" uid="uid://qy1tnpb8ywpk" path="res://scenes/world/locations/miscrian_jungle/effects/river_waves_medium_flip_x.tscn" id="15"]
+[ext_resource type="PackedScene" uid="uid://crc83wnkrodaw" path="res://scenes/world/locations/miscrian_jungle/effects/river_waves_small_a_flip_xy.tscn" id="16"]
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_ks6nm"]
+resource_name = "waves"
+scenes/1/scene = ExtResource("1")
+scenes/2/scene = ExtResource("9")
+scenes/3/scene = ExtResource("10")
+scenes/4/scene = ExtResource("11")
+scenes/5/scene = ExtResource("12")
+scenes/6/scene = ExtResource("13")
+scenes/7/scene = ExtResource("14")
+scenes/8/scene = ExtResource("15")
+scenes/9/scene = ExtResource("16")
+scenes/10/scene = ExtResource("2")
+scenes/11/scene = ExtResource("3")
+scenes/12/scene = ExtResource("4")
+scenes/13/scene = ExtResource("5")
+scenes/14/scene = ExtResource("6")
+scenes/15/scene = ExtResource("7")
+scenes/16/scene = ExtResource("8")
+
+[resource]
+sources/0 = SubResource("TileSetScenesCollectionSource_ks6nm")

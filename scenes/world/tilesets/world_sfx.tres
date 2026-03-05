@@ -1,0 +1,84 @@
+[gd_resource type="TileSet" load_steps=38 format=3 uid="uid://bjaue2h234hti"]
+
+[ext_resource type="PackedScene" uid="uid://cnd1cwe17wmdw" path="res://scenes/world/locations/common/effects/waves/wave_1.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://dshghtutplvc2" path="res://scenes/world/locations/common/effects/waves/wave_5b.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://bxp55o7ifvctj" path="res://scenes/world/locations/common/effects/waves/wave_6.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://bwhdxirl8wlix" path="res://scenes/world/locations/common/effects/waves/wave_6b.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://c1syvo174d441" path="res://scenes/world/locations/common/effects/waves/wave_7.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://b53ht114b0pw6" path="res://scenes/world/locations/common/effects/waves/wave_7b.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://bv8l4b32axayk" path="res://scenes/world/locations/common/effects/waves/wave_decal_1.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://doem2tnik2pfj" path="res://scenes/world/locations/common/effects/waves/wave_decal_2.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://b2bwjpaok8oq0" path="res://scenes/world/locations/common/effects/waves/wave_3b_reversed.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://bmao404s3bde5" path="res://scenes/world/locations/common/effects/waves/wave_3_reversed.tscn" id="10"]
+[ext_resource type="PackedScene" uid="uid://cju2aahyu5ax0" path="res://scenes/world/locations/common/effects/waves/wave_1b.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://olhfc4ji24dp" path="res://scenes/world/locations/common/effects/waves/wave_2.tscn" id="12"]
+[ext_resource type="PackedScene" uid="uid://ctigkds78y3g4" path="res://scenes/world/locations/common/effects/waves/wave_2b.tscn" id="13"]
+[ext_resource type="PackedScene" uid="uid://bk6qxr6gy4bdc" path="res://scenes/world/locations/common/effects/waves/wave_3.tscn" id="14"]
+[ext_resource type="PackedScene" uid="uid://c41g85ty4eq6k" path="res://scenes/world/locations/common/effects/waves/wave_3b.tscn" id="15"]
+[ext_resource type="PackedScene" uid="uid://cl3kuak3f1mao" path="res://scenes/world/locations/common/effects/waves/wave_4.tscn" id="16"]
+[ext_resource type="PackedScene" uid="uid://b4isnwp6xksee" path="res://scenes/world/locations/common/effects/waves/wave_4b.tscn" id="17"]
+[ext_resource type="PackedScene" uid="uid://bk0jjxdbbuxxl" path="res://scenes/world/locations/common/effects/waves/wave_5.tscn" id="18"]
+[ext_resource type="PackedScene" uid="uid://c3slaht4urtvv" path="res://scenes/world/locations/common/effects/river/angle.tscn" id="19"]
+[ext_resource type="PackedScene" uid="uid://fr2kueyf6i5n" path="res://scenes/world/locations/common/effects/river/small-round-bottom_f.tscn" id="20"]
+[ext_resource type="PackedScene" uid="uid://c2ne668hlj2ov" path="res://scenes/world/locations/common/effects/river/soft-bend.tscn" id="21"]
+[ext_resource type="PackedScene" uid="uid://c3768q2sny622" path="res://scenes/world/locations/common/effects/river/soft-bend_f.tscn" id="22"]
+[ext_resource type="PackedScene" uid="uid://cbn6efpn85tkb" path="res://scenes/world/locations/common/effects/river/straight.tscn" id="23"]
+[ext_resource type="PackedScene" uid="uid://nf4mk2t51ey" path="res://scenes/world/locations/common/effects/river/straight_f.tscn" id="24"]
+[ext_resource type="PackedScene" uid="uid://cqnv8h17iawl4" path="res://scenes/world/locations/common/effects/river/angle_f.tscn" id="25"]
+[ext_resource type="PackedScene" uid="uid://6vy0auon1v44" path="res://scenes/world/locations/common/effects/river/lrg-angle.tscn" id="26"]
+[ext_resource type="PackedScene" uid="uid://bnoxv4kjpbh50" path="res://scenes/world/locations/common/effects/river/lrg-angle_f.tscn" id="27"]
+[ext_resource type="PackedScene" uid="uid://cfnsyinws8wj7" path="res://scenes/world/locations/common/effects/river/lrg-top.tscn" id="28"]
+[ext_resource type="PackedScene" uid="uid://bxqm1amnysrbr" path="res://scenes/world/locations/common/effects/river/lrg-top_f.tscn" id="29"]
+[ext_resource type="PackedScene" uid="uid://cl30nl0kyrog1" path="res://scenes/world/locations/common/effects/river/side.tscn" id="30"]
+[ext_resource type="PackedScene" uid="uid://di3sohvkirq1d" path="res://scenes/world/locations/common/effects/river/side_f.tscn" id="31"]
+[ext_resource type="PackedScene" uid="uid://buwapde4f0ncv" path="res://scenes/world/locations/common/effects/river/small-round-bottom.tscn" id="32"]
+[ext_resource type="PackedScene" uid="uid://dkiq4rqwtp7e8" path="res://scenes/world/locations/common/effects/sparkles.tscn" id="33"]
+[ext_resource type="PackedScene" uid="uid://be176p3byale3" path="res://scenes/world/locations/common/effects/mudslide.tscn" id="34"]
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_tv48e"]
+resource_name = "waves"
+scenes/1/scene = ExtResource("1")
+scenes/2/scene = ExtResource("11")
+scenes/3/scene = ExtResource("12")
+scenes/4/scene = ExtResource("13")
+scenes/5/scene = ExtResource("14")
+scenes/6/scene = ExtResource("15")
+scenes/7/scene = ExtResource("16")
+scenes/8/scene = ExtResource("17")
+scenes/9/scene = ExtResource("18")
+scenes/10/scene = ExtResource("2")
+scenes/11/scene = ExtResource("3")
+scenes/12/scene = ExtResource("4")
+scenes/13/scene = ExtResource("5")
+scenes/14/scene = ExtResource("6")
+scenes/15/scene = ExtResource("7")
+scenes/16/scene = ExtResource("8")
+scenes/17/scene = ExtResource("9")
+scenes/18/scene = ExtResource("10")
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_rnil0"]
+resource_name = "river"
+scenes/1/scene = ExtResource("19")
+scenes/2/scene = ExtResource("25")
+scenes/3/scene = ExtResource("26")
+scenes/4/scene = ExtResource("27")
+scenes/5/scene = ExtResource("28")
+scenes/6/scene = ExtResource("29")
+scenes/7/scene = ExtResource("30")
+scenes/8/scene = ExtResource("31")
+scenes/9/scene = ExtResource("32")
+scenes/10/scene = ExtResource("20")
+scenes/11/scene = ExtResource("21")
+scenes/12/scene = ExtResource("22")
+scenes/13/scene = ExtResource("23")
+scenes/14/scene = ExtResource("24")
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_grf7w"]
+resource_name = "other"
+scenes/1/scene = ExtResource("33")
+scenes/2/scene = ExtResource("34")
+
+[resource]
+sources/0 = SubResource("TileSetScenesCollectionSource_tv48e")
+sources/1 = SubResource("TileSetScenesCollectionSource_rnil0")
+sources/2 = SubResource("TileSetScenesCollectionSource_grf7w")

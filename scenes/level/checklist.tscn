@@ -1,0 +1,155 @@
+[gd_scene load_steps=7 format=3 uid="uid://b8r2ym4m6m6df"]
+
+[ext_resource type="Script" uid="uid://dy31gvk2npcs" path="res://scenes/level/checklist.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://brg1nywngu07c" path="res://assets/scenes/common/ButtonBGLightBlue.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://beoiwj2fdqsce" path="res://assets/scenes/common/RankBGLarge.png" id="3"]
+[ext_resource type="Script" uid="uid://baffx0iqnp4pl" path="res://singletons/autosizer.gd" id="4"]
+[ext_resource type="Theme" uid="uid://4aauhfxi7pha" path="res://scenes/level/scrollbar.tres" id="5"]
+[ext_resource type="PackedScene" uid="uid://drhjoj51kpeqe" path="res://scenes/common_ui/buttons/close_button.tscn" id="6"]
+
+[node name="Checklist" type="Control"]
+custom_minimum_size = Vector2(384, 360)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 384.0
+offset_bottom = 360.0
+script = ExtResource("1")
+
+[node name="bg" type="NinePatchRect" parent="."]
+custom_minimum_size = Vector2(384, 316)
+layout_mode = 0
+offset_top = 44.0
+offset_right = 384.0
+offset_bottom = 360.0
+texture = ExtResource("2")
+patch_margin_left = 6
+patch_margin_top = 8
+patch_margin_right = 6
+patch_margin_bottom = 8
+
+[node name="rankbg" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -13.0
+offset_right = 76.0
+offset_bottom = 82.0
+grow_horizontal = 2
+texture = ExtResource("3")
+stretch_mode = 2
+
+[node name="rank" type="Label" parent="rankbg"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -32.5
+offset_top = -17.0
+offset_right = 32.5
+offset_bottom = 23.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_shadow_color = Color(0.0392157, 0.278431, 0.109804, 1)
+theme_override_constants/shadow_outline_size = 10
+theme_override_font_sizes/font_size = 29
+text = "69"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("4")
+min_font_size = 15
+max_font_size = 29
+max_width = 60
+max_height = 40
+max_lines = 1
+metadata/_custom_type_script = ExtResource("4")
+
+[node name="evo_labels" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 118.0
+offset_top = 88.0
+offset_right = 355.0
+offset_bottom = 100.0
+theme_override_constants/separation = 3
+
+[node name="evo1" type="Label" parent="evo_labels"]
+custom_minimum_size = Vector2(57, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.117647, 0.203922, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 10
+text = "Evo 1"
+horizontal_alignment = 1
+
+[node name="evo2" type="Label" parent="evo_labels"]
+custom_minimum_size = Vector2(57, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.117647, 0.203922, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 10
+text = "Evo 2"
+horizontal_alignment = 1
+
+[node name="evo3" type="Label" parent="evo_labels"]
+custom_minimum_size = Vector2(57, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.117647, 0.203922, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 10
+text = "Evo 3"
+horizontal_alignment = 1
+
+[node name="evo4" type="Label" parent="evo_labels"]
+custom_minimum_size = Vector2(57, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.117647, 0.203922, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 10
+text = "Evo 4"
+horizontal_alignment = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(290, 212)
+layout_mode = 2
+offset_left = 74.0
+offset_top = 100.0
+offset_right = 375.0
+offset_bottom = 312.0
+theme = ExtResource("5")
+horizontal_scroll_mode = 3
+vertical_scroll_mode = 2
+
+[node name="evos" type="VBoxContainer" parent="ScrollContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(277, 200)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 3
+
+[node name="text" type="Label" parent="."]
+layout_mode = 0
+offset_left = 107.0
+offset_top = 320.0
+offset_right = 337.0
+offset_bottom = 347.0
+theme_override_colors/font_color = Color(0.117647, 0.203922, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 10
+text = "ULEVEL_CHECKLIST_MESSAGE"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="close" parent="." instance=ExtResource("6")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 359.0
+offset_top = 23.0
+offset_right = 406.0
+offset_bottom = 74.0
+
+[connection signal="pressed" from="close" to="." method="_on_close_pressed"]

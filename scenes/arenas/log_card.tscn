@@ -1,0 +1,250 @@
+[gd_scene load_steps=7 format=3 uid="uid://d1l06pctvwv7p"]
+
+[ext_resource type="Script" uid="uid://dwrue4xqnu2up" path="res://scenes/arenas/log_card.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://biuce4efup0m6" path="res://assets/scenes/common/ButtonBGLightBlue2.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://8eoskqwn8gwd" path="res://assets/scenes/main_ui/WorldNeighborAvatarBG.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://c2lv1qv7kcr1b" path="res://assets/scenes/main_ui/siloption_2.png" id="4"]
+[ext_resource type="Script" uid="uid://baffx0iqnp4pl" path="res://singletons/autosizer.gd" id="5"]
+[ext_resource type="PackedScene" uid="uid://mdsyeiv4wibr" path="res://scenes/arenas/log_miscrit.tscn" id="6"]
+
+[node name="LogCard" type="Control"]
+custom_minimum_size = Vector2(430, 113)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 430.0
+offset_bottom = 113.0
+mouse_filter = 1
+script = ExtResource("1")
+
+[node name="bg" type="NinePatchRect" parent="."]
+custom_minimum_size = Vector2(430, 113)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+texture = ExtResource("2")
+patch_margin_left = 6
+patch_margin_top = 9
+patch_margin_right = 6
+patch_margin_bottom = 9
+
+[node name="player1_info" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 2.0
+offset_right = -9.0
+offset_bottom = -71.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="bg" type="TextureRect" parent="player1_info"]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("3")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="player1_avatar" type="TextureRect" parent="player1_info/bg"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -14.0
+offset_top = -14.0
+offset_right = 14.0
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4")
+expand_mode = 1
+
+[node name="player1_name" type="Label" parent="player1_info"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+size_flags_horizontal = 5
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 16
+text = "Abcd"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("5")
+min_font_size = 10
+max_font_size = 16
+max_width = 170
+max_height = 18
+max_lines = 1
+metadata/_custom_type_script = ExtResource("5")
+
+[node name="player1_points" type="Label" parent="player1_info"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 5
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.360784, 0.478431, 0.572549, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 16
+text = "+40"
+horizontal_alignment = 1
+vertical_alignment = 2
+script = ExtResource("5")
+min_font_size = 10
+max_width = 170
+curr_alignment = 0
+metadata/_custom_type_script = ExtResource("5")
+
+[node name="player2_info" type="HBoxContainer" parent="."]
+layout_direction = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 9.0
+offset_top = 70.0
+offset_right = -12.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+alignment = 2
+
+[node name="player2_points" type="Label" parent="player2_info"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 5
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.360784, 0.478431, 0.572549, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 16
+text = "+40"
+horizontal_alignment = 1
+vertical_alignment = 2
+script = ExtResource("5")
+min_font_size = 10
+max_width = 170
+curr_alignment = 0
+metadata/_custom_type_script = ExtResource("5")
+
+[node name="player2_name" type="Label" parent="player2_info"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+size_flags_horizontal = 5
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 16
+text = "Abcd"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("5")
+min_font_size = 10
+max_font_size = 16
+max_width = 170
+max_height = 18
+max_lines = 1
+metadata/_custom_type_script = ExtResource("5")
+
+[node name="bg" type="TextureRect" parent="player2_info"]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("3")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="player2_avatar" type="TextureRect" parent="player2_info/bg"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -14.0
+offset_top = -14.0
+offset_right = 14.0
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4")
+expand_mode = 1
+
+[node name="miscrits" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 40.0
+offset_right = 427.0
+offset_bottom = 70.0
+alignment = 1
+
+[node name="player1_team" type="HBoxContainer" parent="miscrits"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="LogMiscrit" parent="miscrits/player1_team" instance=ExtResource("6")]
+layout_mode = 2
+mouse_filter = 1
+
+[node name="LogMiscrit2" parent="miscrits/player1_team" instance=ExtResource("6")]
+layout_mode = 2
+mouse_filter = 1
+
+[node name="LogMiscrit3" parent="miscrits/player1_team" instance=ExtResource("6")]
+layout_mode = 2
+mouse_filter = 1
+
+[node name="LogMiscrit4" parent="miscrits/player1_team" instance=ExtResource("6")]
+layout_mode = 2
+mouse_filter = 1
+
+[node name="vs" type="Label" parent="miscrits"]
+custom_minimum_size = Vector2(60, 30)
+layout_mode = 2
+mouse_filter = 1
+theme_override_font_sizes/font_size = 24
+text = "vs"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="player2_team" type="HBoxContainer" parent="miscrits"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="LogMiscrit" parent="miscrits/player2_team" instance=ExtResource("6")]
+layout_mode = 2
+mouse_filter = 1
+
+[node name="LogMiscrit2" parent="miscrits/player2_team" instance=ExtResource("6")]
+layout_mode = 2
+mouse_filter = 1
+
+[node name="LogMiscrit3" parent="miscrits/player2_team" instance=ExtResource("6")]
+layout_mode = 2
+mouse_filter = 1
+
+[node name="LogMiscrit4" parent="miscrits/player2_team" instance=ExtResource("6")]
+layout_mode = 2
+mouse_filter = 1
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

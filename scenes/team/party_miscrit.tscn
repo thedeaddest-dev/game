@@ -1,0 +1,77 @@
+[gd_scene load_steps=5 format=3 uid="uid://dsxr13aayeisl"]
+
+[ext_resource type="Texture2D" uid="uid://dfxobucaaho5t" path="res://assets/scenes/team/PartyBlock.png" id="1"]
+[ext_resource type="Script" uid="uid://dt3iyxryfnvk0" path="res://scenes/team/party_miscrit.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://dxgsnycl7w1op" path="res://assets/elite_patriot_back.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://dae4wxqyka00m" path="res://scenes/common_ui/team_container.tscn" id="4"]
+
+[node name="party_miscrit" type="TextureRect"]
+custom_minimum_size = Vector2(175, 0)
+texture = ExtResource("1")
+script = ExtResource("2")
+
+[node name="add_label" type="Label" parent="."]
+unique_name_in_owner = true
+self_modulate = Color(1, 1, 1, 0.470588)
+custom_minimum_size = Vector2(55, 0)
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -9.0
+offset_bottom = 9.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.450671, 0.533922, 0.633977, 1)
+theme_override_constants/outline_size = 0
+text = "UMAINUI_TEAM_ADD_MISCRIT"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="index" type="Label" parent="."]
+unique_name_in_owner = true
+self_modulate = Color(1, 1, 1, 0.470588)
+layout_mode = 1
+offset_top = 3.0
+offset_right = 22.0
+offset_bottom = 25.0
+theme_override_colors/font_color = Color(0.437132, 0.519982, 0.619524, 1)
+theme_override_constants/outline_size = 0
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="image" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -68.5
+offset_top = -99.5
+offset_right = 69.5
+offset_bottom = 17.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="team_container" parent="." instance=ExtResource("4")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -81.5
+offset_top = -84.0
+offset_right = 81.5
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 0

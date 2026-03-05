@@ -1,0 +1,120 @@
+[gd_resource type="TileSet" load_steps=57 format=3 uid="uid://b6d6o4xfxkced"]
+
+[ext_resource type="PackedScene" uid="uid://cren6bshj0xp8" path="res://scenes/world/locations/common/tile_scenes/side/lower_left_tree_1.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://o6f2b0k6ic8y" path="res://scenes/world/locations/common/tile_scenes/side/upper_right_tree_1.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://dvfkm5l4jmcce" path="res://scenes/world/locations/common/tile_scenes/side/upper_right_tree_2.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://dw0sg86hrgdsr" path="res://scenes/world/locations/common/tile_scenes/side/upper_right_tree_3.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://c6g0vdw84gttu" path="res://scenes/world/locations/forest/objects/not_searchable/lily1.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://iql3jmu6086v" path="res://scenes/world/locations/forest/objects/not_searchable/lily2.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://8kejei2xqgml" path="res://scenes/world/locations/common/objects/not_searchable/SideTrees1.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://bivvbgpmxgk4p" path="res://scenes/world/locations/common/tile_scenes/side/lower_left_tree_2.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://djdcfxd8i2orv" path="res://scenes/world/locations/common/tile_scenes/side/lower_left_tree_3.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://bca8uk1oynkp4" path="res://scenes/world/locations/common/tile_scenes/side/lower_right_tree_1.tscn" id="10"]
+[ext_resource type="PackedScene" uid="uid://bonkciqkuyxss" path="res://scenes/world/locations/common/tile_scenes/side/lower_right_tree_2.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://hsmfovc103pq" path="res://scenes/world/locations/common/tile_scenes/side/lower_right_tree_3.tscn" id="12"]
+[ext_resource type="PackedScene" uid="uid://nla7u5vdkag5" path="res://scenes/world/locations/common/tile_scenes/side/upper_left_tree_1.tscn" id="13"]
+[ext_resource type="PackedScene" uid="uid://b6xdy8i5srq3a" path="res://scenes/world/locations/common/tile_scenes/side/upper_left_tree_2.tscn" id="14"]
+[ext_resource type="PackedScene" uid="uid://cb1vu7qluypu8" path="res://scenes/world/locations/common/tile_scenes/side/upper_left_tree_3.tscn" id="15"]
+[ext_resource type="PackedScene" uid="uid://di6oe23vc10c7" path="res://scenes/world/locations/forest/objects/searchable/flowers2.tscn" id="16"]
+[ext_resource type="PackedScene" uid="uid://cmpjr586o203d" path="res://scenes/world/locations/forest/objects/searchable/flowers3.tscn" id="17"]
+[ext_resource type="PackedScene" uid="uid://dn6sif3iamij" path="res://scenes/world/locations/forest/objects/searchable/flowers4.tscn" id="18"]
+[ext_resource type="PackedScene" uid="uid://cygyeau7k80c3" path="res://scenes/world/locations/forest/objects/searchable/flowers5.tscn" id="19"]
+[ext_resource type="PackedScene" uid="uid://b1vg7dke07hci" path="res://scenes/world/locations/forest/objects/searchable/flowers6.tscn" id="20"]
+[ext_resource type="PackedScene" uid="uid://bd7jgjk0yv477" path="res://scenes/world/locations/forest/objects/searchable/largetree.tscn" id="21"]
+[ext_resource type="PackedScene" uid="uid://bo7cdhnrk2v20" path="res://scenes/world/locations/forest/objects/searchable/log1.tscn" id="22"]
+[ext_resource type="PackedScene" uid="uid://34wc0lly1f4n" path="res://scenes/world/locations/forest/objects/searchable/log2.tscn" id="23"]
+[ext_resource type="PackedScene" uid="uid://ddbdxxjq4ypfo" path="res://scenes/world/locations/forest/objects/searchable/reeds1.tscn" id="24"]
+[ext_resource type="PackedScene" uid="uid://cvhv26s6k710r" path="res://scenes/world/locations/forest/objects/searchable/reeds2.tscn" id="25"]
+[ext_resource type="PackedScene" uid="uid://bbo6n2ge8vrn6" path="res://scenes/world/locations/forest/objects/searchable/bush1.tscn" id="26"]
+[ext_resource type="PackedScene" uid="uid://cbdcoxjeet3dx" path="res://scenes/world/locations/forest/objects/searchable/reeds3.tscn" id="27"]
+[ext_resource type="PackedScene" uid="uid://b7jd1fm0xrjsr" path="res://scenes/world/locations/forest/objects/searchable/reeds4.tscn" id="28"]
+[ext_resource type="PackedScene" uid="uid://cbdjbbnr2suok" path="res://scenes/world/locations/forest/objects/searchable/rock1.tscn" id="29"]
+[ext_resource type="PackedScene" uid="uid://duhbcmi4rwvqp" path="res://scenes/world/locations/forest/objects/searchable/rock2.tscn" id="30"]
+[ext_resource type="PackedScene" uid="uid://cv68thqfl4kdl" path="res://scenes/world/locations/forest/objects/searchable/rock3.tscn" id="31"]
+[ext_resource type="PackedScene" uid="uid://db061myclej67" path="res://scenes/world/locations/forest/objects/searchable/rock4.tscn" id="32"]
+[ext_resource type="PackedScene" uid="uid://dg26c53lnn3fl" path="res://scenes/world/locations/forest/objects/searchable/rock5.tscn" id="33"]
+[ext_resource type="PackedScene" uid="uid://cxq5r6ayrla6e" path="res://scenes/world/locations/forest/objects/searchable/rock6.tscn" id="34"]
+[ext_resource type="PackedScene" uid="uid://crbem7ab1j41m" path="res://scenes/world/locations/forest/objects/searchable/stump1.tscn" id="35"]
+[ext_resource type="PackedScene" uid="uid://brh6ayv3qsgqc" path="res://scenes/world/locations/forest/objects/searchable/stump2.tscn" id="36"]
+[ext_resource type="PackedScene" uid="uid://bgb5xo4tpn8n0" path="res://scenes/world/locations/forest/objects/searchable/bush2.tscn" id="37"]
+[ext_resource type="PackedScene" uid="uid://cjeh8dfd8os6l" path="res://scenes/world/locations/forest/objects/searchable/stump3.tscn" id="38"]
+[ext_resource type="PackedScene" uid="uid://ds7ghkn58vyso" path="res://scenes/world/locations/forest/objects/searchable/tree1.tscn" id="39"]
+[ext_resource type="PackedScene" uid="uid://b4vtlehdne2s4" path="res://scenes/world/locations/forest/objects/searchable/tree2.tscn" id="40"]
+[ext_resource type="PackedScene" uid="uid://b8nvf1eunglix" path="res://scenes/world/locations/forest/objects/searchable/tree3.tscn" id="41"]
+[ext_resource type="PackedScene" uid="uid://d07fkx7sn4qsh" path="res://scenes/world/locations/forest/objects/searchable/tree4.tscn" id="42"]
+[ext_resource type="PackedScene" uid="uid://dr1o6op7gjqil" path="res://scenes/world/locations/forest/objects/searchable/tree5.tscn" id="43"]
+[ext_resource type="PackedScene" uid="uid://bkj5o6agy45hf" path="res://scenes/world/locations/forest/objects/searchable/tree6.tscn" id="44"]
+[ext_resource type="PackedScene" uid="uid://cr8dxtvptuthn" path="res://scenes/world/locations/forest/objects/searchable/tree7.tscn" id="45"]
+[ext_resource type="PackedScene" uid="uid://t2u34mwlbw6x" path="res://scenes/world/locations/forest/objects/searchable/tree8.tscn" id="46"]
+[ext_resource type="PackedScene" uid="uid://dge1e0n4ljcdw" path="res://scenes/world/locations/forest/objects/searchable/wood1.tscn" id="47"]
+[ext_resource type="PackedScene" uid="uid://bsrockwls2ym6" path="res://scenes/world/locations/forest/objects/searchable/bush3.tscn" id="48"]
+[ext_resource type="PackedScene" uid="uid://bkxbrsko6h53d" path="res://scenes/world/locations/common/objects/searchable/crate.tscn" id="49"]
+[ext_resource type="PackedScene" uid="uid://bw77lilbowyrp" path="res://scenes/world/locations/common/objects/searchable/crops1.tscn" id="50"]
+[ext_resource type="PackedScene" uid="uid://s8l0huc45wc6" path="res://scenes/world/locations/common/objects/searchable/crops2.tscn" id="51"]
+[ext_resource type="PackedScene" uid="uid://dj4ywl7yuc4pa" path="res://scenes/world/locations/common/objects/searchable/crops3.tscn" id="52"]
+[ext_resource type="PackedScene" uid="uid://ce00kj2okjt3i" path="res://scenes/world/locations/forest/objects/searchable/bush4.tscn" id="53"]
+[ext_resource type="PackedScene" uid="uid://cqxkplf8vdluc" path="res://scenes/world/locations/forest/objects/searchable/flowers1.tscn" id="54"]
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_xa4ug"]
+resource_name = "Side_Forest"
+scenes/1/scene = ExtResource("1")
+scenes/2/scene = ExtResource("8")
+scenes/3/scene = ExtResource("9")
+scenes/4/scene = ExtResource("10")
+scenes/5/scene = ExtResource("11")
+scenes/6/scene = ExtResource("12")
+scenes/7/scene = ExtResource("13")
+scenes/8/scene = ExtResource("14")
+scenes/9/scene = ExtResource("15")
+scenes/10/scene = ExtResource("2")
+scenes/11/scene = ExtResource("3")
+scenes/12/scene = ExtResource("4")
+scenes/13/scene = ExtResource("5")
+scenes/14/scene = ExtResource("6")
+scenes/16/scene = ExtResource("7")
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_700k7"]
+resource_name = "Forest"
+scenes/2/scene = ExtResource("26")
+scenes/3/scene = ExtResource("37")
+scenes/4/scene = ExtResource("48")
+scenes/5/scene = ExtResource("53")
+scenes/9/scene = ExtResource("54")
+scenes/10/scene = ExtResource("16")
+scenes/11/scene = ExtResource("17")
+scenes/12/scene = ExtResource("18")
+scenes/13/scene = ExtResource("19")
+scenes/14/scene = ExtResource("20")
+scenes/15/scene = ExtResource("21")
+scenes/16/scene = ExtResource("22")
+scenes/17/scene = ExtResource("23")
+scenes/18/scene = ExtResource("24")
+scenes/19/scene = ExtResource("25")
+scenes/20/scene = ExtResource("27")
+scenes/21/scene = ExtResource("28")
+scenes/22/scene = ExtResource("29")
+scenes/23/scene = ExtResource("30")
+scenes/24/scene = ExtResource("31")
+scenes/25/scene = ExtResource("32")
+scenes/26/scene = ExtResource("33")
+scenes/27/scene = ExtResource("34")
+scenes/28/scene = ExtResource("35")
+scenes/29/scene = ExtResource("36")
+scenes/30/scene = ExtResource("38")
+scenes/31/scene = ExtResource("39")
+scenes/32/scene = ExtResource("40")
+scenes/33/scene = ExtResource("41")
+scenes/34/scene = ExtResource("42")
+scenes/35/scene = ExtResource("43")
+scenes/36/scene = ExtResource("44")
+scenes/37/scene = ExtResource("45")
+scenes/38/scene = ExtResource("46")
+scenes/39/scene = ExtResource("47")
+scenes/40/scene = ExtResource("49")
+scenes/41/scene = ExtResource("50")
+scenes/42/scene = ExtResource("51")
+scenes/43/scene = ExtResource("52")
+
+[resource]
+sources/1 = SubResource("TileSetScenesCollectionSource_700k7")
+sources/0 = SubResource("TileSetScenesCollectionSource_xa4ug")

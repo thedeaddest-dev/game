@@ -1,0 +1,207 @@
+[gd_scene load_steps=17 format=3 uid="uid://d22m34ghwj1y2"]
+
+[ext_resource type="Script" uid="uid://c3002036hxo0k" path="res://scenes/popup/confirm_capture.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://ds7roaf6cq4wr" path="res://assets/scenes/battle/ButtonBGCapture3Corner.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cpuaorsirbyh8" path="res://assets/scenes/battle/ButtonBGCapture.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://ksunc63d0ukf" path="res://assets/scenes/battle/FightCaptureTextPurchaseTitle.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://dyg273emkkufl" path="res://assets/scenes/battle/ContentBGCapture3Corner.png" id="5"]
+[ext_resource type="PackedScene" uid="uid://drhjoj51kpeqe" path="res://scenes/common_ui/buttons/close_button.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://bmodhrtaxjeop" path="res://assets/scenes/common/closebuttonlargebrown.png" id="7"]
+[ext_resource type="Script" uid="uid://ddg051ir4e0ba" path="res://scenes/common_ui/buttons/default_button.gd" id="8"]
+[ext_resource type="Texture2D" uid="uid://7oe40oxu1c0w" path="res://assets/scenes/common/ButtonBGEnchant.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://byuxvb8k8mwrq" path="res://assets/scenes/common/currency_platinum.png" id="10"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_eo0ln"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_kave5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xe8fi"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7ihen"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hum4c"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_itrsm"]
+
+[node name="ConfirmCapture" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.333333)
+
+[node name="popup" type="NinePatchRect" parent="bg"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -166.0
+offset_top = -58.0
+offset_right = 166.0
+offset_bottom = 58.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+patch_margin_left = 22
+patch_margin_top = 21
+patch_margin_right = 10
+patch_margin_bottom = 9
+
+[node name="title" type="NinePatchRect" parent="bg/popup"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 4.0
+offset_top = -34.0
+offset_right = 115.0
+offset_bottom = 26.0
+texture = ExtResource("3")
+patch_margin_left = 7
+patch_margin_top = 8
+patch_margin_right = 7
+patch_margin_bottom = 8
+
+[node name="title_img" type="TextureRect" parent="bg/popup/title"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -43.5
+offset_top = -22.0
+offset_right = 44.5
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4")
+stretch_mode = 2
+
+[node name="content" type="NinePatchRect" parent="bg/popup"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -159.0
+offset_top = -50.0
+offset_right = 159.0
+offset_bottom = 50.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5")
+patch_margin_left = 17
+patch_margin_top = 17
+patch_margin_right = 4
+patch_margin_bottom = 6
+
+[node name="message" type="Label" parent="bg/popup/content"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -149.0
+offset_top = -41.5
+offset_right = 149.0
+offset_bottom = 41.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 15
+text = "UCONFIRM_CAPTURE_MESSAGE"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="close" parent="bg/popup" instance=ExtResource("6")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 306.0
+offset_top = -18.0
+offset_right = 353.0
+offset_bottom = 33.0
+texture_normal = ExtResource("7")
+
+[node name="capture" type="Button" parent="bg/popup"]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -110.0
+offset_top = -4.0
+offset_right = 110.0
+offset_bottom = 36.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/focus = SubResource("StyleBoxEmpty_eo0ln")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_kave5")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_xe8fi")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_7ihen")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_hum4c")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_itrsm")
+flat = true
+script = ExtResource("8")
+currency = "platinum"
+metadata/_custom_type_script = "uid://ddg051ir4e0ba"
+
+[node name="NinePatchRect" type="NinePatchRect" parent="bg/popup/capture"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("9")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="bg/popup/capture"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -100.5
+offset_top = -20.0
+offset_right = 100.5
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="cost" type="Label" parent="bg/popup/capture/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.490196, 0.352941, 0.0705882, 1)
+
+[node name="TextureRect" type="TextureRect" parent="bg/popup/capture/HBoxContainer"]
+custom_minimum_size = Vector2(28, 23)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("10")
+expand_mode = 1
+stretch_mode = 4
+
+[connection signal="pressed" from="bg/popup/close" to="." method="_on_close_pressed"]
+[connection signal="pressed" from="bg/popup/capture" to="." method="_on_capture_pressed"]

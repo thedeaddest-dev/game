@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://nonehefrscwx"]
+
+[ext_resource type="PackedScene" uid="uid://ctbhi48oij744" path="res://scenes/world/base_objects/base_object_not_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://cxrxtp51fnn2u" path="res://assets/scenes/world/locations/vi_common/not_searchable/vi_mnt_7_ice.png" id="2"]
+
+[node name="object" instance=ExtResource("1")]
+
+[node name="sprite" parent="." index="0"]
+position = Vector2(1, -43)
+texture = ExtResource("2")

@@ -1,0 +1,27 @@
+[gd_scene load_steps=3 format=3 uid="uid://b7en38ia76yxu"]
+
+[ext_resource type="PackedScene" uid="uid://br1bub8haf53n" path="res://scenes/world/base_objects/base_guard.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://curtqjj141b68" path="res://assets/scenes/world/npc/guard_mountain.png" id="2"]
+
+[node name="base_guard" instance=ExtResource("1")]
+display_text = "Mountain Guard"
+npc_dialogue_name = "Mountain Guard"
+requirement = "nature_elementum"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(8, -71)
+texture = ExtResource("2")
+
+[node name="polygon" parent="." index="1"]
+offset_left = -32.0
+offset_top = -131.0
+offset_right = 46.0
+offset_bottom = 21.0
+metadata/_edit_lock_ = true
+
+[node name="target" parent="." index="2"]
+position = Vector2(2, 48)
+
+[node name="player_detector" parent="." index="3"]
+position = Vector2(-20, 45)
+polygon = PackedVector2Array(-122, 3, -109, 17, -1, -33, -17, -41)

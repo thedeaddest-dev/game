@@ -1,0 +1,68 @@
+[gd_scene load_steps=8 format=3 uid="uid://crjq5tpp05dhu"]
+
+[ext_resource type="Texture2D" uid="uid://c5umf2gwmok3e" path="res://assets/scenes/train/TrainingMiscritPanelBGTeam.png" id="1"]
+[ext_resource type="Script" uid="uid://802ehm2c2gtb" path="res://scenes/train/training_miscrit_container.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://0uk4cfy8aphq" path="res://scenes/common_ui/element_icon.tscn" id="3"]
+[ext_resource type="Texture2D" uid="uid://bnkuhsl8jsady" path="res://assets/scenes/common/elements/large/fire.png" id="4"]
+[ext_resource type="PackedScene" uid="uid://dxofssl7mh0xo" path="res://scenes/common_ui/miscrit_avatar.tscn" id="5"]
+[ext_resource type="Script" uid="uid://bsstqmipyqnuk" path="res://addons/label_font_auto_sizer/label_auto_sizer.gd" id="6"]
+[ext_resource type="PackedScene" uid="uid://co7kuf18r3g71" path="res://scenes/common_ui/xp_bar.tscn" id="7"]
+
+[node name="TrainingMiscritContainer" type="TextureButton"]
+toggle_mode = true
+texture_normal = ExtResource("1")
+script = ExtResource("2")
+
+[node name="element_icon" parent="." instance=ExtResource("3")]
+unique_name_in_owner = true
+layout_mode = 1
+offset_left = -14.0
+offset_top = 10.0
+offset_right = 14.0
+offset_bottom = 38.0
+texture = ExtResource("4")
+expand_mode = 1
+border = false
+large = true
+
+[node name="miscrit_avatar" parent="." instance=ExtResource("5")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 18.0
+offset_top = 3.0
+offset_right = 60.0
+offset_bottom = 45.0
+mouse_filter = 2
+border = true
+show_rating = true
+
+[node name="name" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 68.0
+offset_top = 3.0
+offset_right = 190.0
+offset_bottom = 21.0
+theme_override_colors/font_color = Color(0.14902, 0.235294, 0.32549, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 12
+text = "Elite Sire"
+vertical_alignment = 2
+clip_text = true
+text_overrun_behavior = 3
+script = ExtResource("6")
+_max_size = 12
+_min_size = 10
+_current_font_size = 12
+_editor_defaults_set = true
+metadata/_custom_type_script = "uid://bsstqmipyqnuk"
+
+[node name="xp_bar" parent="." instance=ExtResource("7")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 73.0
+offset_top = 28.0
+offset_right = 194.0
+offset_bottom = 36.0
+
+[connection signal="button_down" from="." to="." method="_on_button_down"]

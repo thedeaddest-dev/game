@@ -1,0 +1,196 @@
+[gd_scene load_steps=21 format=4 uid="uid://cc0pgf3km6osl"]
+
+[ext_resource type="PackedScene" uid="uid://brfhtmdf8spfv" path="res://scenes/world/base_objects/base_location.tscn" id="1"]
+[ext_resource type="TileSet" uid="uid://c23f1ao685q4q" path="res://scenes/world/tilesets/vi/house_floor.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://cspr07ebn4ufq" path="res://assets/scenes/world/locations/common/interiors/walls/vi_house_wall_right.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://bewi3t8bcbb01" path="res://assets/scenes/world/locations/common/interiors/walls/vi_house_wall_middle.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://0827djv2yt2o" path="res://assets/scenes/world/locations/common/interiors/brick_window.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://rcdvchak6qlq" path="res://assets/scenes/world/locations/common/interiors/walls/vi_house_wall_left.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://cjyggj1705aoa" path="res://assets/scenes/world/locations/common/interiors/miscrit_food_bowls.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://bykosvej6ayvo" path="res://assets/scenes/world/locations/common/interiors/house_rug.png" id="8"]
+[ext_resource type="PackedScene" uid="uid://dhdf17q5ln21u" path="res://scenes/world/locations/village/objects/not_searchable/trophy_table.tscn" id="9"]
+[ext_resource type="Texture2D" uid="uid://dicden6adntci" path="res://assets/scenes/world/locations/common/interiors/house_bed.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://bnh30w27pwfmq" path="res://assets/scenes/world/locations/common/interiors/house_dresser.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://dhktvrucra4n3" path="res://assets/scenes/world/locations/common/interiors/miscrit_bed02.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://cndylmyp7mit7" path="res://assets/scenes/world/locations/common/interiors/miscrit_bed03.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://8aijyaoogidw" path="res://assets/scenes/world/locations/common/interiors/miscrit_bed01.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://cdqgx0b3qxl7e" path="res://assets/scenes/world/locations/common/interiors/chair2.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://cj3tf14brb6v3" path="res://assets/scenes/world/locations/common/interiors/table.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://wooocxm4k81a" path="res://assets/scenes/world/locations/common/interiors/chair1.png" id="17"]
+[ext_resource type="PackedScene" uid="uid://bylwittrrpu3i" path="res://scenes/world/locations/vi_town_house/buildings/house_stairs.tscn" id="18"]
+[ext_resource type="PackedScene" uid="uid://dup6cdnooia2c" path="res://scenes/world/locations/common/interiors/goto/vi_house_exit.tscn" id="19"]
+[ext_resource type="NavigationPolygon" uid="uid://dbgn0nqw78mks" path="res://scenes/world/locations/navigation_polygons/final_nav/vi_town_house.tres" id="20"]
+
+[node name="house" instance=ExtResource("1")]
+
+[node name="map" type="Node2D" parent="." index="0"]
+z_index = -5
+
+[node name="house_floor" type="TileMapLayer" parent="map" index="0"]
+tile_map_data = PackedByteArray("AAD3/w0AAAAAAAAAAAD4/w4AAAAAAAAAAAD4/w8AAAAAAAAAAAD4/wwAAAAAAAAAAAD6/wwAAAAAAAAAAAD4/wsAAAAAAAAAAAD5/woAAAAAAAAAAAD5/w0AAAAAAAAAAAD5/w4AAAAAAAAAAAD4/w0AAAAAAAAAAAD5/wwAAAAAAAAAAAD5/wsAAAAAAAAAAAD6/wsAAAAAAAAAAAD6/woAAAAAAAAAAAD5/wkAAAAAAAAAAAD5/wgAAAAAAAAAAAD4/wkAAAAAAAAAAAD4/woAAAAAAAAAAAD3/wsAAAAAAAAAAAD3/wwAAAAAAAAAAAD5/wcAAAAAAAAAAAD6/wgAAAAAAAAAAAD6/wkAAAAAAAAAAAD7/woAAAAAAAAAAAA=")
+tile_set = ExtResource("2")
+
+[node name="walls" type="Node2D" parent="map" index="1"]
+
+[node name="HouseWallRight" type="Sprite2D" parent="map/walls" index="0"]
+position = Vector2(-1888.5, 429)
+texture = ExtResource("3")
+
+[node name="HouseWallMiddle3" type="Sprite2D" parent="map/walls" index="1"]
+position = Vector2(-2041, 505)
+texture = ExtResource("4")
+
+[node name="HouseWallMiddle4" type="Sprite2D" parent="map/walls" index="2"]
+position = Vector2(-2193, 581)
+texture = ExtResource("4")
+
+[node name="HouseWallMiddle2" type="Sprite2D" parent="map/walls" index="3"]
+position = Vector2(-2345.5, 657)
+texture = ExtResource("4")
+
+[node name="BrickWindow" type="Sprite2D" parent="map/walls/HouseWallMiddle2" index="0"]
+position = Vector2(94.5, -60)
+texture = ExtResource("5")
+
+[node name="HouseWallMiddle" type="Sprite2D" parent="map/walls" index="4"]
+position = Vector2(-2497.5, 733)
+texture = ExtResource("4")
+
+[node name="HouseWallLeft" type="Sprite2D" parent="map/walls" index="5"]
+position = Vector2(-2649.5, 809)
+texture = ExtResource("6")
+
+[node name="HouseWallMiddle7" type="Sprite2D" parent="map/walls" index="6"]
+position = Vector2(-1737.5, 439)
+texture = ExtResource("4")
+flip_h = true
+
+[node name="HouseWallMiddle5" type="Sprite2D" parent="map/walls" index="7"]
+position = Vector2(-1585, 515)
+texture = ExtResource("4")
+flip_h = true
+
+[node name="HouseWallMiddle6" type="Sprite2D" parent="map/walls" index="8"]
+position = Vector2(-1432, 592)
+texture = ExtResource("4")
+flip_h = true
+
+[node name="BrickWindow" type="Sprite2D" parent="map/walls/HouseWallMiddle6" index="0"]
+position = Vector2(-71, -46)
+texture = ExtResource("5")
+flip_h = true
+
+[node name="HouseWallLeft2" type="Sprite2D" parent="map/walls" index="9"]
+position = Vector2(-1279, 668)
+texture = ExtResource("6")
+flip_h = true
+
+[node name="other" type="Node2D" parent="map" index="2"]
+
+[node name="MiscritFoodBowls" type="Sprite2D" parent="map/other" index="0"]
+position = Vector2(-1903, 700)
+texture = ExtResource("7")
+flip_h = true
+
+[node name="HouseRug" type="Sprite2D" parent="map/other" index="1"]
+position = Vector2(-1893, 894)
+texture = ExtResource("8")
+
+[node name="interiors" type="Node2D" parent="objects/not_searchable" index="0"]
+z_index = -1
+
+[node name="trophy_table" parent="objects/not_searchable/interiors" index="0" instance=ExtResource("9")]
+position = Vector2(-1557, 663)
+
+[node name="HouseBed" type="Sprite2D" parent="objects/not_searchable" index="1"]
+position = Vector2(-2400, 874)
+texture = ExtResource("10")
+
+[node name="HouseDresser" type="Sprite2D" parent="objects/not_searchable" index="2"]
+position = Vector2(-2606, 934)
+texture = ExtResource("11")
+offset = Vector2(0, -92)
+
+[node name="MiscritBed02" type="Sprite2D" parent="objects/not_searchable" index="3"]
+position = Vector2(-2288, 800)
+rotation = 3.14159
+scale = Vector2(1, -1)
+texture = ExtResource("12")
+offset = Vector2(0, -15)
+
+[node name="MiscritBed03" type="Sprite2D" parent="objects/not_searchable" index="4"]
+position = Vector2(-1468.5, 754.5)
+rotation = 3.14159
+scale = Vector2(1, -1)
+texture = ExtResource("13")
+offset = Vector2(0, -14)
+
+[node name="MiscritBed01" type="Sprite2D" parent="objects/not_searchable" index="5"]
+position = Vector2(-1340.5, 817.5)
+texture = ExtResource("14")
+offset = Vector2(0, -14)
+
+[node name="table_with_chairs" type="Node2D" parent="objects/not_searchable" index="6"]
+position = Vector2(-2111, 1105)
+
+[node name="Chair2" type="Sprite2D" parent="objects/not_searchable/table_with_chairs" index="0"]
+position = Vector2(-114, -61)
+texture = ExtResource("15")
+
+[node name="Chair3" type="Sprite2D" parent="objects/not_searchable/table_with_chairs" index="1"]
+position = Vector2(-23, -106)
+texture = ExtResource("15")
+
+[node name="Table" type="Sprite2D" parent="objects/not_searchable/table_with_chairs" index="2"]
+position = Vector2(-0.815483, -30)
+texture = ExtResource("16")
+
+[node name="Chair1" type="Sprite2D" parent="objects/not_searchable/table_with_chairs" index="3"]
+position = Vector2(22, 18)
+texture = ExtResource("17")
+
+[node name="Chair4" type="Sprite2D" parent="objects/not_searchable/table_with_chairs" index="4"]
+position = Vector2(119, -30)
+texture = ExtResource("17")
+
+[node name="BaseBuilding" parent="buildings" index="0" instance=ExtResource("18")]
+z_index = -1
+position = Vector2(-1910, 644)
+
+[node name="BaseGoTo" parent="buildings" index="1" instance=ExtResource("19")]
+position = Vector2(-1584, 1013)
+location = "vi_town"
+spawn_point = "house"
+
+[node name="2nd_floor" type="Marker2D" parent="spawns" index="0"]
+position = Vector2(-2153, 748)
+
+[node name="house_points" type="Node2D" parent="." index="9"]
+y_sort_enabled = true
+
+[node name="team" type="Node2D" parent="house_points" index="0"]
+y_sort_enabled = true
+
+[node name="0" type="Marker2D" parent="house_points/team" index="0"]
+position = Vector2(-1469, 755)
+
+[node name="1" type="Marker2D" parent="house_points/team" index="1"]
+position = Vector2(-1341, 818)
+
+[node name="2" type="Marker2D" parent="house_points/team" index="2"]
+position = Vector2(-2288, 801)
+
+[node name="3" type="Marker2D" parent="house_points/team" index="3"]
+position = Vector2(-2400, 876)
+
+[node name="misc" type="Node2D" parent="house_points" index="1"]
+y_sort_enabled = true
+
+[node name="miscrits" type="Node2D" parent="." index="10"]
+y_sort_enabled = true
+
+[node name="player" parent="." index="11"]
+position = Vector2(-1620, 998)
+
+[node name="NavigationRegion2D" parent="." index="12"]
+navigation_polygon = ExtResource("20")

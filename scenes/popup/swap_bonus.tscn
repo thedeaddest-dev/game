@@ -1,0 +1,227 @@
+[gd_scene load_steps=12 format=3 uid="uid://dayu1n05rd2rv"]
+
+[ext_resource type="Script" uid="uid://dwfjq7hsr1vev" path="res://scenes/popup/swap_bonus.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bqjh0j6pp7xqg" path="res://assets/scenes/common/empty_frame.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bxha6jopsuqb0" path="res://assets/scenes/common/ContentBGDark3Corner.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://bths350qo4u00" path="res://scenes/popup/swap_stat.tscn" id="4"]
+[ext_resource type="Texture2D" uid="uid://cxhqiyhukpnf0" path="res://assets/scenes/common/swap.png" id="5"]
+[ext_resource type="PackedScene" uid="uid://d2b8mnyltji7h" path="res://scenes/common_ui/buttons/dark_light_blue.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://byuxvb8k8mwrq" path="res://assets/scenes/common/currency_platinum.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://b6c3gq5dxkvyh" path="res://assets/scenes/event/stat_swap.png" id="8"]
+[ext_resource type="PackedScene" uid="uid://drhjoj51kpeqe" path="res://scenes/common_ui/buttons/close_button.tscn" id="9"]
+[ext_resource type="Texture2D" uid="uid://c385fhbcqho8b" path="res://assets/scenes/train/stat_panel.png" id="10"]
+[ext_resource type="PackedScene" uid="uid://dno4m0b0larv" path="res://scenes/train/stats_panel.tscn" id="11"]
+
+[node name="SwapBonus" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.333333)
+
+[node name="popup" type="NinePatchRect" parent="bg"]
+unique_name_in_owner = true
+top_level = true
+custom_minimum_size = Vector2(500, 350)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = -188.5
+offset_right = 250.0
+offset_bottom = 161.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+
+[node name="title" type="Label" parent="bg/popup"]
+layout_mode = 0
+offset_left = 33.0
+offset_top = 9.0
+offset_right = 474.0
+offset_bottom = 34.0
+theme_override_font_sizes/font_size = 17
+text = "Swap Bonuses"
+horizontal_alignment = 1
+
+[node name="content" type="NinePatchRect" parent="bg/popup"]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -243.0
+offset_top = -169.0
+offset_right = 245.0
+offset_bottom = 168.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3")
+patch_margin_left = 17
+patch_margin_top = 17
+patch_margin_right = 4
+patch_margin_bottom = 6
+
+[node name="header" type="Label" parent="bg/popup/content"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2.0
+offset_top = 45.0
+offset_right = 488.0
+offset_bottom = 77.0
+theme_override_colors/font_color = Color(0.886275, 0.929412, 1, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 18
+text = "UTRAIN_SWAPBONUS_BOX_HEADER"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+text_overrun_behavior = 1
+
+[node name="stats" type="HBoxContainer" parent="bg/popup/content"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 3.0
+offset_top = 95.0
+offset_right = 484.0
+offset_bottom = 326.0
+theme_override_constants/separation = 80
+alignment = 1
+
+[node name="stat1" parent="bg/popup/content/stats" instance=ExtResource("4")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="stat2" parent="bg/popup/content/stats" instance=ExtResource("4")]
+unique_name_in_owner = true
+layout_mode = 2
+idx = 1
+
+[node name="TextureRect" type="TextureRect" parent="bg/popup/content"]
+layout_mode = 0
+offset_left = 191.0
+offset_top = 125.0
+offset_right = 292.0
+offset_bottom = 225.0
+texture = ExtResource("5")
+stretch_mode = 2
+
+[node name="confirm" parent="bg/popup/content" instance=ExtResource("6")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(170, 36)
+layout_mode = 2
+offset_left = 158.0
+offset_top = 336.0
+offset_right = 328.0
+offset_bottom = 374.0
+grow_horizontal = 2
+grow_vertical = 0
+text = ""
+currency = "platinum"
+
+[node name="platinum_price" type="HBoxContainer" parent="bg/popup/content/confirm"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 6.0
+offset_right = -1.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="price" type="Label" parent="bg/popup/content/confirm/platinum_price"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Swap for 60"
+
+[node name="TextureRect" type="TextureRect" parent="bg/popup/content/confirm/platinum_price"]
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 2
+texture = ExtResource("7")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="token_price" type="HBoxContainer" parent="bg/popup/content/confirm"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 6.0
+offset_right = -1.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="price" type="Label" parent="bg/popup/content/confirm/token_price"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Swap for 1"
+
+[node name="TextureRect" type="TextureRect" parent="bg/popup/content/confirm/token_price"]
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 2
+texture = ExtResource("8")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="close" parent="bg/popup" instance=ExtResource("9")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 475.0
+offset_top = -19.5
+offset_right = 522.0
+offset_bottom = 31.5
+
+[node name="stats_panel" type="TextureRect" parent="bg/popup"]
+layout_mode = 0
+offset_left = 516.0
+offset_top = 78.5
+offset_right = 618.0
+offset_bottom = 278.5
+texture = ExtResource("10")
+expand_mode = 1
+
+[node name="bonuses" parent="bg/popup/stats_panel" instance=ExtResource("11")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -42.5
+offset_top = -68.0
+offset_right = 41.5
+offset_bottom = 93.0
+grow_horizontal = 2
+grow_vertical = 2
+bonuses = true
+
+[connection signal="pressed" from="bg/popup/content/confirm" to="." method="_on_confirm_pressed"]
+[connection signal="pressed" from="bg/popup/close" to="." method="_on_close_pressed"]

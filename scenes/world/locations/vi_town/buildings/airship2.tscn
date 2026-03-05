@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://yrjh56cv6t0o"]
+
+[ext_resource type="PackedScene" uid="uid://h84i4w5hi5p" path="res://scenes/world/locations/vi_town/buildings/airship.tscn" id="1"]
+
+[node name="airship" instance=ExtResource("1")]
+
+[node name="Marker2D" parent="." index="1"]
+position = Vector2(120, -64)

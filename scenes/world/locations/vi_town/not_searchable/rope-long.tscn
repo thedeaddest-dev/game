@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://c1d1ieksy71u2"]
+
+[ext_resource type="Texture2D" uid="uid://bgo1uv7bay5jn" path="res://assets/scenes/world/locations/vi_town/not_searchable/rope-long.png" id="1"]
+
+[node name="not_searchable" type="Sprite2D"]
+texture = ExtResource("1")
+offset = Vector2(0, -26)

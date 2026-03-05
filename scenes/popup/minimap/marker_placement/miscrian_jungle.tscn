@@ -1,0 +1,48 @@
+[gd_scene load_steps=2 format=3 uid="uid://buungnq7kiv00"]
+
+[ext_resource type="PackedScene" uid="uid://umk027unnk0o" path="res://scenes/popup/minimap/marker.tscn" id="1"]
+
+[node name="forest" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="marker" parent="." instance=ExtResource("1")]
+layout_mode = 0
+offset_left = 263.0
+offset_top = 180.0
+offset_right = 294.0
+offset_bottom = 233.0
+area = 1
+location = "Miscrian Jungle"
+
+[node name="marker2" parent="." instance=ExtResource("1")]
+layout_mode = 0
+offset_left = 423.0
+offset_top = 238.0
+offset_right = 454.0
+offset_bottom = 291.0
+area = 2
+location = "Miscrian Jungle"
+
+[node name="marker3" parent="." instance=ExtResource("1")]
+layout_mode = 0
+offset_left = 502.0
+offset_top = 160.0
+offset_right = 533.0
+offset_bottom = 213.0
+area = 3
+location = "Miscrian Jungle"
+
+[node name="marker4" parent="." instance=ExtResource("1")]
+layout_mode = 0
+offset_left = 390.0
+offset_top = 140.0
+offset_right = 421.0
+offset_bottom = 193.0
+area = 4
+location = "Miscrian Jungle"

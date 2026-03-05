@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3 uid="uid://c01wr1cggytos"]
+
+[ext_resource type="PackedScene" uid="uid://c5xreyuepkjrc" path="res://scenes/world/base_objects/base_building.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://cbud05gpcqr5p" path="res://assets/scenes/world/locations/gemma/buildings/cave_entrance.png" id="2"]
+
+[node name="cave_entrance" instance=ExtResource("1")]
+display_text = "Cave"
+location = "cave"
+area = "1"
+requirement = "earth_elementum"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-45, -99)
+texture = ExtResource("2")
+
+[node name="Marker2D" parent="." index="1"]
+position = Vector2(54, 28)
+
+[node name="capture_mouse" parent="." index="2"]
+offset_left = -343.0
+offset_top = -308.0
+offset_right = 133.0
+offset_bottom = 45.0

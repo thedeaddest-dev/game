@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://dm3shrlh7p0be"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://duvwaqxv1oucv" path="res://assets/scenes/world/locations/cave/objects/cave_puddle2.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+position = Vector2(-12, -11)
+polygon = PackedVector2Array(-38, 8, -10, -11, 42, -19, 50.4998, -6.95856, 37, 0, 57.878, 3.4938, 66, 15, 30, 27, -2, 27, -33, 33, -41, 29)

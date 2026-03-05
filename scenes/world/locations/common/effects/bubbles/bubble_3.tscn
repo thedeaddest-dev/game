@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://dmhwxcd71ryiu"]
+
+[ext_resource type="PackedScene" uid="uid://c8ce1xx60e7eh" path="res://scenes/world/base_objects/animated_sprite_randomized.tscn" id="1"]
+[ext_resource type="SpriteFrames" uid="uid://bx4cv8vnclwi3" path="res://scenes/world/locations/common/effects/bubbles/bubbles_sprite_frame.tres" id="2"]
+
+[node name="AnimatedSpriteRandomized" instance=ExtResource("1")]
+sprite_frames = ExtResource("2")
+animation = &"bubble_3"
+autoplay = "bubble_3"
+frame_progress = 0.174969

@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://c03sopg6y85sd"]
+
+[ext_resource type="PackedScene" uid="uid://bx4taj8uus2ov" path="res://scenes/world/base_objects/base_npc.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://cxf22rh6bbhqw" path="res://assets/scenes/world/npc/elemental_keeper.png" id="2"]
+
+[node name="base_npc" instance=ExtResource("1")]
+display_text = "Miscrian Scholar"
+npc_dialogue_name = "Miscrian Scholar"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(7, -53)
+texture = ExtResource("2")
+
+[node name="target" parent="." index="2"]
+position = Vector2(-78, 78)

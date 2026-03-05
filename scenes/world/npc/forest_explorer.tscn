@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://ckfk0r5m7qjmf"]
+
+[ext_resource type="PackedScene" uid="uid://dps7x61q82af6" path="res://scenes/world/base_objects/base_explorer.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://b16i5uyuf6lct" path="res://assets/scenes/world/npc/forest_explorer.png" id="2"]
+
+[node name="forest_explorer" instance=ExtResource("1")]
+display_text = "Forest Explorer"
+npc_dialogue_name = "Forest Explorer"
+
+[node name="Sprite2D" parent="." index="0"]
+texture = ExtResource("2")
+
+[node name="polygon" parent="." index="1"]
+offset_left = -25.0
+offset_top = -130.0
+offset_right = 21.0
+offset_bottom = 19.0
+
+[node name="target" parent="." index="2"]
+position = Vector2(-28, 25)

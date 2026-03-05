@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://d2lb147mcca0j"]
+
+[ext_resource type="PackedScene" uid="uid://c3lbf0sorwb4s" path="res://scenes/world/base_objects/base_magicite_npc.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://d35utc5gfsgyl" path="res://assets/scenes/world/npc/magicite_neophyte.png" id="2"]
+
+[node name="magicite_neophyte" instance=ExtResource("1")]
+display_text = "Magicite Neophyte"
+npc_dialogue_name = "Magicite Neophyte"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(0, -55)
+texture = ExtResource("2")
+
+[node name="player_detector" parent="." index="1"]
+polygon = PackedVector2Array(-94, 3, 50, 66, 55, 38, -78, -7)
+
+[node name="target" parent="." index="3"]
+position = Vector2(-65, 75)

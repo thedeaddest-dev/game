@@ -1,0 +1,94 @@
+[gd_scene load_steps=8 format=3 uid="uid://ddak6fkbnenmw"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://b00ip5va428aa" path="res://assets/scenes/world/locations/shack/objects/luvcraft_object.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cxx7eoi8jrju1" path="res://assets/scenes/world/locations/shack/objects/luvcraft_object_glow.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://ch5uogl6rsj31" path="res://assets/common/Radial Gradient.png" id="4"]
+
+[sub_resource type="Animation" id="Animation_uvmvt"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D/glow:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D/glow2:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_ddr0k"]
+resource_name = "idle"
+length = 6.0
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D/glow:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(0.5, 0.5),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D/glow2:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(0.5, 0.5),
+"update": 0,
+"values": [Color(1, 0, 0, 0), Color(1, 0, 0, 0.141176)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ppvya"]
+_data = {
+&"RESET": SubResource("Animation_uvmvt"),
+&"idle": SubResource("Animation_ddr0k")
+}
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-1, -53)
+texture = ExtResource("2")
+
+[node name="glow" type="Sprite2D" parent="Sprite2D" index="0"]
+modulate = Color(1, 1, 1, 0)
+texture = ExtResource("3")
+
+[node name="glow2" type="Sprite2D" parent="Sprite2D" index="1"]
+modulate = Color(1, 0, 0, 0)
+position = Vector2(1, -21)
+scale = Vector2(7.46667, 7.21667)
+texture = ExtResource("4")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(44, -2, 1, 22, -48, -1, -15, -124, 35, -119)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." index="3"]
+libraries = {
+&"": SubResource("AnimationLibrary_ppvya")
+}
+autoplay = "idle"

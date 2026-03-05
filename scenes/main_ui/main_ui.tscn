@@ -1,0 +1,1109 @@
+[gd_scene load_steps=46 format=3 uid="uid://uwhs8dbhrady"]
+
+[ext_resource type="Script" uid="uid://bciyk824vyxlc" path="res://scenes/main_ui/main_ui.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://chrvh2s4wb042" path="res://assets/scenes/main_ui/team_container2.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://dxofssl7mh0xo" path="res://scenes/common_ui/miscrit_avatar.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://ckqf2eseo6asy" path="res://scenes/battle/battle_container.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://duh4xl4qed5xy" path="res://scenes/common_ui/buttons/light_blue.tscn" id="5"]
+[ext_resource type="Texture2D" uid="uid://byuxvb8k8mwrq" path="res://assets/scenes/common/currency_platinum.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://cdv54ewqv8il1" path="res://assets/scenes/common/RankLargeBG.png" id="7"]
+[ext_resource type="Script" uid="uid://baffx0iqnp4pl" path="res://singletons/autosizer.gd" id="8"]
+[ext_resource type="Texture2D" uid="uid://qpwo1la1wtvh" path="res://assets/scenes/main_ui/TrainButton.png" id="9"]
+[ext_resource type="Script" uid="uid://bdn7mvo8vc3ld" path="res://scenes/main_ui/train_button.gd" id="10"]
+[ext_resource type="PackedScene" uid="uid://cc765t7mh424o" path="res://scenes/common_ui/miscripedia_button.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://mk7x0swifbvj" path="res://scenes/main_ui/virtue_panel.tscn" id="12"]
+[ext_resource type="PackedScene" uid="uid://chb2rgfp5s4mn" path="res://scenes/common_ui/currency_panel.tscn" id="13"]
+[ext_resource type="Texture2D" uid="uid://dnrxse03uttwj" path="res://assets/scenes/common/currency_gems.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://oafpmiwfu5o3" path="res://assets/scenes/common/currency_gold.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://cecue7j1aaa2r" path="res://assets/scenes/main_ui/code_key_button-blue.png" id="16"]
+[ext_resource type="Script" uid="uid://boroxfhyoqnkp" path="res://scenes/common_ui/buttons/default_texture_button.gd" id="17"]
+[ext_resource type="Texture2D" uid="uid://oacuxvcnx66w" path="res://assets/scenes/main_ui/ButtonBGWarp.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://dd1uad8n7rpte" path="res://assets/scenes/main_ui/return-to-town-small.png" id="19"]
+[ext_resource type="PackedScene" uid="uid://dk6rhjjq4thq0" path="res://scenes/main_ui/go_back.tscn" id="20"]
+[ext_resource type="PackedScene" uid="uid://buehjwadn81ns" path="res://scenes/main_ui/friend_panel.tscn" id="21"]
+[ext_resource type="Texture2D" uid="uid://bjv1kiu73ccmc" path="res://assets/scenes/common/taparrow_2.png" id="22"]
+[ext_resource type="Script" uid="uid://b2p5js1fxyhh4" path="res://scenes/common_ui/buttons/default_changer.gd" id="23"]
+[ext_resource type="Script" uid="uid://duwowvgw6p4uu" path="res://scenes/main_ui/friends_list.gd" id="24"]
+[ext_resource type="Texture2D" uid="uid://gcnrcdmdifor" path="res://assets/scenes/main_ui/WorldMiscritShopButtonUp.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://bje0xms3l4sq6" path="res://assets/scenes/main_ui/WorldInventoryButtonUp.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://cy7bn7tvnwc45" path="res://assets/scenes/main_ui/WorldInventoryButtonDown.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://j658jkhqwmqj" path="res://assets/scenes/main_ui/WorldMapButtonUp.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://dkbi0astpje8j" path="res://assets/scenes/main_ui/WorldMapButtonDown.png" id="29"]
+[ext_resource type="PackedScene" uid="uid://d2k4kijny2qhl" path="res://scenes/common_ui/settings.tscn" id="30"]
+[ext_resource type="PackedScene" uid="uid://dqp5v8h1vccmp" path="res://scenes/main_ui/side_button.tscn" id="31"]
+[ext_resource type="Texture2D" uid="uid://cettwjj38i8er" path="res://assets/scenes/common/IconNews.png" id="32"]
+[ext_resource type="Texture2D" uid="uid://djayv2afn11rf" path="res://assets/scenes/main_ui/campaign.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://btkhlmgl8d7cm" path="res://assets/scenes/common/IconGlobalBossTripfire.png" id="34"]
+[ext_resource type="Texture2D" uid="uid://337ngodxah6r" path="res://assets/scenes/event/event_icon.png" id="35"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rakeo"]
+content_margin_left = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0ybej"]
+content_margin_left = 1.0
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_836hb"]
+content_margin_left = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wfmwn"]
+content_margin_left = 1.0
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wwr3w"]
+content_margin_left = 1.0
+
+[sub_resource type="Animation" id="Animation_tvrgd"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:self_modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_g2xxv"]
+resource_name = "ready"
+length = 4.5
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:self_modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.7, 2, 3.2, 4.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_r0mfg"]
+_data = {
+&"RESET": SubResource("Animation_tvrgd"),
+&"ready": SubResource("Animation_g2xxv")
+}
+
+[sub_resource type="GDScript" id="GDScript_tvrgd"]
+script/source = "extends DefaultTextureButton
+"
+
+[sub_resource type="GDScript" id="GDScript_r0mfg"]
+script/source = "extends DefaultTextureButton
+"
+
+[node name="main_ui" type="CanvasLayer"]
+script = ExtResource("1")
+
+[node name="main_ui" type="Control" parent="."]
+unique_name_in_owner = true
+self_modulate = Color(0.592157, 0.592157, 0.592157, 0.454902)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="flash" type="ColorRect" parent="main_ui"]
+unique_name_in_owner = true
+visible = false
+z_index = -1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="upper" type="Control" parent="main_ui"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 20.0
+offset_right = 20.0
+grow_horizontal = 2
+mouse_filter = 1
+
+[node name="static" type="Control" parent="main_ui/upper"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+grow_horizontal = 2
+
+[node name="team_container" type="TextureRect" parent="main_ui/upper/static"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -432.0
+offset_top = 3.0
+offset_right = -67.0
+offset_bottom = 68.0
+grow_horizontal = 2
+mouse_filter = 0
+texture = ExtResource("2")
+stretch_mode = 2
+
+[node name="miscrits" type="HBoxContainer" parent="main_ui/upper/static/team_container"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 62.0
+offset_top = 10.0
+offset_right = 252.0
+offset_bottom = 52.0
+
+[node name="miscrit_avatar" parent="main_ui/upper/static/team_container/miscrits" instance=ExtResource("3")]
+layout_mode = 2
+
+[node name="battle_container" parent="main_ui/upper/static/team_container/miscrits/miscrit_avatar" instance=ExtResource("4")]
+visible = false
+z_index = 1
+layout_mode = 0
+offset_left = -4.0
+offset_top = -4.0
+offset_right = 152.0
+offset_bottom = 90.0
+
+[node name="miscrit_avatar2" parent="main_ui/upper/static/team_container/miscrits" instance=ExtResource("3")]
+layout_mode = 2
+
+[node name="battle_container" parent="main_ui/upper/static/team_container/miscrits/miscrit_avatar2" instance=ExtResource("4")]
+visible = false
+z_index = 1
+layout_mode = 0
+offset_left = -4.0
+offset_top = -4.0
+offset_right = 152.0
+offset_bottom = 90.0
+
+[node name="miscrit_avatar3" parent="main_ui/upper/static/team_container/miscrits" instance=ExtResource("3")]
+layout_mode = 2
+
+[node name="battle_container" parent="main_ui/upper/static/team_container/miscrits/miscrit_avatar3" instance=ExtResource("4")]
+visible = false
+z_index = 1
+layout_mode = 0
+offset_left = -4.0
+offset_top = -4.0
+offset_right = 152.0
+offset_bottom = 90.0
+
+[node name="miscrit_avatar4" parent="main_ui/upper/static/team_container/miscrits" instance=ExtResource("3")]
+layout_mode = 2
+
+[node name="battle_container" parent="main_ui/upper/static/team_container/miscrits/miscrit_avatar4" instance=ExtResource("4")]
+visible = false
+z_index = 1
+layout_mode = 0
+offset_left = -4.0
+offset_top = -4.0
+offset_right = 152.0
+offset_bottom = 90.0
+
+[node name="miscrits_input_capture" type="HBoxContainer" parent="main_ui/upper/static/team_container"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 62.0
+offset_top = 10.0
+offset_right = 252.0
+offset_bottom = 52.0
+metadata/_edit_group_ = true
+metadata/_edit_lock_ = true
+
+[node name="0" type="Control" parent="main_ui/upper/static/team_container/miscrits_input_capture"]
+custom_minimum_size = Vector2(42, 42)
+layout_mode = 2
+
+[node name="capturer" type="TextureButton" parent="main_ui/upper/static/team_container/miscrits_input_capture/0"]
+custom_minimum_size = Vector2(42, 42)
+layout_mode = 0
+offset_right = 42.0
+offset_bottom = 42.0
+
+[node name="heal" parent="main_ui/upper/static/team_container/miscrits_input_capture/0/capturer" instance=ExtResource("5")]
+visible = false
+show_behind_parent = false
+custom_minimum_size = Vector2(92, 31)
+layout_mode = 0
+offset_left = 37.0
+offset_top = 81.0
+offset_right = 129.0
+offset_bottom = 112.0
+mouse_filter = 1
+mouse_default_cursor_shape = 2
+text = ""
+
+[node name="HBoxContainer" type="HBoxContainer" parent="main_ui/upper/static/team_container/miscrits_input_capture/0/capturer/heal"]
+layout_mode = 0
+offset_top = 9.0
+offset_right = 91.0
+offset_bottom = 30.0
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="heal_label" type="Label" parent="main_ui/upper/static/team_container/miscrits_input_capture/0/capturer/heal/HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_constants/shadow_outline_size = 0
+theme_override_font_sizes/font_size = 11
+text = "GHEAL_FOR"
+
+[node name="TextureRect" type="TextureRect" parent="main_ui/upper/static/team_container/miscrits_input_capture/0/capturer/heal/HBoxContainer"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("6")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="cost" type="Label" parent="main_ui/upper/static/team_container/miscrits_input_capture/0/capturer/heal/HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_constants/shadow_outline_size = 0
+theme_override_font_sizes/font_size = 11
+text = "1"
+
+[node name="avatar" type="TextureButton" parent="main_ui/upper/static/team_container/miscrits_input_capture/0/capturer"]
+custom_minimum_size = Vector2(36, 36)
+layout_mode = 0
+offset_left = 3.0
+offset_top = 3.0
+offset_right = 39.0
+offset_bottom = 39.0
+mouse_filter = 1
+mouse_default_cursor_shape = 2
+
+[node name="1" type="Control" parent="main_ui/upper/static/team_container/miscrits_input_capture"]
+custom_minimum_size = Vector2(42, 42)
+layout_mode = 2
+
+[node name="capturer" type="TextureButton" parent="main_ui/upper/static/team_container/miscrits_input_capture/1"]
+custom_minimum_size = Vector2(42, 42)
+layout_mode = 0
+offset_right = 42.0
+offset_bottom = 42.0
+
+[node name="heal" parent="main_ui/upper/static/team_container/miscrits_input_capture/1/capturer" instance=ExtResource("5")]
+visible = false
+show_behind_parent = false
+custom_minimum_size = Vector2(92, 31)
+layout_mode = 0
+offset_left = 37.0
+offset_top = 81.0
+offset_right = 129.0
+offset_bottom = 112.0
+mouse_filter = 1
+mouse_default_cursor_shape = 2
+text = ""
+
+[node name="HBoxContainer" type="HBoxContainer" parent="main_ui/upper/static/team_container/miscrits_input_capture/1/capturer/heal"]
+layout_mode = 0
+offset_top = 8.0
+offset_right = 91.0
+offset_bottom = 31.0
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="heal_label" type="Label" parent="main_ui/upper/static/team_container/miscrits_input_capture/1/capturer/heal/HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_constants/shadow_outline_size = 0
+theme_override_font_sizes/font_size = 11
+text = "GHEAL_FOR"
+
+[node name="TextureRect" type="TextureRect" parent="main_ui/upper/static/team_container/miscrits_input_capture/1/capturer/heal/HBoxContainer"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("6")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="cost" type="Label" parent="main_ui/upper/static/team_container/miscrits_input_capture/1/capturer/heal/HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_constants/shadow_outline_size = 0
+theme_override_font_sizes/font_size = 11
+text = "1"
+
+[node name="avatar" type="TextureButton" parent="main_ui/upper/static/team_container/miscrits_input_capture/1/capturer"]
+custom_minimum_size = Vector2(36, 36)
+layout_mode = 0
+offset_left = 3.0
+offset_top = 3.0
+offset_right = 39.0
+offset_bottom = 39.0
+mouse_filter = 1
+mouse_default_cursor_shape = 2
+
+[node name="2" type="Control" parent="main_ui/upper/static/team_container/miscrits_input_capture"]
+custom_minimum_size = Vector2(42, 42)
+layout_mode = 2
+
+[node name="capturer" type="TextureButton" parent="main_ui/upper/static/team_container/miscrits_input_capture/2"]
+custom_minimum_size = Vector2(42, 42)
+layout_mode = 0
+offset_right = 42.0
+offset_bottom = 42.0
+
+[node name="heal" parent="main_ui/upper/static/team_container/miscrits_input_capture/2/capturer" instance=ExtResource("5")]
+visible = false
+show_behind_parent = false
+custom_minimum_size = Vector2(92, 31)
+layout_mode = 0
+offset_left = 37.0
+offset_top = 81.0
+offset_right = 129.0
+offset_bottom = 112.0
+mouse_filter = 1
+mouse_default_cursor_shape = 2
+text = ""
+
+[node name="HBoxContainer" type="HBoxContainer" parent="main_ui/upper/static/team_container/miscrits_input_capture/2/capturer/heal"]
+layout_mode = 0
+offset_top = 8.0
+offset_right = 91.0
+offset_bottom = 31.0
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="heal_label" type="Label" parent="main_ui/upper/static/team_container/miscrits_input_capture/2/capturer/heal/HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_constants/shadow_outline_size = 0
+theme_override_font_sizes/font_size = 11
+text = "GHEAL_FOR"
+
+[node name="TextureRect" type="TextureRect" parent="main_ui/upper/static/team_container/miscrits_input_capture/2/capturer/heal/HBoxContainer"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("6")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="cost" type="Label" parent="main_ui/upper/static/team_container/miscrits_input_capture/2/capturer/heal/HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_constants/shadow_outline_size = 0
+theme_override_font_sizes/font_size = 11
+text = "1"
+
+[node name="avatar" type="TextureButton" parent="main_ui/upper/static/team_container/miscrits_input_capture/2/capturer"]
+custom_minimum_size = Vector2(36, 36)
+layout_mode = 0
+offset_left = 3.0
+offset_top = 3.0
+offset_right = 39.0
+offset_bottom = 39.0
+mouse_filter = 1
+mouse_default_cursor_shape = 2
+
+[node name="3" type="Control" parent="main_ui/upper/static/team_container/miscrits_input_capture"]
+custom_minimum_size = Vector2(42, 42)
+layout_mode = 2
+
+[node name="capturer" type="TextureButton" parent="main_ui/upper/static/team_container/miscrits_input_capture/3"]
+custom_minimum_size = Vector2(42, 42)
+layout_mode = 0
+offset_right = 42.0
+offset_bottom = 42.0
+
+[node name="heal" parent="main_ui/upper/static/team_container/miscrits_input_capture/3/capturer" instance=ExtResource("5")]
+visible = false
+show_behind_parent = false
+custom_minimum_size = Vector2(92, 31)
+layout_mode = 0
+offset_left = 37.0
+offset_top = 81.0
+offset_right = 129.0
+offset_bottom = 112.0
+mouse_filter = 1
+mouse_default_cursor_shape = 2
+text = ""
+
+[node name="HBoxContainer" type="HBoxContainer" parent="main_ui/upper/static/team_container/miscrits_input_capture/3/capturer/heal"]
+layout_mode = 0
+offset_top = 8.0
+offset_right = 91.0
+offset_bottom = 31.0
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="heal_label" type="Label" parent="main_ui/upper/static/team_container/miscrits_input_capture/3/capturer/heal/HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_constants/shadow_outline_size = 0
+theme_override_font_sizes/font_size = 11
+text = "GHEAL_FOR"
+
+[node name="TextureRect" type="TextureRect" parent="main_ui/upper/static/team_container/miscrits_input_capture/3/capturer/heal/HBoxContainer"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("6")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="cost" type="Label" parent="main_ui/upper/static/team_container/miscrits_input_capture/3/capturer/heal/HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_constants/shadow_outline_size = 0
+theme_override_font_sizes/font_size = 11
+text = "1"
+
+[node name="avatar" type="TextureButton" parent="main_ui/upper/static/team_container/miscrits_input_capture/3/capturer"]
+custom_minimum_size = Vector2(36, 36)
+layout_mode = 0
+offset_left = 3.0
+offset_top = 3.0
+offset_right = 39.0
+offset_bottom = 39.0
+mouse_filter = 1
+mouse_default_cursor_shape = 2
+
+[node name="level" type="TextureButton" parent="main_ui/upper/static/team_container"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 60.0
+offset_bottom = 62.0
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("7")
+metadata/_edit_group_ = true
+
+[node name="level_value" type="Label" parent="main_ui/upper/static/team_container/level"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -27.0
+offset_top = -24.0
+offset_right = 27.0
+offset_bottom = 27.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_shadow_color = Color(0.0392157, 0.278431, 0.109804, 1)
+theme_override_constants/shadow_outline_size = 9
+theme_override_font_sizes/font_size = 27
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("8")
+min_font_size = 15
+max_font_size = 27
+max_width = 50
+max_height = 50
+max_lines = 1
+metadata/_custom_type_script = "uid://baffx0iqnp4pl"
+
+[node name="team" parent="main_ui/upper/static/team_container" instance=ExtResource("5")]
+show_behind_parent = false
+custom_minimum_size = Vector2(54, 40)
+layout_mode = 0
+offset_left = 247.0
+offset_top = 12.0
+offset_right = 305.0
+offset_bottom = 52.0
+theme_override_colors/font_disabled_color = Color(0.254902, 0.309804, 0.384314, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.254902, 0.309804, 0.384314, 1)
+theme_override_colors/font_hover_color = Color(0.254902, 0.309804, 0.384314, 1)
+theme_override_colors/font_outline_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_colors/font_color = Color(0.254902, 0.309804, 0.384314, 1)
+theme_override_colors/font_focus_color = Color(0.254902, 0.309804, 0.384314, 1)
+theme_override_colors/font_pressed_color = Color(0.254902, 0.309804, 0.384314, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 11
+theme_override_styles/focus = SubResource("StyleBoxEmpty_rakeo")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_0ybej")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_836hb")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_wfmwn")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_wwr3w")
+text = "UMAINUI_TEAM"
+autowrap_mode = 2
+tooltip = "UMAINUI_TEAM_TOOLTIP"
+
+[node name="train" type="TextureButton" parent="main_ui/upper/static/team_container"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 309.0
+offset_top = 13.0
+offset_right = 358.0
+offset_bottom = 51.0
+texture_normal = ExtResource("9")
+script = ExtResource("10")
+tooltip = "UMAINUI_TRAIN_TOOLTIP"
+metadata/_edit_group_ = true
+
+[node name="title" type="Label" parent="main_ui/upper/static/team_container/train"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 11
+text = "UMAINUI_TRAIN"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 1
+text_overrun_behavior = 1
+
+[node name="miscripedia" parent="main_ui/upper/static" instance=ExtResource("11")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.502
+anchor_right = 0.502
+offset_left = -58.384
+offset_top = 3.0
+offset_right = 18.616
+offset_bottom = 87.0
+
+[node name="virtue_panel" parent="main_ui/upper/static" instance=ExtResource("12")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 25.0
+offset_top = 8.0
+offset_right = 215.0
+offset_bottom = 40.0
+grow_horizontal = 2
+
+[node name="currency" type="VBoxContainer" parent="main_ui/upper/static"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 235.0
+offset_top = 7.0
+offset_right = 350.0
+offset_bottom = 107.0
+grow_horizontal = 2
+theme_override_constants/separation = 3
+
+[node name="platinum" parent="main_ui/upper/static/currency" instance=ExtResource("13")]
+custom_minimum_size = Vector2(112, 29)
+layout_mode = 2
+icon = ExtResource("6")
+
+[node name="gems" parent="main_ui/upper/static/currency" instance=ExtResource("13")]
+layout_mode = 2
+icon = ExtResource("14")
+
+[node name="gold" parent="main_ui/upper/static/currency" instance=ExtResource("13")]
+layout_mode = 2
+icon = ExtResource("15")
+
+[node name="additional" type="VBoxContainer" parent="main_ui/upper/static"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 353.0
+offset_top = 7.0
+offset_right = 386.0
+offset_bottom = 70.0
+grow_horizontal = 2
+theme_override_constants/separation = 2
+
+[node name="code" type="TextureButton" parent="main_ui/upper/static/additional"]
+layout_mode = 2
+texture_normal = ExtResource("16")
+script = ExtResource("17")
+tooltip = "Open Code Entry"
+no_flip = true
+metadata/_custom_type_script = "uid://boroxfhyoqnkp"
+
+[node name="spin" type="TextureButton" parent="main_ui/upper/static/additional"]
+layout_mode = 2
+texture_normal = ExtResource("18")
+script = ExtResource("17")
+tooltip = "UMAINUI_OPEN_DAILY_SPIN"
+metadata/_custom_type_script = "uid://boroxfhyoqnkp"
+
+[node name="s" type="Label" parent="main_ui/upper/static/additional/spin"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_top = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(0.0745098, 0.321569, 0.498039, 1)
+theme_override_font_sizes/font_size = 15
+text = "S"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="warp" type="TextureButton" parent="main_ui/upper/static/additional"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+texture_normal = ExtResource("18")
+script = ExtResource("17")
+tooltip = "UMAINUI_CLICK_TO_WARP"
+metadata/_custom_type_script = "uid://boroxfhyoqnkp"
+
+[node name="w" type="Label" parent="main_ui/upper/static/additional/warp"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(0.0745098, 0.321569, 0.498039, 1)
+theme_override_font_sizes/font_size = 15
+text = "W"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="teleport" type="Control" parent="main_ui/upper/static/additional/warp"]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 0
+offset_left = -207.0
+offset_top = 44.0
+offset_right = -167.0
+offset_bottom = 84.0
+
+[node name="home" type="TextureButton" parent="main_ui/upper/static/additional"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+texture_normal = ExtResource("18")
+script = ExtResource("17")
+tooltip = "UMAINUI_RETURN_HOME"
+metadata/_custom_type_script = "uid://boroxfhyoqnkp"
+
+[node name="icon" type="TextureRect" parent="main_ui/upper/static/additional/home"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -12.0
+offset_top = -9.0
+offset_right = 12.0
+offset_bottom = 9.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("19")
+stretch_mode = 2
+
+[node name="location_header" type="Label" parent="main_ui"]
+unique_name_in_owner = true
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -304.0
+offset_top = 113.0
+offset_right = 304.0
+offset_bottom = 295.0
+grow_horizontal = 2
+theme_override_colors/font_outline_color = Color(0.154876, 0.154876, 0.154876, 1)
+theme_override_constants/outline_size = 9
+theme_override_font_sizes/font_size = 44
+text = "Volcano Island Potions & Relics"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="main_ui/location_header"]
+libraries = {
+&"": SubResource("AnimationLibrary_r0mfg")
+}
+
+[node name="lower" type="Control" parent="main_ui"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="static" type="Control" parent="main_ui/lower"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="gobackmargin" type="MarginContainer" parent="main_ui/lower/static"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -193.0
+offset_top = -160.0
+offset_right = 121.0
+offset_bottom = -94.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 0
+mouse_filter = 2
+theme_override_constants/margin_bottom = 20
+
+[node name="GoBack" parent="main_ui/lower/static/gobackmargin" instance=ExtResource("20")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+alignment = 1
+
+[node name="friends" type="MarginContainer" parent="main_ui/lower/static"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -398.0
+offset_top = -99.0
+offset_right = 371.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/margin_bottom = 3
+
+[node name="friends_container" type="HBoxContainer" parent="main_ui/lower/static/friends"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 8
+alignment = 1
+
+[node name="add_friend" parent="main_ui/lower/static/friends/friends_container" instance=ExtResource("21")]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+
+[node name="left" type="TextureButton" parent="main_ui/lower/static/friends/friends_container"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+texture_normal = ExtResource("22")
+ignore_texture_size = true
+stretch_mode = 0
+flip_h = true
+script = ExtResource("23")
+metadata/_custom_type_script = "uid://b2p5js1fxyhh4"
+
+[node name="friends_list" type="HBoxContainer" parent="main_ui/lower/static/friends/friends_container"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 7
+script = ExtResource("24")
+metadata/_edit_group_ = true
+
+[node name="friend_panel" parent="main_ui/lower/static/friends/friends_container/friends_list" instance=ExtResource("21")]
+layout_mode = 2
+
+[node name="friend_panel2" parent="main_ui/lower/static/friends/friends_container/friends_list" instance=ExtResource("21")]
+layout_mode = 2
+
+[node name="friend_panel3" parent="main_ui/lower/static/friends/friends_container/friends_list" instance=ExtResource("21")]
+layout_mode = 2
+
+[node name="friend_panel4" parent="main_ui/lower/static/friends/friends_container/friends_list" instance=ExtResource("21")]
+layout_mode = 2
+
+[node name="friend_panel5" parent="main_ui/lower/static/friends/friends_container/friends_list" instance=ExtResource("21")]
+layout_mode = 2
+
+[node name="friend_panel6" parent="main_ui/lower/static/friends/friends_container/friends_list" instance=ExtResource("21")]
+layout_mode = 2
+
+[node name="right" type="TextureButton" parent="main_ui/lower/static/friends/friends_container"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+texture_normal = ExtResource("22")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("23")
+metadata/_custom_type_script = "uid://b2p5js1fxyhh4"
+
+[node name="buttons" type="VBoxContainer" parent="main_ui/lower/static/friends/friends_container"]
+layout_mode = 2
+metadata/_edit_group_ = true
+
+[node name="get_miscrits" type="TextureButton" parent="main_ui/lower/static/friends/friends_container/buttons"]
+layout_mode = 2
+texture_normal = ExtResource("25")
+stretch_mode = 0
+script = ExtResource("17")
+metadata/_custom_type_script = "uid://boroxfhyoqnkp"
+
+[node name="title" type="Label" parent="main_ui/lower/static/friends/friends_container/buttons/get_miscrits"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 13
+text = "GGET_MISCRITS"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="main_ui/lower/static/friends/friends_container/buttons"]
+layout_mode = 2
+
+[node name="inventory" type="TextureButton" parent="main_ui/lower/static/friends/friends_container/buttons/HBoxContainer"]
+layout_mode = 2
+texture_normal = ExtResource("26")
+texture_pressed = ExtResource("27")
+script = SubResource("GDScript_tvrgd")
+tooltip = "UMAINUI_INVENTORY_TOOLTIP"
+no_flip = true
+
+[node name="map" type="TextureButton" parent="main_ui/lower/static/friends/friends_container/buttons/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+texture_normal = ExtResource("28")
+texture_pressed = ExtResource("29")
+script = SubResource("GDScript_r0mfg")
+tooltip = "UMAINUI_MAP_TOOLTIP"
+no_flip = true
+
+[node name="location_capturable_info" type="TextureButton" parent="main_ui/lower/static/friends/friends_container/buttons/HBoxContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+texture_normal = ExtResource("28")
+texture_pressed = ExtResource("29")
+script = SubResource("GDScript_r0mfg")
+tooltip = "UMAINUI_MAP_TOOLTIP"
+no_flip = true
+
+[node name="lower_block" type="Control" parent="main_ui/lower/static/friends"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+
+[node name="settings" parent="main_ui" instance=ExtResource("30")]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -38.0
+offset_top = -162.0
+offset_right = -14.0
+offset_bottom = -139.0
+grow_horizontal = 0
+grow_vertical = 2
+mouse_default_cursor_shape = 2
+
+[node name="left" type="Control" parent="main_ui"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+grow_vertical = 2
+
+[node name="static" type="Control" parent="main_ui/left"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+grow_vertical = 2
+
+[node name="sidebar" type="VBoxContainer" parent="main_ui/left/static"]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = -233.0
+offset_right = 100.0
+offset_bottom = 214.0
+grow_vertical = 2
+scale = Vector2(0.85, 0.85)
+pivot_offset = Vector2(0, 223.5)
+theme_override_constants/separation = 10
+
+[node name="announcement" parent="main_ui/left/static/sidebar" instance=ExtResource("31")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+texture_normal = ExtResource("32")
+type = "announcement"
+tooltip = "USIDEBUTTON_LATEST_ANNOUNCEMENTS"
+no_flip = true
+
+[node name="daily_quest" parent="main_ui/left/static/sidebar" instance=ExtResource("31")]
+custom_minimum_size = Vector2(65, 65)
+layout_mode = 2
+size_flags_horizontal = 2
+size_flags_vertical = 0
+tooltip = "USIDEBUTTON_VIEW_DAILY_QUESTS"
+no_flip = true
+
+[node name="campaign" parent="main_ui/left/static/sidebar" instance=ExtResource("31")]
+custom_minimum_size = Vector2(48, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = ExtResource("33")
+type = "campaign"
+tooltip = "USIDEBUTTON_VIEW_CAMPAIGN"
+no_flip = true
+
+[node name="global_boss" parent="main_ui/left/static/sidebar" instance=ExtResource("31")]
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = ExtResource("34")
+type = "global_boss"
+tooltip = "USIDEBUTTON_VIEW_GLOBAL_BOSS"
+no_flip = true
+
+[node name="event" parent="main_ui/left/static/sidebar" instance=ExtResource("31")]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource("35")
+ignore_texture_size = true
+type = "event"
+tooltip = "View Limited Time Event"
+no_flip = true
+
+[node name="ui_hided_input_locker" type="Control" parent="main_ui"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="upper_locker" type="Control" parent="main_ui/ui_hided_input_locker"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -436.0
+offset_right = 436.0
+offset_bottom = 113.0
+grow_horizontal = 2
+
+[node name="lower_locker" type="Control" parent="main_ui/ui_hided_input_locker"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -422.5
+offset_top = -112.0
+offset_right = 422.5
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="left_locker" type="Control" parent="main_ui/ui_hided_input_locker"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -219.0
+offset_right = 113.0
+offset_bottom = 210.0
+grow_vertical = 2
+
+[node name="right_locker" type="Control" parent="main_ui/ui_hided_input_locker"]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -113.0
+offset_top = -214.5
+offset_bottom = 214.5
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="spectate" type="Button" parent="main_ui"]
+visible = false
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+text = "Collections"
+
+[node name="color_fill" type="ColorRect" parent="."]
+unique_name_in_owner = true
+visible = false
+z_index = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[connection signal="mouse_entered" from="main_ui/upper/static/team_container/level" to="." method="_on_level_mouse_entered"]
+[connection signal="mouse_exited" from="main_ui/upper/static/team_container/level" to="." method="_on_level_mouse_exited"]
+[connection signal="pressed" from="main_ui/upper/static/team_container/level" to="." method="_on_level_pressed"]
+[connection signal="pressed" from="main_ui/upper/static/team_container/team" to="." method="_on_team_pressed"]
+[connection signal="pressed" from="main_ui/upper/static/team_container/train" to="main_ui/upper/static/team_container/train" method="_on_pressed"]
+[connection signal="pressed" from="main_ui/upper/static/additional/code" to="." method="_on_code_pressed"]
+[connection signal="pressed" from="main_ui/upper/static/additional/spin" to="." method="_on_spin_pressed"]
+[connection signal="pressed" from="main_ui/upper/static/additional/warp" to="." method="_on_warp_pressed"]
+[connection signal="pressed" from="main_ui/upper/static/additional/home" to="." method="_on_home_pressed"]
+[connection signal="pressed" from="main_ui/lower/static/friends/friends_container/add_friend" to="." method="_on_add_friend_pressed"]
+[connection signal="pressed" from="main_ui/lower/static/friends/friends_container/buttons/get_miscrits" to="." method="_on_get_miscrits_pressed"]
+[connection signal="pressed" from="main_ui/lower/static/friends/friends_container/buttons/HBoxContainer/inventory" to="." method="_on_inventory_pressed"]
+[connection signal="pressed" from="main_ui/lower/static/friends/friends_container/buttons/HBoxContainer/map" to="." method="_on_map_pressed"]
+[connection signal="pressed" from="main_ui/lower/static/friends/friends_container/buttons/HBoxContainer/location_capturable_info" to="." method="_on_location_capturable_info_pressed"]
+[connection signal="pressed" from="main_ui/left/static/sidebar/announcement" to="." method="_on_announcement_pressed"]
+[connection signal="pressed" from="main_ui/left/static/sidebar/daily_quest" to="." method="_on_daily_quest_pressed"]
+[connection signal="pressed" from="main_ui/left/static/sidebar/campaign" to="." method="_on_campaign_pressed"]
+[connection signal="pressed" from="main_ui/left/static/sidebar/global_boss" to="." method="_on_global_boss_pressed"]
+[connection signal="pressed" from="main_ui/left/static/sidebar/event" to="." method="_on_event_pressed"]
+[connection signal="pressed" from="main_ui/spectate" to="." method="_on_spectate_pressed"]

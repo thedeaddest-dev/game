@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://i3rak7nbdu2i"]
+
+[ext_resource type="SpriteFrames" uid="uid://bihofmrvqnysa" path="res://scenes/world/sprite_frames/default_animations.tres" id="1"]
+[ext_resource type="Script" uid="uid://40eiepcsl471" path="res://scenes/world/base_objects/base_animated_object_with_delay.gd" id="2"]
+
+[node name="BaseAnimatedObjectWithDelay" type="Node2D"]
+
+[node name="sprite" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, 1)
+sprite_frames = ExtResource("1")
+animation = &"sparkles"
+script = ExtResource("2")

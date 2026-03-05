@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://2i2813a7nlah"]
+
+[ext_resource type="PackedScene" uid="uid://c5xreyuepkjrc" path="res://scenes/world/base_objects/base_building.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://bdhlatkesjimf" path="res://assets/scenes/world/locations/common/interiors/walls/inside-door.png" id="2"]
+
+[node name="attic-door" instance=ExtResource("1")]
+display_text = "Go In!"
+location = "mansion"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-3, -104)
+texture = ExtResource("2")
+
+[node name="Marker2D" parent="." index="1"]
+position = Vector2(-42, 32)
+
+[node name="capture_mouse" parent="." index="2"]
+offset_left = -55.0
+offset_top = -238.0
+offset_right = 54.0
+offset_bottom = 5.0

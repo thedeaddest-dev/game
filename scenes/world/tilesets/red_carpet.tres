@@ -1,0 +1,70 @@
+[gd_resource type="TileSet" load_steps=15 format=3 uid="uid://bwjrr7imm0b8i"]
+
+[ext_resource type="Texture2D" uid="uid://c7hp7vloybgtf" path="res://assets/scenes/world/locations/common/common_tiles/carpet2.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://cgoxlesx7hron" path="res://assets/scenes/world/locations/common/common_tiles/carpet3.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://2bctkeyqdwxy" path="res://assets/scenes/world/locations/common/common_tiles/carpet5.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://5ubpxnqpd2a0" path="res://assets/scenes/world/locations/common/common_tiles/carpet6.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://dke2us5s4nmgq" path="res://assets/scenes/world/locations/common/common_tiles/carpet1.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://c5t3ynlk51wyu" path="res://assets/scenes/world/locations/common/common_tiles/carpet4.png" id="6"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_l74iw"]
+resource_name = "carpet2flip"
+texture = ExtResource("1")
+texture_region_size = Vector2i(302, 138)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7apc0"]
+resource_name = "carpet3flip"
+texture = ExtResource("2")
+texture_region_size = Vector2i(304, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_n5kbx"]
+texture = ExtResource("3")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_my4qi"]
+texture = ExtResource("4")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_15rit"]
+texture = ExtResource("5")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_j0t2a"]
+texture = ExtResource("1")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5msyq"]
+texture = ExtResource("2")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vcqwg"]
+texture = ExtResource("6")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[resource]
+tile_shape = 1
+tile_size = Vector2i(302, 150)
+sources/6 = SubResource("TileSetAtlasSource_15rit")
+sources/7 = SubResource("TileSetAtlasSource_j0t2a")
+sources/8 = SubResource("TileSetAtlasSource_5msyq")
+sources/9 = SubResource("TileSetAtlasSource_vcqwg")
+sources/10 = SubResource("TileSetAtlasSource_n5kbx")
+sources/11 = SubResource("TileSetAtlasSource_my4qi")
+sources/0 = SubResource("TileSetAtlasSource_l74iw")
+sources/1 = SubResource("TileSetAtlasSource_7apc0")

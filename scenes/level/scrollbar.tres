@@ -1,0 +1,33 @@
+[gd_resource type="Theme" load_steps=7 format=3 uid="uid://4aauhfxi7pha"]
+
+[ext_resource type="Texture2D" uid="uid://dccl4kqweespp" path="res://assets/scenes/common/ScrollbarArrowUp.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://eg4cep7gla54" path="res://assets/scenes/common/ScrollbarArrowDown.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://d0pj7a2ldwul3" path="res://assets/scenes/common/ButtonBGDarkGreen.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://b67n47e7ee08b" path="res://assets/scenes/common/ScrollbarBG.png" id="4"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ofy1h"]
+texture = ExtResource("3")
+texture_margin_left = 6.0
+texture_margin_top = 7.0
+texture_margin_right = 6.0
+texture_margin_bottom = 7.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0f3eg"]
+texture = ExtResource("4")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+
+[resource]
+VScrollBar/icons/decrement = ExtResource("1")
+VScrollBar/icons/decrement_highlight = ExtResource("1")
+VScrollBar/icons/decrement_pressed = ExtResource("1")
+VScrollBar/icons/increment = ExtResource("2")
+VScrollBar/icons/increment_highlight = ExtResource("2")
+VScrollBar/icons/increment_pressed = ExtResource("2")
+VScrollBar/styles/grabber = SubResource("StyleBoxTexture_ofy1h")
+VScrollBar/styles/grabber_highlight = SubResource("StyleBoxTexture_ofy1h")
+VScrollBar/styles/grabber_pressed = SubResource("StyleBoxTexture_ofy1h")
+VScrollBar/styles/scroll = SubResource("StyleBoxTexture_0f3eg")
+VScrollBar/styles/scroll_focus = SubResource("StyleBoxTexture_ofy1h")

@@ -1,0 +1,7 @@
+[gd_resource type="GradientTexture1D" load_steps=2 format=3 uid="uid://nuf4l84cco1n"]
+
+[sub_resource type="Gradient" id="Gradient_vkutt"]
+colors = PackedColorArray(0, 0, 0, 0.721569, 0.0666667, 0.121569, 0.172549, 0.321569)
+
+[resource]
+gradient = SubResource("Gradient_vkutt")

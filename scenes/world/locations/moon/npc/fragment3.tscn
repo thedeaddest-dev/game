@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://de8sendst4oj8"]
+
+[ext_resource type="PackedScene" uid="uid://bx4taj8uus2ov" path="res://scenes/world/base_objects/base_npc.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://b71cgymgpic17" path="res://assets/scenes/world/locations/moon/objects/fragment3.png" id="2"]
+
+[node name="fragment3" instance=ExtResource("1")]
+hover_text = "Mysterious Tablet"
+display_text = "Mysterious Tablet III"
+npc_dialogue_name = "Moon Mysterious Tablet 3"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(0, 0)
+texture = ExtResource("2")
+
+[node name="polygon" parent="." index="1"]
+offset_left = -45.0
+offset_top = -30.0
+offset_right = 41.0
+offset_bottom = 33.0
+
+[node name="target" parent="." index="2"]
+position = Vector2(-53, 40)

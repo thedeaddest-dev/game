@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://bijy36kictr3i"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://crpgv5d4h0g0o" path="res://assets/scenes/world/locations/beach/objects/aquarion_eggs.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-1, -58)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(28, 8, -12, 15, -27, 2, -27, -43, -19, -91, -33, -92, -34, -110, -10, -123, 8, -129, 18, -99, 33, -97, 17, -26)

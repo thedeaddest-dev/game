@@ -1,0 +1,79 @@
+[gd_scene load_steps=9 format=3 uid="uid://ddqv0b4bjeb1r"]
+
+[ext_resource type="Script" uid="uid://c74ohc5laadh7" path="res://scenes/inventory/inventory_tab.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bbpwvrud2cvdo" path="res://assets/scenes/shop/ShopCategoryUnselectedBG.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://brg1nywngu07c" path="res://assets/scenes/common/ButtonBGLightBlue.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://b4l1wd25wow05" path="res://assets/scenes/shop/ShopCategorySelectedArrow.png" id="4"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_judo1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mag8p"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hgyxt"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xf1dt"]
+
+[node name="InventoryTab" type="Button"]
+z_as_relative = false
+offset_right = 150.0
+offset_bottom = 30.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_default_cursor_shape = 2
+theme_override_colors/font_disabled_color = Color(0.862745, 0.913725, 0.956863, 1)
+theme_override_colors/font_color = Color(0.862745, 0.913725, 0.956863, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 16
+theme_override_styles/focus = SubResource("StyleBoxEmpty_judo1")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_mag8p")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_hgyxt")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_xf1dt")
+toggle_mode = true
+text = "Buy Relics"
+flat = true
+script = ExtResource("1")
+
+[node name="unselected" type="NinePatchRect" parent="."]
+unique_name_in_owner = true
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+patch_margin_left = 5
+patch_margin_top = 7
+patch_margin_right = 5
+patch_margin_bottom = 7
+
+[node name="selected" type="NinePatchRect" parent="."]
+unique_name_in_owner = true
+visible = false
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3")
+patch_margin_left = 5
+patch_margin_top = 7
+patch_margin_right = 5
+patch_margin_bottom = 7
+
+[node name="arrow" type="TextureRect" parent="selected"]
+unique_name_in_owner = true
+z_as_relative = false
+layout_mode = 0
+offset_left = 68.0
+offset_top = 27.0
+offset_right = 82.0
+offset_bottom = 39.0
+texture = ExtResource("4")
+stretch_mode = 2
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

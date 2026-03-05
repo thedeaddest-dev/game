@@ -1,0 +1,73 @@
+[gd_scene load_steps=9 format=3 uid="uid://k670jho2nxiq"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Shader" uid="uid://b5tioexmyvvq1" path="res://shaders/hue_shift.gdshader" id="2"]
+[ext_resource type="Texture2D" uid="uid://c8iw2uwkv8o6f" path="res://assets/scenes/world/locations/moon/objects/pyrex_object.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://dplo8jl4yeiqi" path="res://scenes/world/base_objects/decorators/up_down_decorator.tscn" id="4"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_pnlyn"]
+shader = ExtResource("2")
+shader_parameter/hue_shift = 0.0
+shader_parameter/darken_amount = 0.0
+
+[sub_resource type="Animation" id="Animation_glex2"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:material:shader_parameter/hue_shift")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_rlkb4"]
+resource_name = "idle"
+length = 9.0
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:material:shader_parameter/hue_shift")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_14spv"]
+_data = {
+&"RESET": SubResource("Animation_glex2"),
+&"idle": SubResource("Animation_rlkb4")
+}
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+material = SubResource("ShaderMaterial_pnlyn")
+position = Vector2(-2, -23)
+texture = ExtResource("3")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+visible = false
+polygon = PackedVector2Array(-51, -36, 6, -77, 41, -52, 34, 9, -26, 15)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." index="3"]
+libraries = {
+&"": SubResource("AnimationLibrary_14spv")
+}
+autoplay = "idle"
+
+[node name="UpDownDecorator" parent="." index="4" instance=ExtResource("4")]
+start_y_offset = 75.0
+max_up = 8.0
+time = 8.0
+random = false

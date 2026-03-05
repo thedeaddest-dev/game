@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://6c27is538xpe"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://btl067pyteuay" path="res://assets/scenes/world/locations/gemma/objects/bush4b.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-3, -25)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-10, 7, -23, -24, -59, -37, -29, -71, 19, -76, 47, -49, 13, -22, 9, 1)

@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://b5oni0h36bcgm"]
+
+[ext_resource type="PackedScene" uid="uid://bx4taj8uus2ov" path="res://scenes/world/base_objects/base_npc.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://cxvv7nmpfu7n" path="res://assets/scenes/world/npc/vi_relic_shop_master.png" id="2"]
+
+[node name="base_npc" instance=ExtResource("1")]
+display_text = "Relic Shopkeeper"
+npc_dialogue_name = "VI Relic Shopkeeper"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-1, -58)
+texture = ExtResource("2")
+
+[node name="polygon" parent="." index="1"]
+offset_left = -29.0
+offset_top = -132.0
+offset_right = 28.0
+offset_bottom = 16.0
+
+[node name="target" parent="." index="2"]
+position = Vector2(75, 44)

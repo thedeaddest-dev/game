@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://dkiq4rqwtp7e8"]
+
+[ext_resource type="PackedScene" uid="uid://i3rak7nbdu2i" path="res://scenes/world/base_objects/base_animated_object_with_delay.tscn" id="1"]
+
+[node name="BaseAnimatedObjectWithDelay" instance=ExtResource("1")]

@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://5p1drp0cx3ah"]
+
+[ext_resource type="PackedScene" uid="uid://c8ce1xx60e7eh" path="res://scenes/world/base_objects/animated_sprite_randomized.tscn" id="1"]
+[ext_resource type="SpriteFrames" uid="uid://c1bnblgfxgdn4" path="res://scenes/world/locations/volcano/common_effects/effects_sprite_frames.tres" id="2"]
+
+[node name="AnimatedSpriteRandomized" instance=ExtResource("1")]
+sprite_frames = ExtResource("2")
+animation = &"smoke2"
+autoplay = "smoke2"
+frame_progress = 0.334236
+offset = Vector2(0, -93)

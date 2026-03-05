@@ -1,0 +1,819 @@
+[gd_scene load_steps=19 format=3 uid="uid://cb4lb2n75j1ei"]
+
+[ext_resource type="Script" uid="uid://c4atg7dmgqw4x" path="res://scenes/collections/selector.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bmkfj0mg6f77b" path="res://assets/scenes/team/PartyMain.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://d0pj7a2ldwul3" path="res://assets/scenes/common/ButtonBGDarkGreen.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://drhjoj51kpeqe" path="res://scenes/common_ui/buttons/close_button.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://dae4wxqyka00m" path="res://scenes/common_ui/team_container.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://f0r6ak4gsegr" path="res://scenes/team/empty_container.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://dsxr13aayeisl" path="res://scenes/team/party_miscrit.tscn" id="7"]
+[ext_resource type="Texture2D" uid="uid://bb1ktdlx2ftd2" path="res://assets/scenes/team/PartyBlockBlack.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://dx26doxlccu5h" path="res://assets/scenes/common/changer.png" id="9"]
+[ext_resource type="PackedScene" uid="uid://cxxvflm0y3abf" path="res://scenes/common_ui/buttons/green.tscn" id="10"]
+
+[sub_resource type="Gradient" id="Gradient_jg8n6"]
+colors = PackedColorArray(0, 0, 0, 0.466667, 0, 0, 0, 0.466667)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_xabxy"]
+gradient = SubResource("Gradient_jg8n6")
+
+[sub_resource type="GDScript" id="GDScript_j6rcw"]
+script/source = "extends DefaultChanger
+"
+
+[sub_resource type="GDScript" id="GDScript_dgu86"]
+script/source = "extends DefaultChanger
+"
+
+[sub_resource type="Animation" id="Animation_e1xr5"]
+resource_name = "DragHere"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("popup/popup/TeamCrits/party1/add_label:self_modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0.470588), Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("popup/popup/TeamDrag/3/DragHere:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("popup/popup/TeamDrag/2/DragHere:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("popup/popup/TeamDrag/1/DragHere:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [true]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("popup/popup/TeamDrag/0/DragHere:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [true]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("popup/popup/TeamDrag/3/DragHere:self_modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0.521569)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("popup/popup/TeamDrag/2/DragHere:self_modulate")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0.521569)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("popup/popup/TeamDrag/1/DragHere:self_modulate")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0.521569)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("popup/popup/TeamDrag/0/DragHere:self_modulate")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0.521569)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("popup/popup/TeamCrits/party2/add_label:self_modulate")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0.470588), Color(1, 1, 1, 0)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("popup/popup/TeamCrits/party3/add_label:self_modulate")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0.470588), Color(1, 1, 1, 0)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("popup/popup/TeamCrits/party4/add_label:self_modulate")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0.470588), Color(1, 1, 1, 0)]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("popup/popup/TeamDrag/0/DragHere/Label:self_modulate")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("popup/popup/TeamDrag/1/DragHere/Label:self_modulate")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("popup/popup/TeamDrag/2/DragHere/Label:self_modulate")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("popup/popup/TeamDrag/3/DragHere/Label:self_modulate")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_p2kw3"]
+resource_name = "DragMisc"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("popup/popup/DragMisc:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("popup/popup/DragMisc:self_modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(0, 0, 0, 0.670588)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("popup/popup/DragMisc/Label:self_modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_wl7yn"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("popup/popup/TeamDrag/3/DragHere:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("popup/popup/TeamDrag/2/DragHere:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("popup/popup/TeamDrag/1/DragHere:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("popup/popup/TeamDrag/0/DragHere:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("popup/popup/DragMisc:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ftbpk"]
+_data = {
+&"DragHere": SubResource("Animation_e1xr5"),
+&"DragMisc": SubResource("Animation_p2kw3"),
+&"RESET": SubResource("Animation_wl7yn")
+}
+
+[node name="Selector" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_force_pass_scroll_events = false
+script = ExtResource("1")
+
+[node name="exit" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = SubResource("GradientTexture1D_xabxy")
+stretch_mode = 0
+
+[node name="popup" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="popup" type="TextureRect" parent="popup"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -370.5
+offset_top = -276.0
+offset_right = 370.5
+offset_bottom = 268.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+texture = ExtResource("2")
+expand_mode = 1
+
+[node name="title" type="NinePatchRect" parent="popup/popup"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 4.0
+offset_top = -34.0
+offset_right = 174.0
+offset_bottom = 26.0
+texture = ExtResource("3")
+patch_margin_left = 6
+patch_margin_top = 7
+patch_margin_right = 6
+patch_margin_bottom = 7
+
+[node name="value" type="Label" parent="popup/popup/title"]
+layout_mode = 0
+offset_right = 170.0
+offset_bottom = 42.0
+theme_override_colors/font_outline_color = Color(0.188235, 0.262745, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 18
+text = "Exchange"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="Label" type="Label" parent="popup/popup"]
+custom_minimum_size = Vector2(55, 0)
+layout_mode = 0
+offset_left = 33.0
+offset_top = 5.0
+offset_right = 710.0
+offset_bottom = 40.0
+text = "Select Miscrits to Exchange"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CloseButton" parent="popup/popup" instance=ExtResource("4")]
+layout_mode = 0
+offset_left = 713.0
+offset_top = -18.0
+offset_right = 760.0
+offset_bottom = 33.0
+
+[node name="InactiveCrits" type="GridContainer" parent="popup/popup"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 30.0
+offset_top = 282.0
+offset_right = 710.0
+offset_bottom = 531.0
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 11
+columns = 4
+
+[node name="miscrit_container" parent="popup/popup/InactiveCrits" instance=ExtResource("5")]
+layout_mode = 2
+
+[node name="miscrit_container2" parent="popup/popup/InactiveCrits" instance=ExtResource("5")]
+layout_mode = 2
+
+[node name="miscrit_container3" parent="popup/popup/InactiveCrits" instance=ExtResource("5")]
+layout_mode = 2
+
+[node name="miscrit_container4" parent="popup/popup/InactiveCrits" instance=ExtResource("5")]
+layout_mode = 2
+
+[node name="miscrit_container5" parent="popup/popup/InactiveCrits" instance=ExtResource("5")]
+layout_mode = 2
+
+[node name="miscrit_container6" parent="popup/popup/InactiveCrits" instance=ExtResource("5")]
+layout_mode = 2
+
+[node name="miscrit_container7" parent="popup/popup/InactiveCrits" instance=ExtResource("5")]
+layout_mode = 2
+
+[node name="miscrit_container8" parent="popup/popup/InactiveCrits" instance=ExtResource("5")]
+layout_mode = 2
+
+[node name="miscrit_container9" parent="popup/popup/InactiveCrits" instance=ExtResource("5")]
+layout_mode = 2
+
+[node name="miscrit_container10" parent="popup/popup/InactiveCrits" instance=ExtResource("5")]
+layout_mode = 2
+
+[node name="miscrit_container11" parent="popup/popup/InactiveCrits" instance=ExtResource("5")]
+layout_mode = 2
+
+[node name="miscrit_container12" parent="popup/popup/InactiveCrits" instance=ExtResource("5")]
+layout_mode = 2
+
+[node name="EmptyContainer" parent="popup/popup/InactiveCrits" instance=ExtResource("6")]
+visible = false
+layout_mode = 2
+
+[node name="EmptyContainer2" parent="popup/popup/InactiveCrits" instance=ExtResource("6")]
+visible = false
+layout_mode = 2
+
+[node name="EmptyContainer3" parent="popup/popup/InactiveCrits" instance=ExtResource("6")]
+visible = false
+layout_mode = 2
+
+[node name="EmptyContainer4" parent="popup/popup/InactiveCrits" instance=ExtResource("6")]
+visible = false
+layout_mode = 2
+
+[node name="EmptyContainer5" parent="popup/popup/InactiveCrits" instance=ExtResource("6")]
+visible = false
+layout_mode = 2
+
+[node name="EmptyContainer6" parent="popup/popup/InactiveCrits" instance=ExtResource("6")]
+visible = false
+layout_mode = 2
+
+[node name="EmptyContainer7" parent="popup/popup/InactiveCrits" instance=ExtResource("6")]
+visible = false
+layout_mode = 2
+
+[node name="EmptyContainer8" parent="popup/popup/InactiveCrits" instance=ExtResource("6")]
+visible = false
+layout_mode = 2
+
+[node name="EmptyContainer9" parent="popup/popup/InactiveCrits" instance=ExtResource("6")]
+visible = false
+layout_mode = 2
+
+[node name="EmptyContainer10" parent="popup/popup/InactiveCrits" instance=ExtResource("6")]
+visible = false
+layout_mode = 2
+
+[node name="EmptyContainer11" parent="popup/popup/InactiveCrits" instance=ExtResource("6")]
+visible = false
+layout_mode = 2
+
+[node name="EmptyContainer12" parent="popup/popup/InactiveCrits" instance=ExtResource("6")]
+visible = false
+layout_mode = 2
+
+[node name="TeamCrits" type="HBoxContainer" parent="popup/popup"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 14.0
+offset_top = 45.0
+offset_right = 728.0
+offset_bottom = 258.0
+
+[node name="party1" parent="popup/popup/TeamCrits" instance=ExtResource("7")]
+layout_mode = 2
+
+[node name="party2" parent="popup/popup/TeamCrits" instance=ExtResource("7")]
+layout_mode = 2
+
+[node name="party3" parent="popup/popup/TeamCrits" instance=ExtResource("7")]
+layout_mode = 2
+
+[node name="party4" parent="popup/popup/TeamCrits" instance=ExtResource("7")]
+layout_mode = 2
+
+[node name="TeamDrag" type="HBoxContainer" parent="popup/popup"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 14.0
+offset_top = 45.0
+offset_right = 728.0
+offset_bottom = 258.0
+mouse_filter = 2
+
+[node name="0" type="TextureRect" parent="popup/popup/TeamDrag"]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(175, 0)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="DragHere" type="TextureRect" parent="popup/popup/TeamDrag/0"]
+visible = false
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8")
+
+[node name="Label" type="Label" parent="popup/popup/TeamDrag/0/DragHere"]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(55, 0)
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -9.0
+offset_bottom = 9.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Drag Here to 
+Replace"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="1" type="TextureRect" parent="popup/popup/TeamDrag"]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(175, 0)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="DragHere" type="TextureRect" parent="popup/popup/TeamDrag/1"]
+visible = false
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8")
+
+[node name="Label" type="Label" parent="popup/popup/TeamDrag/1/DragHere"]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(55, 0)
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -9.0
+offset_bottom = 9.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Drag Here to 
+Replace"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="2" type="TextureRect" parent="popup/popup/TeamDrag"]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(175, 0)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="DragHere" type="TextureRect" parent="popup/popup/TeamDrag/2"]
+visible = false
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8")
+
+[node name="Label" type="Label" parent="popup/popup/TeamDrag/2/DragHere"]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(55, 0)
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -9.0
+offset_bottom = 9.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Drag Here to 
+Replace"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="3" type="TextureRect" parent="popup/popup/TeamDrag"]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(175, 0)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="DragHere" type="TextureRect" parent="popup/popup/TeamDrag/3"]
+visible = false
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8")
+
+[node name="Label" type="Label" parent="popup/popup/TeamDrag/3/DragHere"]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(55, 0)
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -9.0
+offset_bottom = 9.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Drag Here to 
+Replace"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DragMisc" type="TextureRect" parent="popup/popup"]
+unique_name_in_owner = true
+visible = false
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 17.0
+offset_top = 276.0
+offset_right = -19.0
+offset_bottom = -7.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8")
+
+[node name="Label" type="Label" parent="popup/popup/DragMisc"]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(55, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -341.0
+offset_top = -19.0
+offset_right = 341.0
+offset_bottom = 19.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.803922, 0.835294, 0.858824, 1)
+text = "Drag Here to Remove"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="right" type="TextureButton" parent="popup/popup"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -3.0
+offset_top = 92.0
+offset_right = 34.0
+offset_bottom = 170.0
+grow_horizontal = 0
+grow_vertical = 2
+pivot_offset = Vector2(42, 0)
+texture_normal = ExtResource("9")
+ignore_texture_size = true
+stretch_mode = 5
+script = SubResource("GDScript_j6rcw")
+
+[node name="left" type="TextureButton" parent="popup/popup"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -778.0
+offset_top = 92.0
+offset_right = -741.0
+offset_bottom = 170.0
+grow_horizontal = 0
+grow_vertical = 2
+pivot_offset = Vector2(42, 0)
+texture_normal = ExtResource("9")
+ignore_texture_size = true
+stretch_mode = 5
+flip_h = true
+script = SubResource("GDScript_dgu86")
+
+[node name="buttons" type="HBoxContainer" parent="popup/popup"]
+layout_mode = 0
+offset_left = 154.0
+offset_top = 548.0
+offset_right = 728.0
+offset_bottom = 583.0
+alignment = 2
+
+[node name="save" parent="popup/popup/buttons" instance=ExtResource("10")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(140, 35)
+layout_mode = 2
+text = "Confirm"
+
+[node name="no_miscrits" type="TextureRect" parent="popup/popup"]
+unique_name_in_owner = true
+visible = false
+self_modulate = Color(1, 1, 1, 0.521569)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 17.0
+offset_top = 273.0
+offset_right = -19.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8")
+
+[node name="Label" type="Label" parent="popup/popup/no_miscrits"]
+custom_minimum_size = Vector2(55, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -341.0
+offset_top = -19.0
+offset_right = 341.0
+offset_bottom = 19.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.803922, 0.835294, 0.858824, 1)
+text = "You don't have any of the required Miscrits"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_ftbpk")
+}
+
+[connection signal="pressed" from="popup/popup/CloseButton" to="." method="_on_exit_pressed"]
+[connection signal="mouse_entered" from="popup/popup/DragMisc" to="." method="_on_drag_misc_mouse_entered"]
+[connection signal="mouse_exited" from="popup/popup/DragMisc" to="." method="_on_drag_misc_mouse_exited"]
+[connection signal="pressed" from="popup/popup/buttons/save" to="." method="_on_save"]

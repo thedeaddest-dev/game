@@ -1,0 +1,65 @@
+[gd_scene load_steps=6 format=3 uid="uid://h84i4w5hi5p"]
+
+[ext_resource type="PackedScene" uid="uid://yncogcxj4hka" path="res://scenes/world/base_objects/base_building_return_home.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://dsjnkggktd1a" path="res://assets/scenes/world/locations/vi_town/buildings/airship.png" id="2"]
+
+[sub_resource type="Animation" id="Animation_ick8h"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(68, -288)]
+}
+
+[sub_resource type="Animation" id="Animation_7umfy"]
+resource_name = "idle"
+length = 6.0
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 0,
+"values": [Vector2(68, -288), Vector2(68, -313)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_0oadc"]
+_data = {
+&"RESET": SubResource("Animation_ick8h"),
+&"idle": SubResource("Animation_7umfy")
+}
+
+[node name="airship" instance=ExtResource("1")]
+display_text = "Return"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(68, -288)
+texture = ExtResource("2")
+
+[node name="Marker2D" parent="." index="1"]
+position = Vector2(-83, 63)
+
+[node name="capture_mouse" parent="." index="2"]
+offset_left = -158.0
+offset_top = -202.0
+offset_right = 230.0
+offset_bottom = 48.0
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." index="3"]
+libraries = {
+&"": SubResource("AnimationLibrary_0oadc")
+}
+autoplay = "idle"

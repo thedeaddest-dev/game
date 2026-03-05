@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3 uid="uid://blcc41n1iptee"]
+
+[ext_resource type="Texture2D" uid="uid://dvk7yyrhr614p" path="res://assets/scenes/battle/FightActionTabUnselected.png" id="1"]
+[ext_resource type="Script" uid="uid://he55gixfb353" path="res://scenes/battle/battle_tab.gd" id="2"]
+
+[node name="BattleTab" type="TextureButton"]
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("1")
+script = ExtResource("2")
+no_flip = true
+
+[node name="text" type="Label" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 0
+offset_left = 6.0
+offset_top = 8.0
+offset_right = 86.0
+offset_bottom = 33.0
+theme_override_font_sizes/font_size = 15
+text = "Abilities"
+horizontal_alignment = 1
+vertical_alignment = 1

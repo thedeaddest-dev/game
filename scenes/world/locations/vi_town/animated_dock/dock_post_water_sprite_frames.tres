@@ -1,0 +1,32 @@
+[gd_resource type="SpriteFrames" load_steps=5 format=3 uid="uid://dtm38sd3pym7a"]
+
+[ext_resource type="Texture2D" uid="uid://i4k0oyjmh21m" path="res://assets/scenes/world/locations/vi_town/not_searchable/dock_post_water.png" id="1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_he5e2"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 104, 105)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sjs7r"]
+atlas = ExtResource("1")
+region = Rect2(0, 105, 104, 105)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ckyiq"]
+atlas = ExtResource("1")
+region = Rect2(0, 210, 104, 105)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_he5e2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sjs7r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ckyiq")
+}],
+"loop": true,
+"name": &"dock_post_water",
+"speed": 7.0
+}]

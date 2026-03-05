@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://c8ce1xx60e7eh"]
+
+[ext_resource type="Script" path="res://scenes/world/base_objects/animated_sprite_randomized.gd" id="1"]
+
+[node name="AnimatedSpriteRandomized" type="AnimatedSprite2D"]
+script = ExtResource("1")

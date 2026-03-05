@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://he3vxpos4j44"]
+
+[ext_resource type="PackedScene" uid="uid://cyshxn7cie53k" path="res://scenes/world/base_objects/base_elementum.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://d4lougnbm17pl" path="res://assets/scenes/world/npc/nature_elementum.png" id="2"]
+
+[node name="nature_elementum" instance=ExtResource("1")]
+display_text = "Nature Elementum"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(8, -82)
+texture = ExtResource("2")
+
+[node name="player_detector" parent="." index="1"]
+polygon = PackedVector2Array(-264, 15, -137, 47, -98, 114, 36, 113, 280, 66, 86, -122, -150, -125)
+
+[node name="polygon" parent="mouse_detector" index="0"]
+polygon = PackedVector2Array(-40, 115, 278, 59, 228, -229, 1, -257, -151, -264, -257, -20)
+
+[node name="target" parent="." index="3"]
+position = Vector2(-187, 72)

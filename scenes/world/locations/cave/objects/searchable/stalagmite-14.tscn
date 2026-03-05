@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://bds7ijrauhx4b"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://brup7f3rh30id" path="res://assets/scenes/world/locations/cave/objects/stalagmite-14.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-3, -137)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-47, 9, -21, -165, -17, -226, 1, -237, 26, -165, 44, 9, 5, 25)

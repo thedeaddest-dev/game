@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://dlio640mkxlik"]
+
+[ext_resource type="PackedScene" uid="uid://c5xreyuepkjrc" path="res://scenes/world/base_objects/base_building.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://bvm6vbw2hif3f" path="res://assets/scenes/world/locations/village/buildings/miscrits.png" id="2"]
+
+[node name="miscrits_shop" instance=ExtResource("1")]
+display_text = "Sunfall Kingdom Miscrits Shop"
+location = "village"
+area = 4
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-29, -117)
+texture = ExtResource("2")
+
+[node name="Marker2D" parent="." index="1"]
+position = Vector2(145, 49)
+
+[node name="capture_mouse" parent="." index="2"]
+offset_left = -226.0
+offset_top = -241.0
+offset_right = 178.0

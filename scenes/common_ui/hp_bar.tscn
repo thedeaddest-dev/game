@@ -1,0 +1,80 @@
+[gd_scene load_steps=8 format=3 uid="uid://70ipd1bf4mtm"]
+
+[ext_resource type="Texture2D" uid="uid://cdeavybpuxm8" path="res://assets/scenes/common/XPBarBG2.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://c1g1hcs8lf0c7" path="res://assets/scenes/common/XPBarFrame2.png" id="2"]
+[ext_resource type="Script" uid="uid://c5dfgki26ee4s" path="res://scenes/common_ui/hp_bar.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://bftlm5cvhedky" path="res://assets/scenes/common/IconHealthHigh.png" id="4"]
+
+[sub_resource type="Gradient" id="Gradient_gh1xb"]
+colors = PackedColorArray(0.117647, 0.521569, 0.278431, 1, 0.678431, 0.831373, 0.117647, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_73po0"]
+gradient = SubResource("Gradient_gh1xb")
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_feed1"]
+color = Color(0.886262, 0.886261, 0.886262, 1)
+
+[node name="hp_bar" type="TextureProgressBar"]
+offset_right = 96.0
+offset_bottom = 8.0
+mouse_filter = 2
+step = 0.1
+value = 100.0
+nine_patch_stretch = true
+stretch_margin_left = 2
+stretch_margin_top = 2
+stretch_margin_right = 2
+stretch_margin_bottom = 2
+texture_under = ExtResource("1")
+texture_over = ExtResource("2")
+texture_progress = SubResource("GradientTexture1D_73po0")
+texture_progress_offset = Vector2(-1, 0)
+script = ExtResource("3")
+
+[node name="light" type="Panel" parent="."]
+self_modulate = Color(1, 1, 1, 0.160784)
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = -2.0
+offset_bottom = 6.0
+grow_horizontal = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxLine_feed1")
+
+[node name="icon" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+offset_left = -8.0
+offset_top = -5.0
+offset_right = 9.0
+offset_bottom = 12.0
+mouse_filter = 2
+texture = ExtResource("4")
+expand_mode = 1
+
+[node name="hp" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -63.0
+offset_top = 1.0
+offset_right = -5.0
+offset_bottom = 11.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_colors/font_shadow_color = Color(0.14902, 0.235294, 0.32549, 1)
+theme_override_colors/font_outline_color = Color(0.14902, 0.235294, 0.32549, 1)
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 5
+theme_override_constants/shadow_outline_size = 2
+theme_override_font_sizes/font_size = 9
+text = "55/120"
+horizontal_alignment = 2

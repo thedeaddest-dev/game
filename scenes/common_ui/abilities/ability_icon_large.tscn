@@ -1,0 +1,33 @@
+[gd_scene load_steps=4 format=3 uid="uid://dmfjy30atd5ky"]
+
+[ext_resource type="Texture2D" uid="uid://b31ufneriva45" path="res://assets/scenes/abilities/AbilityButtonElementBG.png" id="1"]
+[ext_resource type="Script" uid="uid://27bqwi2af8mr" path="res://scenes/common_ui/abilities/ability_icon_large.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://bnkuhsl8jsady" path="res://assets/scenes/common/elements/large/fire.png" id="3"]
+
+[node name="AbilityIconLarge" type="TextureRect"]
+show_behind_parent = true
+offset_right = 48.0
+offset_bottom = 50.0
+size_flags_horizontal = 4
+texture = ExtResource("1")
+stretch_mode = 2
+script = ExtResource("2")
+
+[node name="ability" type="TextureRect" parent="."]
+texture_filter = 6
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -23.0
+offset_top = -23.0
+offset_right = 23.0
+offset_bottom = 23.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(20, 20)
+texture = ExtResource("3")
+expand_mode = 1
+stretch_mode = 5

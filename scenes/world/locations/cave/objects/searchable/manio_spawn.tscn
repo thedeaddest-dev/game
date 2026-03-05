@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://cl0uk1b04lgbq"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://b8mfb7836areb" path="res://assets/scenes/world/locations/cave/objects/manio_spawn.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+modulate = Color(0.94234, 0.718566, 0.896386, 1)
+position = Vector2(-1, -13)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-38, -27, -32, -29, -28, -41, -14, -47, 7, -39, 20, -34, 26, -16, 41, -9, 23, 8, -14, 11, -15, 2, -38, 15, -42, -5)

@@ -1,0 +1,2736 @@
+[gd_scene load_steps=197 format=4 uid="uid://3djqf4uvs132"]
+
+[ext_resource type="PackedScene" uid="uid://brfhtmdf8spfv" path="res://scenes/world/base_objects/base_location.tscn" id="1"]
+[ext_resource type="TileSet" uid="uid://c4wf428v2htbt" path="res://scenes/world/tilesets/mount_gemma_tiles.tres" id="2"]
+[ext_resource type="TileSet" uid="uid://cvexfp1i7w4nl" path="res://scenes/world/tilesets/map_customization.tres" id="3"]
+[ext_resource type="TileSet" uid="uid://bjaue2h234hti" path="res://scenes/world/tilesets/world_sfx.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://bd7ciqbl6owr4" path="res://assets/scenes/world/tiles/gemma_tiles/road/road_diagonal1.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://bupt3s5pi0s2s" path="res://assets/scenes/world/tiles/gemma_tiles/road/road_diagonal2.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://bow3nt6nm7a25" path="res://assets/scenes/world/tiles/gemma_tiles/road/road_large_oval4.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://baxviauj6c810" path="res://assets/scenes/world/tiles/gemma_tiles/road/road_large_oval5.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://2lc0fd0wls5x" path="res://assets/scenes/world/tiles/gemma_tiles/road/road_large_oval6.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://dlcwwp1p671fd" path="res://assets/scenes/world/tiles/gemma_tiles/road/road_large_oval7.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://comctvbhj4ddg" path="res://assets/scenes/world/tiles/gemma_tiles/road/road_large_oval8.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://smfjlb7ii4y7" path="res://assets/scenes/world/tiles/gemma_tiles/road/road_short_hill.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://c3eww7eqa7orl" path="res://assets/scenes/world/tiles/gemma_tiles/road/road_small_circle1.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://cvwt3v4tmb54" path="res://assets/scenes/world/tiles/gemma_tiles/road/road_small_circle2.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://cdfekfkt2lakc" path="res://assets/scenes/world/tiles/gemma_tiles/road/road_small_circle3.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://dscd74mvuub6a" path="res://assets/scenes/world/tiles/gemma_tiles/road/road_small_circle4.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://cm3v7fhdr3bdp" path="res://assets/scenes/world/tiles/gemma_tiles/road/road_end1.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://ntppctoh3l6w" path="res://assets/scenes/world/tiles/gemma_tiles/road/road_tall_hill.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://c54che70t36rb" path="res://assets/scenes/world/tiles/gemma_tiles/road/road_vertical1.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://dkg0xnexxa5xp" path="res://assets/scenes/world/tiles/gemma_tiles/road/road_vertical2.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://l70ssaegodp1" path="res://assets/scenes/world/tiles/gemma_tiles/road/short_tile1.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://bb6f8skaguqhx" path="res://assets/scenes/world/tiles/gemma_tiles/road/short_tile2.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://bplhkmmmamthd" path="res://assets/scenes/world/tiles/gemma_tiles/road/transition 1.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://xr2ac84tw8mr" path="res://assets/scenes/world/tiles/gemma_tiles/road/transition 2.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://b5kesn6wxfdlp" path="res://assets/scenes/world/tiles/gemma_tiles/road/transition 3.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://c2rs7n35afry2" path="res://assets/scenes/world/tiles/gemma_tiles/road/transition 4.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://dm6jn1brmh4m0" path="res://assets/scenes/world/tiles/gemma_tiles/road/transition 5.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://dcn78paykkxdn" path="res://assets/scenes/world/tiles/gemma_tiles/road/road_end2.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://c8o650ttv2o1i" path="res://assets/scenes/world/tiles/gemma_tiles/road/transition 6.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://b81duxfvlpu8i" path="res://assets/scenes/world/tiles/gemma_tiles/road/transition 7.png" id="30"]
+[ext_resource type="Texture2D" uid="uid://ds6n27cilu3w3" path="res://assets/scenes/world/tiles/gemma_tiles/road/transition 8.png" id="31"]
+[ext_resource type="Texture2D" uid="uid://dk1h1siwl2i45" path="res://assets/scenes/world/tiles/gemma_tiles/road/road_end3.png" id="32"]
+[ext_resource type="Texture2D" uid="uid://yq8cgvg8qhv5" path="res://assets/scenes/world/tiles/gemma_tiles/road/road_end4.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://cit5c0atu4lrm" path="res://assets/scenes/world/tiles/gemma_tiles/road/road_intersection.png" id="34"]
+[ext_resource type="Texture2D" uid="uid://csya7jjk5yo46" path="res://assets/scenes/world/tiles/gemma_tiles/road/road_large_oval1.png" id="35"]
+[ext_resource type="Texture2D" uid="uid://bmiapk22x50o1" path="res://assets/scenes/world/tiles/gemma_tiles/road/road_large_oval2.png" id="36"]
+[ext_resource type="Texture2D" uid="uid://dblex807nc1iq" path="res://assets/scenes/world/tiles/gemma_tiles/road/road_large_oval3.png" id="37"]
+[ext_resource type="Texture2D" uid="uid://bpcvxetvm36c5" path="res://assets/scenes/world/tiles/common/small_rocks/round_beach_rock01.png" id="38"]
+[ext_resource type="Texture2D" uid="uid://upygfqykl4mt" path="res://assets/scenes/world/tiles/common/small_rocks/round_beach_rock02.png" id="39"]
+[ext_resource type="Texture2D" uid="uid://dy7dwmovvn73d" path="res://assets/scenes/world/tiles/common/small_rocks/round_beach_rock04.png" id="40"]
+[ext_resource type="Texture2D" uid="uid://bl8tku6j25086" path="res://assets/scenes/world/tiles/common/small_rocks/round_beach_rock05.png" id="41"]
+[ext_resource type="Texture2D" uid="uid://df33y17v0ejg2" path="res://assets/scenes/world/tiles/common/small_rocks/round_beach_rock06.png" id="42"]
+[ext_resource type="Texture2D" uid="uid://c8mctkbj8bi53" path="res://assets/scenes/world/tiles/common/small_rocks/round_beach_rock08.png" id="43"]
+[ext_resource type="Texture2D" uid="uid://bqxadvte53cku" path="res://assets/scenes/world/tiles/common/small_rocks/small_water_rock01.png" id="44"]
+[ext_resource type="Texture2D" uid="uid://dlw12nvo82amq" path="res://assets/scenes/world/tiles/common/small_rocks/small_water_rock02.png" id="45"]
+[ext_resource type="Texture2D" uid="uid://ebba2hu4ej7t" path="res://assets/scenes/world/tiles/common/small_rocks/small_water_rock03.png" id="46"]
+[ext_resource type="Texture2D" uid="uid://cbdw7m5flwpka" path="res://assets/scenes/world/tiles/common/small_rocks/small_water_rock04.png" id="47"]
+[ext_resource type="Script" uid="uid://cqrk3bo841luf" path="res://scenes/world/locations/searchable_area.gd" id="48"]
+[ext_resource type="PackedScene" uid="uid://d0ro6y2m5m57l" path="res://scenes/world/locations/gemma/objects/searchable/rock-med-b.tscn" id="49"]
+[ext_resource type="PackedScene" uid="uid://cdhf7kgglekis" path="res://scenes/world/locations/gemma/objects/searchable/rock-med-a.tscn" id="50"]
+[ext_resource type="PackedScene" uid="uid://disoai8pnq6od" path="res://scenes/world/locations/gemma/objects/searchable/pinetree.tscn" id="51"]
+[ext_resource type="PackedScene" uid="uid://cfrfk14gotp6v" path="res://scenes/world/locations/gemma/objects/searchable/boulder1.tscn" id="52"]
+[ext_resource type="PackedScene" uid="uid://bn6j6gavm1pao" path="res://scenes/world/locations/gemma/objects/searchable/boulder3.tscn" id="53"]
+[ext_resource type="PackedScene" uid="uid://bj4hmbxisu8ad" path="res://scenes/world/locations/gemma/objects/searchable/boulder2.tscn" id="54"]
+[ext_resource type="PackedScene" uid="uid://cq5ahmxkn3exk" path="res://scenes/world/locations/gemma/objects/searchable/rockforms2.tscn" id="55"]
+[ext_resource type="PackedScene" uid="uid://b0toe4cx508vc" path="res://scenes/world/locations/gemma/objects/searchable/rockform-a.tscn" id="56"]
+[ext_resource type="PackedScene" uid="uid://0865mgk8jfns" path="res://scenes/world/locations/gemma/objects/searchable/rockforms1.tscn" id="57"]
+[ext_resource type="PackedScene" uid="uid://ddfcd2epxfpvr" path="res://scenes/world/locations/gemma/objects/searchable/rockform-b.tscn" id="58"]
+[ext_resource type="PackedScene" uid="uid://i27arlprjniv" path="res://scenes/world/locations/gemma/objects/searchable/rockplatform.tscn" id="59"]
+[ext_resource type="PackedScene" uid="uid://bgd1widjowjvp" path="res://scenes/world/locations/gemma/objects/searchable/gemmarock-small-d.tscn" id="60"]
+[ext_resource type="PackedScene" uid="uid://de3ncttmxq32h" path="res://scenes/world/locations/gemma/objects/searchable/gemmarock-small-c.tscn" id="61"]
+[ext_resource type="PackedScene" uid="uid://u4l5iyo3i8b1" path="res://scenes/world/locations/gemma/objects/searchable/geyser_large.tscn" id="62"]
+[ext_resource type="PackedScene" uid="uid://cvb2xiy7x5ein" path="res://scenes/world/locations/gemma/objects/searchable/geyser_small.tscn" id="63"]
+[ext_resource type="PackedScene" uid="uid://dskiqkun63ymg" path="res://scenes/world/locations/gemma/objects/searchable/acacia_tiny.tscn" id="64"]
+[ext_resource type="PackedScene" uid="uid://bix3d7albtfo2" path="res://scenes/world/locations/gemma/objects/searchable/acacia_small.tscn" id="65"]
+[ext_resource type="PackedScene" uid="uid://cw0fi5shio4ut" path="res://scenes/world/locations/gemma/objects/searchable/acacia_large.tscn" id="66"]
+[ext_resource type="PackedScene" uid="uid://d07fkx7sn4qsh" path="res://scenes/world/locations/forest/objects/searchable/tree4.tscn" id="67"]
+[ext_resource type="PackedScene" uid="uid://b8nvf1eunglix" path="res://scenes/world/locations/forest/objects/searchable/tree3.tscn" id="68"]
+[ext_resource type="PackedScene" uid="uid://bsrockwls2ym6" path="res://scenes/world/locations/forest/objects/searchable/bush3.tscn" id="69"]
+[ext_resource type="PackedScene" uid="uid://ce4dew75ia44j" path="res://scenes/world/locations/gemma/objects/searchable/acacia_medium.tscn" id="70"]
+[ext_resource type="PackedScene" uid="uid://b5x86oegacjvw" path="res://scenes/world/locations/gemma/objects/searchable/cactus1.tscn" id="71"]
+[ext_resource type="PackedScene" uid="uid://b4vtlehdne2s4" path="res://scenes/world/locations/forest/objects/searchable/tree2.tscn" id="72"]
+[ext_resource type="PackedScene" uid="uid://cjeh8dfd8os6l" path="res://scenes/world/locations/forest/objects/searchable/stump3.tscn" id="73"]
+[ext_resource type="PackedScene" uid="uid://b1f321ak2tv5h" path="res://scenes/world/locations/gemma/objects/searchable/yucca3.tscn" id="74"]
+[ext_resource type="PackedScene" uid="uid://6c27is538xpe" path="res://scenes/world/locations/gemma/objects/searchable/bush4b.tscn" id="75"]
+[ext_resource type="PackedScene" uid="uid://bwai5h67ac125" path="res://scenes/world/locations/gemma/objects/searchable/gemmarock--small-a.tscn" id="76"]
+[ext_resource type="PackedScene" uid="uid://cqg8snc56smqt" path="res://scenes/world/locations/gemma/objects/searchable/cactus2.tscn" id="77"]
+[ext_resource type="PackedScene" uid="uid://c7fcbr8igljyv" path="res://scenes/world/locations/gemma/objects/searchable/crystals2.tscn" id="78"]
+[ext_resource type="PackedScene" uid="uid://cr7ugk1gwghej" path="res://scenes/world/locations/gemma/objects/searchable/gemmarock-small-b.tscn" id="79"]
+[ext_resource type="PackedScene" uid="uid://doiot7o335h6l" path="res://scenes/world/locations/gemma/objects/searchable/yucca4.tscn" id="80"]
+[ext_resource type="PackedScene" uid="uid://iw3krrb2l3j2" path="res://scenes/world/locations/gemma/objects/searchable/crystals1.tscn" id="81"]
+[ext_resource type="PackedScene" uid="uid://55m6t8vig6rs" path="res://scenes/world/locations/gemma/objects/searchable/rockform-c.tscn" id="82"]
+[ext_resource type="PackedScene" uid="uid://ccwvtqo2aocxb" path="res://scenes/world/locations/gemma/objects/searchable/geyser_medium.tscn" id="83"]
+[ext_resource type="PackedScene" uid="uid://b07202fobbbnp" path="res://scenes/world/locations/gemma/objects/searchable/crystals4.tscn" id="84"]
+[ext_resource type="PackedScene" uid="uid://im2cc38qb4x1" path="res://scenes/world/locations/gemma/objects/searchable/crystals5.tscn" id="85"]
+[ext_resource type="PackedScene" uid="uid://calnjj412hah3" path="res://scenes/world/locations/gemma/objects/searchable/puddle1.tscn" id="86"]
+[ext_resource type="PackedScene" uid="uid://4xmg3ws5pt5e" path="res://scenes/world/locations/gemma/objects/searchable/puddle1_radioactive.tscn" id="87"]
+[ext_resource type="PackedScene" uid="uid://1dkeiv7aemie" path="res://scenes/world/locations/gemma/objects/searchable/crystals4_foil.tscn" id="88"]
+[ext_resource type="Texture2D" uid="uid://di2rfykrgqocu" path="res://assets/scenes/world/locations/gemma/objects/rock-med-a_dark.png" id="89"]
+[ext_resource type="PackedScene" uid="uid://cygyeau7k80c3" path="res://scenes/world/locations/forest/objects/searchable/flowers5.tscn" id="90"]
+[ext_resource type="PackedScene" uid="uid://b0tgtqb5fxtku" path="res://scenes/world/locations/gemma/objects/searchable/cactus1_ radioactive.tscn" id="91"]
+[ext_resource type="PackedScene" uid="uid://bydx7ria11566" path="res://scenes/world/locations/gemma/objects/searchable/crystals2_foil.tscn" id="92"]
+[ext_resource type="PackedScene" uid="uid://b00kfmqx4q3tj" path="res://scenes/world/locations/gemma/objects/searchable/crystals1_foil.tscn" id="93"]
+[ext_resource type="PackedScene" uid="uid://dn6sif3iamij" path="res://scenes/world/locations/forest/objects/searchable/flowers4.tscn" id="94"]
+[ext_resource type="PackedScene" uid="uid://dletw4ybx57lo" path="res://scenes/world/locations/gemma/objects/searchable/large_gem_golden.tscn" id="95"]
+[ext_resource type="PackedScene" uid="uid://lhpl8fjd32vs" path="res://scenes/world/locations/gemma/objects/searchable/acacia_tiny_radioactive.tscn" id="96"]
+[ext_resource type="PackedScene" uid="uid://dh21nyaxxqyko" path="res://scenes/world/locations/gemma/objects/searchable/crystals5_foil.tscn" id="97"]
+[ext_resource type="PackedScene" uid="uid://dg3qde7e1yjrm" path="res://scenes/world/locations/gemma/objects/searchable/gold_crystal.tscn" id="98"]
+[ext_resource type="PackedScene" uid="uid://byxd1cunnlsdv" path="res://scenes/world/locations/gemma/objects/searchable/large_gem.tscn" id="99"]
+[ext_resource type="PackedScene" uid="uid://gx3k4mxaqxaw" path="res://scenes/world/locations/gemma/objects/searchable/gold_crystal_foil.tscn" id="100"]
+[ext_resource type="PackedScene" uid="uid://benafd27fikh3" path="res://scenes/world/locations/common/exteriors/mountsign1.tscn" id="101"]
+[ext_resource type="PackedScene" uid="uid://b7sj4i6pqgoqi" path="res://scenes/world/locations/common/exteriors/bridge1.tscn" id="102"]
+[ext_resource type="Texture2D" uid="uid://bvk0cdem8pa8x" path="res://assets/scenes/world/locations/gemma/waterfall.png" id="103"]
+[ext_resource type="Texture2D" uid="uid://pnyg8oxx8k0d" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_bwl1.png" id="104"]
+[ext_resource type="Texture2D" uid="uid://c15noyb8vaxmr" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mwr2.png" id="105"]
+[ext_resource type="Texture2D" uid="uid://c0vdlibgxuom2" path="res://assets/scenes/world/locations/common/common_tiles/waterfall/waterfall2.png" id="106"]
+[ext_resource type="Texture2D" uid="uid://d0uvetysuhmom" path="res://assets/scenes/world/locations/common/common_tiles/waterfall/waterfall1.png" id="107"]
+[ext_resource type="Texture2D" uid="uid://c1ahqk4t2vs6g" path="res://assets/scenes/world/locations/common/common_tiles/waterfall/waterfall3.png" id="108"]
+[ext_resource type="Texture2D" uid="uid://dj5w88k3ssgyr" path="res://assets/scenes/world/locations/common/common_tiles/waterfall/waterfall4.png" id="109"]
+[ext_resource type="Texture2D" uid="uid://cy4g14hoxro85" path="res://assets/scenes/world/locations/common/common_tiles/waterfall/waterfall5.png" id="110"]
+[ext_resource type="Texture2D" uid="uid://bmx2vbbs1o7qc" path="res://assets/scenes/world/locations/common/common_tiles/river/river_large_oval8.png" id="111"]
+[ext_resource type="Texture2D" uid="uid://bffh2i87akp5u" path="res://assets/scenes/world/locations/common/common_tiles/river/river_small_circle2.png" id="112"]
+[ext_resource type="Texture2D" uid="uid://duhcovsmudvxi" path="res://assets/scenes/world/locations/common/common_tiles/river/river_small_circle4.png" id="113"]
+[ext_resource type="Texture2D" uid="uid://bixtnmfw4ojed" path="res://assets/scenes/world/locations/common/common_tiles/river/river_large_oval4.png" id="114"]
+[ext_resource type="Texture2D" uid="uid://cp5h2s1j34idv" path="res://assets/scenes/world/locations/common/common_tiles/river/river_vertical1.png" id="115"]
+[ext_resource type="Texture2D" uid="uid://cq7q6b28adjky" path="res://assets/scenes/world/locations/common/common_tiles/river/river_waterfall_transition.png" id="116"]
+[ext_resource type="Texture2D" uid="uid://kw0v7wh6qism" path="res://assets/scenes/world/locations/common/common_tiles/river/river_vertical2.png" id="117"]
+[ext_resource type="Texture2D" uid="uid://cqe3jbcw6vhrn" path="res://assets/scenes/world/locations/common/common_tiles/river/transition_5.png" id="118"]
+[ext_resource type="Texture2D" uid="uid://ceohsu1r0r4x1" path="res://assets/scenes/world/locations/common/common_tiles/river/river_angle1.png" id="119"]
+[ext_resource type="Texture2D" uid="uid://0veuvymgvjj1" path="res://assets/scenes/world/locations/gemma/peak_test.png" id="120"]
+[ext_resource type="PackedScene" uid="uid://7dw8m6nvj70o" path="res://scenes/world/locations/gemma/objects/not_searchable/big-rock1.tscn" id="121"]
+[ext_resource type="PackedScene" uid="uid://c520qdel4ypgo" path="res://scenes/world/locations/gemma/objects/not_searchable/big-rock2.tscn" id="122"]
+[ext_resource type="PackedScene" uid="uid://sqbhr6hcdb61" path="res://scenes/world/locations/gemma/objects/not_searchable/big-rock3.tscn" id="123"]
+[ext_resource type="PackedScene" uid="uid://b38ynyoke66co" path="res://scenes/world/locations/gemma/objects/not_searchable/hill2.tscn" id="124"]
+[ext_resource type="PackedScene" uid="uid://835g47ophajq" path="res://scenes/world/locations/gemma/objects/not_searchable/mudd.tscn" id="125"]
+[ext_resource type="PackedScene" uid="uid://vprtb2ubmhgc" path="res://scenes/world/locations/gemma/objects/not_searchable/hill1.tscn" id="126"]
+[ext_resource type="PackedScene" uid="uid://biwqfs8b7iybf" path="res://scenes/world/locations/gemma/objects/not_searchable/cave_body.tscn" id="127"]
+[ext_resource type="PackedScene" uid="uid://1gmk445jmpjg" path="res://scenes/world/locations/common/exteriors/entry_gemma.tscn" id="128"]
+[ext_resource type="PackedScene" uid="uid://b7en38ia76yxu" path="res://scenes/world/npc/mountain_guard.tscn" id="129"]
+[ext_resource type="PackedScene" uid="uid://ddjj72ojifrqj" path="res://scenes/world/npc/earth_elementum.tscn" id="130"]
+[ext_resource type="PackedScene" uid="uid://c38hve1d2ar2" path="res://scenes/world/npc/magicite_apprentice.tscn" id="131"]
+[ext_resource type="PackedScene" uid="uid://bblcy7l6aiwe1" path="res://scenes/world/npc/magicite_general.tscn" id="132"]
+[ext_resource type="PackedScene" uid="uid://cwn01omdp8xpp" path="res://scenes/world/npc/magicite_commander.tscn" id="133"]
+[ext_resource type="PackedScene" uid="uid://c6iu7pfn26akl" path="res://scenes/world/npc/gemma_explorer.tscn" id="134"]
+[ext_resource type="PackedScene" uid="uid://dsky5ykegn1dc" path="res://scenes/world/locations/gemma/buildings/shack.tscn" id="135"]
+[ext_resource type="PackedScene" uid="uid://c01wr1cggytos" path="res://scenes/world/locations/gemma/buildings/cave_entrance.tscn" id="136"]
+[ext_resource type="PackedScene" uid="uid://6mdkeb461emi" path="res://scenes/world/locations/audio_2d_with_delay_objects/waterfall.tscn" id="137"]
+[ext_resource type="PackedScene" uid="uid://dnpciwe7hr558" path="res://scenes/world/locations/audio_2d_with_delay_objects/river.tscn" id="138"]
+[ext_resource type="PackedScene" uid="uid://cx2pmmqrkmqsq" path="res://scenes/world/locations/common/effects/fog1.tscn" id="139"]
+[ext_resource type="PackedScene" uid="uid://c31v3xvhoc0ws" path="res://scenes/world/locations/common/effects/fog2.tscn" id="140"]
+[ext_resource type="Script" uid="uid://c61skdlkj4m6w" path="res://scenes/world/locations/gemma/special/background_areas_parent.gd" id="141"]
+[ext_resource type="Script" uid="uid://clvfkgiti5mf5" path="res://scenes/world/locations/gemma/special/background_areas.gd" id="142"]
+[ext_resource type="PackedScene" uid="uid://beinof572xacq" path="res://scenes/world/base_objects/base_footstep_updater.tscn" id="143"]
+[ext_resource type="PackedScene" uid="uid://b8qk6w557wx5x" path="res://scenes/world/base_objects/location_changer.tscn" id="144"]
+[ext_resource type="PackedScene" uid="uid://bhh47g0sfes5i" path="res://scenes/world/base_objects/location_updater.tscn" id="145"]
+[ext_resource type="TileSet" uid="uid://dekaqppuqnixp" path="res://scenes/world/tilesets/side_trees.tres" id="146"]
+[ext_resource type="Shader" uid="uid://tasgxaae3p6y" path="res://shaders/smoke.gdshader" id="147"]
+[ext_resource type="NavigationPolygon" uid="uid://dbt8aibt0le8y" path="res://scenes/world/locations/navigation_polygons/final_nav/mount_gemma.tres" id="148"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_h6g50"]
+texture = ExtResource("5")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sdxb5"]
+texture = ExtResource("6")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vglld"]
+texture = ExtResource("7")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pg0se"]
+texture = ExtResource("8")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pf7vu"]
+texture = ExtResource("9")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_r84ow"]
+texture = ExtResource("10")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wfruu"]
+texture = ExtResource("11")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_uutvc"]
+texture = ExtResource("12")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xsbfu"]
+texture = ExtResource("13")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_au6t7"]
+texture = ExtResource("14")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jqqqo"]
+texture = ExtResource("15")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5cgp4"]
+texture = ExtResource("16")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4mm0d"]
+texture = ExtResource("17")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_abqx5"]
+texture = ExtResource("18")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mmwvd"]
+texture = ExtResource("19")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hjtgy"]
+texture = ExtResource("20")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6w080"]
+texture = ExtResource("21")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0b6eb"]
+texture = ExtResource("22")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nbo6b"]
+texture = ExtResource("23")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_uirnm"]
+texture = ExtResource("24")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lvd5o"]
+texture = ExtResource("25")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_52cqt"]
+texture = ExtResource("26")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fm42i"]
+texture = ExtResource("27")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_647rx"]
+texture = ExtResource("28")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jw3n0"]
+texture = ExtResource("29")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3u2rb"]
+texture = ExtResource("30")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yilm3"]
+texture = ExtResource("31")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ucxep"]
+texture = ExtResource("32")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fr3n6"]
+texture = ExtResource("33")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_siu28"]
+texture = ExtResource("34")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_al4ex"]
+texture = ExtResource("35")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_356ww"]
+texture = ExtResource("36")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_22db2"]
+texture = ExtResource("37")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSet" id="TileSet_5xakg"]
+tile_shape = 1
+tile_size = Vector2i(304, 152)
+sources/0 = SubResource("TileSetAtlasSource_h6g50")
+sources/1 = SubResource("TileSetAtlasSource_sdxb5")
+sources/2 = SubResource("TileSetAtlasSource_4mm0d")
+sources/3 = SubResource("TileSetAtlasSource_647rx")
+sources/4 = SubResource("TileSetAtlasSource_ucxep")
+sources/5 = SubResource("TileSetAtlasSource_fr3n6")
+sources/6 = SubResource("TileSetAtlasSource_siu28")
+sources/7 = SubResource("TileSetAtlasSource_al4ex")
+sources/8 = SubResource("TileSetAtlasSource_356ww")
+sources/9 = SubResource("TileSetAtlasSource_22db2")
+sources/10 = SubResource("TileSetAtlasSource_vglld")
+sources/11 = SubResource("TileSetAtlasSource_pg0se")
+sources/12 = SubResource("TileSetAtlasSource_pf7vu")
+sources/13 = SubResource("TileSetAtlasSource_r84ow")
+sources/14 = SubResource("TileSetAtlasSource_wfruu")
+sources/15 = SubResource("TileSetAtlasSource_uutvc")
+sources/16 = SubResource("TileSetAtlasSource_xsbfu")
+sources/17 = SubResource("TileSetAtlasSource_au6t7")
+sources/18 = SubResource("TileSetAtlasSource_jqqqo")
+sources/19 = SubResource("TileSetAtlasSource_5cgp4")
+sources/20 = SubResource("TileSetAtlasSource_abqx5")
+sources/21 = SubResource("TileSetAtlasSource_mmwvd")
+sources/22 = SubResource("TileSetAtlasSource_hjtgy")
+sources/23 = SubResource("TileSetAtlasSource_6w080")
+sources/24 = SubResource("TileSetAtlasSource_0b6eb")
+sources/25 = SubResource("TileSetAtlasSource_nbo6b")
+sources/26 = SubResource("TileSetAtlasSource_uirnm")
+sources/27 = SubResource("TileSetAtlasSource_lvd5o")
+sources/28 = SubResource("TileSetAtlasSource_52cqt")
+sources/29 = SubResource("TileSetAtlasSource_fm42i")
+sources/30 = SubResource("TileSetAtlasSource_jw3n0")
+sources/31 = SubResource("TileSetAtlasSource_3u2rb")
+sources/32 = SubResource("TileSetAtlasSource_yilm3")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jndtx"]
+texture = ExtResource("38")
+texture_region_size = Vector2i(34, 20)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vsdh5"]
+texture = ExtResource("39")
+texture_region_size = Vector2i(67, 28)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_10awm"]
+texture = ExtResource("40")
+texture_region_size = Vector2i(37, 18)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_51mj3"]
+texture = ExtResource("41")
+texture_region_size = Vector2i(21, 11)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_shc0g"]
+texture = ExtResource("42")
+texture_region_size = Vector2i(31, 14)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_uh5l1"]
+texture = ExtResource("43")
+texture_region_size = Vector2i(22, 11)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8iier"]
+texture = ExtResource("44")
+texture_region_size = Vector2i(22, 13)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kf8ej"]
+texture = ExtResource("45")
+texture_region_size = Vector2i(30, 17)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lvs4s"]
+texture = ExtResource("46")
+texture_region_size = Vector2i(57, 31)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_04ejs"]
+texture = ExtResource("47")
+texture_region_size = Vector2i(22, 16)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSet" id="TileSet_ludsr"]
+tile_shape = 1
+tile_size = Vector2i(15, 10)
+sources/0 = SubResource("TileSetAtlasSource_jndtx")
+sources/1 = SubResource("TileSetAtlasSource_vsdh5")
+sources/2 = SubResource("TileSetAtlasSource_10awm")
+sources/3 = SubResource("TileSetAtlasSource_51mj3")
+sources/4 = SubResource("TileSetAtlasSource_shc0g")
+sources/5 = SubResource("TileSetAtlasSource_uh5l1")
+sources/6 = SubResource("TileSetAtlasSource_8iier")
+sources/7 = SubResource("TileSetAtlasSource_kf8ej")
+sources/8 = SubResource("TileSetAtlasSource_lvs4s")
+sources/9 = SubResource("TileSetAtlasSource_04ejs")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_x1r7y"]
+frequency = 0.0016
+fractal_lacunarity = 1.615
+fractal_gain = 0.915
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_v5726"]
+width = 1152
+height = 648
+seamless = true
+noise = SubResource("FastNoiseLite_x1r7y")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_useya"]
+shader = ExtResource("147")
+shader_parameter/noise_texture = SubResource("NoiseTexture2D_v5726")
+shader_parameter/smoke_color = Vector4(0.755, 0.6, 0.46, 0.765)
+shader_parameter/distortion_speed = 0.05
+shader_parameter/use_vertex_distortion = false
+shader_parameter/radius = 1.0
+shader_parameter/softness = -0.3
+shader_parameter/enable_edge_softness = false
+shader_parameter/edge_sharpness = 1.0
+shader_parameter/enable_movement = true
+shader_parameter/movement_speed = 0.02
+shader_parameter/movement_direction = Vector2(1, 1)
+
+[node name="mount_gemma" instance=ExtResource("1")]
+
+[node name="base_tilesets" type="Node2D" parent="." index="0"]
+metadata/_edit_lock_ = true
+
+[node name="lower" type="TileMapLayer" parent="base_tilesets" index="0"]
+z_index = -4
+tile_map_data = PackedByteArray("AAAAAAIAEwAAAAAAAAD//wEAVgAAAAAAAAD///7/VgAAAAAAAAD//wAAVgAAAAAAAAD/////OAAAAAAAAADu/97/WwAAAAAAAADu/93/WwAAAAAAAADv/9z/WwAAAAAAAADw/9z/XgAAAAAAAADw/9v/XgAAAAAAAADx/9r/XgAAAAAAAADx/9n/YAAAAAAAAADy/9j/VgAAAAAAAADy/9f/XAAAAAAAAADz/9f/VgAAAAAAAAD0/9b/VgAAAAAAAAD0/9X/XwAAAAAAAADz/9j/VgAAAAAAAADv/93/XgAAAAAAAADv/97/XgAAAAAAAADu/9//XgAAAAAAAADv/9v/WwAAAAAAAADv/9r/YgAAAAAAAADv/9n/YgAAAAAAAADw/9j/YgAAAAAAAADw/9f/YQAAAAAAAADx/9b/WgAAAAAAAADx/9X/XwAAAAAAAADy/9T/YgAAAAAAAADy/9P/YgAAAAAAAADy/9X/WwAAAAAAAADy/9b/XQAAAAAAAADx/9f/VgAAAAAAAADx/9j/YwAAAAAAAADw/9n/WwAAAAAAAADw/9r/WwAAAAAAAADv/9//YQAAAAAAAADv/+D/YgAAAAAAAADw/97/VgAAAAAAAADw/93/WAAAAAAAAADx/9z/WAAAAAAAAADx/9v/VgAAAAAAAADz/9b/XgAAAAAAAADu/+H/XwAAAAAAAADu/+L/VgAAAAAAAADy/9r/WQAAAAAAAADy/9n/VgAAAAAAAADx/93/VgAAAAAAAADx/97/VgAAAAAAAADw/9//VgAAAAAAAADx/+D/VgAAAAAAAADw/+H/YAAAAAAAAADw/+L/XgAAAAAAAADv/+P/XAAAAAAAAADv/+T/VgAAAAAAAADv/+X/VgAAAAAAAADw/+b/VgAAAAAAAADx/+b/VgAAAAAAAADx/+X/VgAAAAAAAADy/+X/VgAAAAAAAADz/+T/VgAAAAAAAADz/+P/VgAAAAAAAAD0/+L/VgAAAAAAAAD0/+H/VgAAAAAAAAD1/+D/VgAAAAAAAAD1/9//VgAAAAAAAAD2/97/VgAAAAAAAAD2/93/WQAAAAAAAAD3/9z/XwAAAAAAAAD3/9v/YgAAAAAAAAD3/9r/VgAAAAAAAAD2/9n/VgAAAAAAAAD2/9r/VgAAAAAAAAD1/9v/VgAAAAAAAAD1/9z/VgAAAAAAAAD0/93/VgAAAAAAAAD0/97/VgAAAAAAAADz/9//VgAAAAAAAADz/+D/VgAAAAAAAADy/+H/VgAAAAAAAADx/+H/VgAAAAAAAADx/+L/VgAAAAAAAADx/+P/VgAAAAAAAADy/+L/VgAAAAAAAAD0/9z/VgAAAAAAAAD0/9v/VgAAAAAAAAD0/9r/VgAAAAAAAADz/9v/VgAAAAAAAADz/9z/VgAAAAAAAADy/93/WQAAAAAAAADy/97/VgAAAAAAAADx/9//WgAAAAAAAADw/+P/VgAAAAAAAADx/+T/VgAAAAAAAADy/+T/VgAAAAAAAADy/+P/VgAAAAAAAADz/+L/VgAAAAAAAADz/9n/VgAAAAAAAADz/9r/VgAAAAAAAADy/9v/WAAAAAAAAADy/9z/WgAAAAAAAADy/+D/VgAAAAAAAADw/+X/VgAAAAAAAADw/+f/VgAAAAAAAADx/+j/VgAAAAAAAADx/+f/VgAAAAAAAADy/+b/VgAAAAAAAAD1/+L/XwAAAAAAAAD1/+H/YgAAAAAAAAD2/+D/YgAAAAAAAAD2/9//YQAAAAAAAAD3/97/VgAAAAAAAAD3/93/XQAAAAAAAAD4/9z/WwAAAAAAAAD4/9v/WwAAAAAAAAD4/9r/YgAAAAAAAAD2/+L/WwAAAAAAAAD1/+P/XQAAAAAAAAD1/+T/VgAAAAAAAAD0/+X/VgAAAAAAAAD0/+b/VgAAAAAAAADz/+f/VgAAAAAAAADz/+j/VgAAAAAAAADy/+n/VgAAAAAAAADy/+r/VgAAAAAAAADx/+v/VgAAAAAAAADy/+j/VgAAAAAAAADy/+f/VgAAAAAAAADz/+b/VgAAAAAAAADz/+X/VgAAAAAAAAD0/+T/VgAAAAAAAAD0/+P/VgAAAAAAAAD1/97/VgAAAAAAAAD0/9//VgAAAAAAAAD0/+D/VgAAAAAAAAD2/9z/VgAAAAAAAAD1/93/VgAAAAAAAADu/+P/WQAAAAAAAADu/9z/YgAAAAAAAADu/9v/YgAAAAAAAADt/+H/VgAAAAAAAAD1/9H/VgAAAAAAAAD2/9L/VgAAAAAAAAD2/9P/WAAAAAAAAAD3/9T/VgAAAAAAAAD2/9X/VgAAAAAAAAD3/9b/VgAAAAAAAAD2/9f/VgAAAAAAAAD3/9j/VgAAAAAAAAD3/9n/VgAAAAAAAAD3/9//VgAAAAAAAAD3/+D/YwAAAAAAAAD3/+H/YwAAAAAAAAD3/+L/WwAAAAAAAAD2/+P/WwAAAAAAAAD2/+T/XQAAAAAAAAD1/+X/VgAAAAAAAAD1/+b/VgAAAAAAAAD0/+f/VgAAAAAAAAD0/+j/WgAAAAAAAADz/+n/VgAAAAAAAADz/+H/VgAAAAAAAADz/93/VgAAAAAAAAD1/9r/VgAAAAAAAAD1/9n/VgAAAAAAAAD2/9j/VgAAAAAAAAD3/9f/VgAAAAAAAAD4/9b/VgAAAAAAAAD4/9X/VgAAAAAAAAD5/9T/VgAAAAAAAAD5/9P/VgAAAAAAAAD6/9L/VgAAAAAAAAD6/9P/WgAAAAAAAAD6/9T/WgAAAAAAAAD5/9X/VgAAAAAAAAD5/9b/VgAAAAAAAAD5/9f/VgAAAAAAAAD5/9j/VgAAAAAAAAD5/9n/VgAAAAAAAAD5/9r/YwAAAAAAAAD4/93/WwAAAAAAAAD4/97/XQAAAAAAAAD2/+H/WwAAAAAAAAD2/9v/VgAAAAAAAAD3/9X/WQAAAAAAAAD3/9P/VgAAAAAAAAD4/9L/VgAAAAAAAAD4/9H/VgAAAAAAAAD4/9D/VgAAAAAAAAD4/9P/VgAAAAAAAAD4/9T/VgAAAAAAAAD2/+b/VgAAAAAAAAD1/+f/VgAAAAAAAAD1/+j/VgAAAAAAAAD1/+n/VgAAAAAAAAD1/+r/VgAAAAAAAAD1/+v/VgAAAAAAAAD1/+z/VgAAAAAAAAD1/+3/VgAAAAAAAAD1/+7/VgAAAAAAAAD2/+j/VgAAAAAAAAD2/+r/VgAAAAAAAAD2/+v/VgAAAAAAAAD2/+z/VgAAAAAAAAD2/+n/VgAAAAAAAAD3/+j/VgAAAAAAAAD3/+f/VgAAAAAAAAD3/+b/VgAAAAAAAAD3/+X/VgAAAAAAAAD4/+T/VgAAAAAAAAD3/+P/XgAAAAAAAAD4/+L/YAAAAAAAAAD4/+H/VgAAAAAAAAD4/+D/VgAAAAAAAAD4/9//XQAAAAAAAAD5/97/WwAAAAAAAAD5/9z/WwAAAAAAAAD5/9v/YwAAAAAAAAD6/9j/VgAAAAAAAAD6/9r/VgAAAAAAAAD5/93/WwAAAAAAAAD5/9//XgAAAAAAAAD5/+D/XAAAAAAAAAD5/+L/VgAAAAAAAAD4/+P/VgAAAAAAAAD4/+X/VgAAAAAAAAD4/+b/VgAAAAAAAAD4/+f/VgAAAAAAAAD4/+j/VgAAAAAAAAD3/+n/WQAAAAAAAAD4/+r/VgAAAAAAAAD3/+v/VgAAAAAAAAD3/+z/VgAAAAAAAAD3/+3/VgAAAAAAAAD3/+7/VgAAAAAAAAD2/+//VgAAAAAAAAD3//D/VgAAAAAAAAD2//H/VgAAAAAAAAD2//L/VgAAAAAAAAD2//P/VgAAAAAAAAD2//T/VgAAAAAAAAD2//X/VgAAAAAAAAD2//b/VgAAAAAAAAD2/+3/VgAAAAAAAAD3/+r/WgAAAAAAAAD3/+T/XgAAAAAAAAD4/9n/YQAAAAAAAAD4/9f/VgAAAAAAAAD5/9L/VgAAAAAAAAD4/+n/VgAAAAAAAAD4/+z/VgAAAAAAAAD2/+f/VgAAAAAAAAD2/+7/VgAAAAAAAAD1/+//VgAAAAAAAAD2//D/VgAAAAAAAAD2/+X/XAAAAAAAAAD4/9j/VgAAAAAAAAD3/9H/VgAAAAAAAAD3/9L/VgAAAAAAAAD6/9b/VgAAAAAAAAD6/9X/WQAAAAAAAAD7/9T/VgAAAAAAAAD7/9P/VgAAAAAAAAD7/9L/VgAAAAAAAAD1/9f/VgAAAAAAAAD1/9j/VgAAAAAAAAD0/9n/VgAAAAAAAAD1/9b/XAAAAAAAAAD1/9X/YAAAAAAAAAD2/9T/VgAAAAAAAAD1/9P/VgAAAAAAAAD2/9H/VgAAAAAAAAD2/9D/VgAAAAAAAAD2/8//VgAAAAAAAAD2/9b/WQAAAAAAAAD0/9j/VgAAAAAAAAD0/9f/VgAAAAAAAAD1/9T/YQAAAAAAAAD0/9P/VgAAAAAAAAD1/9L/VgAAAAAAAAD0/9T/YAAAAAAAAADy/9//VgAAAAAAAADz/97/VgAAAAAAAADz/9X/XgAAAAAAAADz/9T/WwAAAAAAAADz/9P/YwAAAAAAAADz/9L/YQAAAAAAAADz/9H/VgAAAAAAAAD0/9L/VgAAAAAAAAD0/9H/VgAAAAAAAAD1/9D/VgAAAAAAAAD0/8//VgAAAAAAAAD1/87/WgAAAAAAAAD0/9D/VgAAAAAAAAD5/+b/VgAAAAAAAAD5/+T/VgAAAAAAAAD5/+P/VgAAAAAAAAD5/+H/VgAAAAAAAAD4/+v/VgAAAAAAAAD4/+3/WQAAAAAAAAD5/+7/VgAAAAAAAAD5/+//VgAAAAAAAAD6/+7/VgAAAAAAAAD6/+3/VgAAAAAAAAD6/+z/WQAAAAAAAAD6/+v/VgAAAAAAAAD6/+r/WgAAAAAAAAD6/+n/WgAAAAAAAAD6/+j/VgAAAAAAAAD6/+f/VgAAAAAAAAD6/+b/VgAAAAAAAAD6/+X/VgAAAAAAAAD6/+T/VgAAAAAAAAD6/+P/VgAAAAAAAAD6/+L/VgAAAAAAAAD6/+H/VgAAAAAAAAD6/+D/VgAAAAAAAAD6/97/XgAAAAAAAAD6/9z/YwAAAAAAAAD5/9H/VgAAAAAAAAD5/9D/VgAAAAAAAAD5/8//VgAAAAAAAAD5/87/VgAAAAAAAAD4/8//VgAAAAAAAAD5/+3/VgAAAAAAAAD5/+v/VgAAAAAAAAD5/+n/VgAAAAAAAAD5/+f/VgAAAAAAAAD5/+X/VgAAAAAAAAD5/+r/VgAAAAAAAAD5/+j/VgAAAAAAAAD7/+D/VgAAAAAAAAD5/+z/WAAAAAAAAAD4/+7/VgAAAAAAAAD4/+//VgAAAAAAAAD5//D/VgAAAAAAAAD6//D/VgAAAAAAAAD6//H/WQAAAAAAAAD7//L/VgAAAAAAAAD7//H/VgAAAAAAAAD8//D/VgAAAAAAAAD7/+//VgAAAAAAAAD8/+7/WQAAAAAAAAD7/+3/VgAAAAAAAAD7/+z/VgAAAAAAAAD7/+v/VgAAAAAAAAD7/+r/VgAAAAAAAAD7/+n/WAAAAAAAAAD7/+j/VgAAAAAAAAD7/+7/VgAAAAAAAAD7//D/VgAAAAAAAAD7//P/VgAAAAAAAAD7//T/VgAAAAAAAAD7//X/VgAAAAAAAAD8//T/VgAAAAAAAAD8//P/VgAAAAAAAAD8//L/VgAAAAAAAAD8//H/VgAAAAAAAAD8/+//WAAAAAAAAAD8/+3/VgAAAAAAAAD8/+z/VgAAAAAAAAD8/+v/VgAAAAAAAAD8/+r/WgAAAAAAAAD8//b/VgAAAAAAAAD8//f/VgAAAAAAAAD9//b/VgAAAAAAAAD9//X/VgAAAAAAAAD9//T/VgAAAAAAAAD9//P/VgAAAAAAAAD9//L/VgAAAAAAAAD9//H/VgAAAAAAAAD9//D/WQAAAAAAAAD7//b/VgAAAAAAAAD7//f/VgAAAAAAAAD8//j/VgAAAAAAAAD8//n/VgAAAAAAAAD9//r/VgAAAAAAAAD9//n/VgAAAAAAAAD+//j/VgAAAAAAAAD+//f/VgAAAAAAAAD+//b/VgAAAAAAAAD+//X/VgAAAAAAAAD+//T/VgAAAAAAAAD+//L/WAAAAAAAAAD7//j/VgAAAAAAAAD7//r/VgAAAAAAAAD7//v/VgAAAAAAAAD8//z/VgAAAAAAAAD8//3/VgAAAAAAAAD9//3/VgAAAAAAAAD+//z/VgAAAAAAAAD+//v/VgAAAAAAAAD+//r/VgAAAAAAAAD+//n/VgAAAAAAAAD8//X/VgAAAAAAAAD9//f/VgAAAAAAAAD9//j/VgAAAAAAAAD///r/VgAAAAAAAAD///n/VgAAAAAAAAD///j/VgAAAAAAAAD///f/VgAAAAAAAAD///b/WQAAAAAAAAD///v/VgAAAAAAAAAAAPz/VgAAAAAAAAAAAPv/VgAAAAAAAAAAAPr/VgAAAAAAAAAAAPn/VgAAAAAAAAAAAPj/VgAAAAAAAAD///X/VgAAAAAAAAABAPr/VgAAAAAAAAABAPn/VgAAAAAAAAABAPj/VgAAAAAAAAABAPf/VgAAAAAAAAABAPb/VgAAAAAAAAABAPX/VgAAAAAAAAABAPT/VgAAAAAAAAAAAPP/WQAAAAAAAAAAAPT/VgAAAAAAAAAAAPX/VgAAAAAAAAAAAPb/VgAAAAAAAAAAAPf/VgAAAAAAAAABAPP/VgAAAAAAAAABAPL/VgAAAAAAAAABAPH/VgAAAAAAAAABAPD/VgAAAAAAAAABAO//VgAAAAAAAAABAO7/VgAAAAAAAAAAAO3/WQAAAAAAAAAAAO7/VgAAAAAAAAAAAO//VgAAAAAAAAD//+//VgAAAAAAAAD///D/VgAAAAAAAAD+//D/VgAAAAAAAAD6/+//VgAAAAAAAAD4//H/VgAAAAAAAAD3//H/VgAAAAAAAAD3//L/VgAAAAAAAAD3//P/VgAAAAAAAAD3//T/VgAAAAAAAAD3//X/VgAAAAAAAAD3//b/VgAAAAAAAAD3//f/VgAAAAAAAAD3//j/VgAAAAAAAAD3//n/VgAAAAAAAAD4//r/VgAAAAAAAAD5//r/VgAAAAAAAAD5//v/VgAAAAAAAAD6//v/VgAAAAAAAAD8//v/VgAAAAAAAAD///T/VgAAAAAAAAD+//P/WQAAAAAAAAD///L/VgAAAAAAAAD///H/VgAAAAAAAAD//+7/VgAAAAAAAAD//+3/VgAAAAAAAAD//+z/VgAAAAAAAAD//+v/VgAAAAAAAAD//+r/VgAAAAAAAAD//+n/VgAAAAAAAAD//+j/WgAAAAAAAAD//+f/VgAAAAAAAAD//+b/VgAAAAAAAAD+/+X/VgAAAAAAAAD+/+T/VgAAAAAAAAD9/+X/VgAAAAAAAAD9/+b/VgAAAAAAAAD9/+f/VgAAAAAAAAD9/+j/VgAAAAAAAAD9/+n/VgAAAAAAAAD9/+r/VgAAAAAAAAD9/+v/WAAAAAAAAAD9/+z/VgAAAAAAAAD9/+3/VgAAAAAAAAD9/+7/VgAAAAAAAAD9/+//VgAAAAAAAAD///P/VgAAAAAAAAD+/+n/WQAAAAAAAAD+/+j/VgAAAAAAAAD+/+f/VgAAAAAAAAD+/+b/VgAAAAAAAAD8/+n/VgAAAAAAAAAAAPH/VgAAAAAAAAAAAOz/VgAAAAAAAAAAAOr/VgAAAAAAAAD+/+r/WQAAAAAAAAD+/+v/VgAAAAAAAAD+/+z/VgAAAAAAAAD+/+3/VgAAAAAAAAD+/+7/VgAAAAAAAAD+/+//VgAAAAAAAAAAAPD/VgAAAAAAAAACAPD/VgAAAAAAAAACAO//VgAAAAAAAAACAO7/VgAAAAAAAAACAO3/VgAAAAAAAAACAOz/VgAAAAAAAAACAOv/WAAAAAAAAAACAOr/VgAAAAAAAAACAOn/VgAAAAAAAAACAOj/VgAAAAAAAAABAOf/VgAAAAAAAAABAOj/VgAAAAAAAAABAOn/VgAAAAAAAAABAOr/VgAAAAAAAAAAAOv/VgAAAAAAAAABAOz/VgAAAAAAAAACAPL/VgAAAAAAAAACAPH/VgAAAAAAAAADAPD/VgAAAAAAAAADAO//VgAAAAAAAAADAO7/WQAAAAAAAAADAO3/VgAAAAAAAAADAOz/WAAAAAAAAAADAOv/VgAAAAAAAAADAOr/WQAAAAAAAAADAOn/VgAAAAAAAAADAOj/VgAAAAAAAAACAOf/VgAAAAAAAAABAO3/VgAAAAAAAAADAOf/VgAAAAAAAAAAAOn/VgAAAAAAAAADAPL/VgAAAAAAAAADAPH/VgAAAAAAAAAEAPH/VgAAAAAAAAAFAPD/VgAAAAAAAAAFAO//VgAAAAAAAAAFAO7/VgAAAAAAAAAFAO3/VgAAAAAAAAAFAOz/VgAAAAAAAAAFAOv/VgAAAAAAAAAFAOr/VgAAAAAAAAAEAOn/VgAAAAAAAAAEAOj/VgAAAAAAAAAEAOf/VgAAAAAAAAABAOv/VgAAAAAAAAACAPP/VgAAAAAAAAADAPP/VgAAAAAAAAAEAPL/VgAAAAAAAAAFAPL/VgAAAAAAAAAFAPH/VgAAAAAAAAAGAPD/VgAAAAAAAAAGAO//VgAAAAAAAAAHAO7/VgAAAAAAAAAHAO3/VgAAAAAAAAAHAOz/VgAAAAAAAAAHAOv/VgAAAAAAAAAHAOr/VgAAAAAAAAAHAOn/VgAAAAAAAAAHAOj/VgAAAAAAAAAGAOf/VgAAAAAAAAAGAOj/VgAAAAAAAAAFAOn/VgAAAAAAAAAGAOr/VgAAAAAAAAAGAOv/VgAAAAAAAAAIAOr/VgAAAAAAAAAHAOf/VgAAAAAAAAAHAOb/VgAAAAAAAAAHAOX/VgAAAAAAAAAGAOn/VgAAAAAAAAAHAOT/VgAAAAAAAAAHAOP/VgAAAAAAAAAGAOX/VgAAAAAAAAAGAOb/VgAAAAAAAAAGAOP/VgAAAAAAAAAHAOL/VgAAAAAAAAAGAOL/VgAAAAAAAAAFAOH/VgAAAAAAAAAEAOH/VgAAAAAAAAAEAOL/VgAAAAAAAAADAOP/WQAAAAAAAAAEAOT/VgAAAAAAAAADAOX/VgAAAAAAAAADAOb/VgAAAAAAAAAEAPD/VgAAAAAAAAAEAO//VgAAAAAAAAAEAO7/VgAAAAAAAAAEAO3/VgAAAAAAAAAEAOz/VgAAAAAAAAAEAOv/VgAAAAAAAAAEAOr/VgAAAAAAAAAFAOj/VgAAAAAAAAAFAOb/VgAAAAAAAAAFAOX/VgAAAAAAAAAFAOT/VgAAAAAAAAAFAOP/VgAAAAAAAAAFAOL/VgAAAAAAAAAFAOf/VgAAAAAAAAAEAOX/VgAAAAAAAAAGAOT/VgAAAAAAAAAFAOD/VgAAAAAAAAAEAOP/VgAAAAAAAAAEAOb/VgAAAAAAAAAGAOD/XQAAAAAAAAAFAN//XwAAAAAAAAAGAN7/YgAAAAAAAAAFAN3/VgAAAAAAAAAFANz/VgAAAAAAAAAEANv/VgAAAAAAAAAEANr/VgAAAAAAAAADANv/VgAAAAAAAAADANz/VgAAAAAAAAACAN3/VgAAAAAAAAACAN7/VgAAAAAAAAABAN//WAAAAAAAAAABAOD/VgAAAAAAAAABAOH/VgAAAAAAAAABAOL/VgAAAAAAAAAAAOP/VgAAAAAAAAAAAOT/WQAAAAAAAAAAAOX/VgAAAAAAAAAAAOb/VgAAAAAAAAAAAOf/VgAAAAAAAAAAAOj/VgAAAAAAAAAFAN7/VgAAAAAAAAAFANr/VgAAAAAAAAAEANn/VgAAAAAAAAAEANj/VgAAAAAAAAADANf/VgAAAAAAAAACANf/VgAAAAAAAAACANj/VgAAAAAAAAABANn/VgAAAAAAAAABANr/VgAAAAAAAAABANv/VgAAAAAAAAABANz/VgAAAAAAAAAAAN3/VgAAAAAAAAABAN7/VgAAAAAAAAAAAN//VgAAAAAAAAAAAOD/VgAAAAAAAAAAAOH/VgAAAAAAAAAAAOL/VgAAAAAAAAAEAOD/VgAAAAAAAAAEAN//VgAAAAAAAAAEAN7/VgAAAAAAAAAEAN3/VgAAAAAAAAAEANz/VgAAAAAAAAADANr/VgAAAAAAAAACANv/VgAAAAAAAAACANz/VgAAAAAAAAACAN//VgAAAAAAAAACAOD/VgAAAAAAAAACAOH/VgAAAAAAAAACAOL/VgAAAAAAAAACAOP/VgAAAAAAAAACAOT/VgAAAAAAAAACAOX/WAAAAAAAAAABAOP/VgAAAAAAAAABAOT/VgAAAAAAAAABAOb/VgAAAAAAAAADAOT/VgAAAAAAAAADAOL/VgAAAAAAAAADAOH/VgAAAAAAAAADAOD/VgAAAAAAAAADAN//VgAAAAAAAAADAN7/VgAAAAAAAAADAN3/VgAAAAAAAAACAOb/VgAAAAAAAAABAN3/VgAAAAAAAAAAAN7/VgAAAAAAAAD//9//VgAAAAAAAAD//+D/VgAAAAAAAAD//+H/VgAAAAAAAAD//+L/VgAAAAAAAAD//+P/VgAAAAAAAAD//+T/VgAAAAAAAAD//+X/VgAAAAAAAAAAAPL/VgAAAAAAAAABAOX/VgAAAAAAAAACANr/VgAAAAAAAAACANn/VgAAAAAAAAACANb/VgAAAAAAAAACANX/VgAAAAAAAAACANT/VgAAAAAAAAABANP/VgAAAAAAAAABANf/VgAAAAAAAAABANX/VgAAAAAAAAAAANX/VgAAAAAAAAAAANT/VgAAAAAAAAD//9X/VgAAAAAAAAD//9b/VgAAAAAAAAD//9f/VgAAAAAAAAD//9j/VgAAAAAAAAD//9n/VgAAAAAAAAD//9r/VgAAAAAAAAD//9v/WQAAAAAAAAD//9z/VgAAAAAAAAD//93/VgAAAAAAAAABANT/VgAAAAAAAAAAANP/VgAAAAAAAAAAANL/VgAAAAAAAAD//9H/VgAAAAAAAAD+/9H/VgAAAAAAAAD+/9L/VgAAAAAAAAD9/9P/VgAAAAAAAAD9/9T/VgAAAAAAAAD9/9X/VgAAAAAAAAD9/9b/VgAAAAAAAAD9/9f/VgAAAAAAAAD9/9j/VgAAAAAAAAD9/9n/VgAAAAAAAAD+/9r/VgAAAAAAAAD9/9v/VgAAAAAAAAD+/9z/VgAAAAAAAAD+/93/VgAAAAAAAAD+/97/VgAAAAAAAAD+/9//VgAAAAAAAAABANj/VgAAAAAAAAAAANf/VgAAAAAAAAABANb/VgAAAAAAAAD//9P/VgAAAAAAAAD//9L/WAAAAAAAAAD//9D/VgAAAAAAAAD+/8//WgAAAAAAAAD+/87/VgAAAAAAAAD9/83/VgAAAAAAAAD9/87/VgAAAAAAAAD8/8//VgAAAAAAAAD9/9D/VgAAAAAAAAD8/9H/VgAAAAAAAAD8/9L/VgAAAAAAAAD8/9P/VgAAAAAAAAD8/9T/WgAAAAAAAAD8/9X/VgAAAAAAAAD8/9b/VgAAAAAAAAD8/9f/VgAAAAAAAAD8/9j/VgAAAAAAAAD8/9n/VgAAAAAAAAD8/9r/VgAAAAAAAAD8/9v/VgAAAAAAAAD9/9z/VgAAAAAAAAD9/93/VgAAAAAAAAD9/97/VgAAAAAAAAD9/9//VgAAAAAAAAD+/+D/VgAAAAAAAAD//97/VgAAAAAAAAD+/9X/VgAAAAAAAAD//9T/VgAAAAAAAAD+/9P/VgAAAAAAAAD9/9H/VgAAAAAAAAD8/9D/VgAAAAAAAAD8/9z/VgAAAAAAAAD8/93/VgAAAAAAAAD8/97/VgAAAAAAAAD8/9//VgAAAAAAAAD9/9r/VgAAAAAAAAD7/9f/VgAAAAAAAAD7/9X/VgAAAAAAAAD7/9H/VgAAAAAAAAD7/9D/VgAAAAAAAAD6/9H/VgAAAAAAAAD7/9b/VgAAAAAAAAD7/9j/VgAAAAAAAAD7/9n/VgAAAAAAAAD7/9r/VgAAAAAAAAD7/9v/VgAAAAAAAAD7/9z/VgAAAAAAAAD7/93/VgAAAAAAAAD7/97/VgAAAAAAAAD7/9//VgAAAAAAAAD6/9f/VgAAAAAAAAD6/9n/VgAAAAAAAAD6/9v/VgAAAAAAAAD6/93/YAAAAAAAAAD6/9//VgAAAAAAAAD7/+T/VgAAAAAAAAD7/+X/VgAAAAAAAAD8/+T/WQAAAAAAAAD8/+P/VgAAAAAAAAD8/+L/VgAAAAAAAAD8/+H/VgAAAAAAAAD8/+D/WAAAAAAAAAD7/+H/VgAAAAAAAAD8/+X/VgAAAAAAAAD+/+P/VgAAAAAAAAD+/+L/VgAAAAAAAAD+/+H/WAAAAAAAAAD+/9v/VgAAAAAAAAD+/9j/VgAAAAAAAAD7/+L/VgAAAAAAAAD7/+P/VgAAAAAAAAD7/+b/VgAAAAAAAAD7/+f/VgAAAAAAAAD8/+f/VgAAAAAAAAD9/+T/VgAAAAAAAAD9/+P/VgAAAAAAAAD9/+L/VgAAAAAAAAD9/+H/VgAAAAAAAAD9/+D/VgAAAAAAAAD8/+b/WgAAAAAAAAD8/+j/VgAAAAAAAAD+//H/VgAAAAAAAAAAANz/VgAAAAAAAAAAANr/VgAAAAAAAAAAANj/VgAAAAAAAAD+/9b/VgAAAAAAAAD+/9f/VgAAAAAAAAD+/9n/VgAAAAAAAAAAANv/VgAAAAAAAAAAANn/VgAAAAAAAAAAANb/VgAAAAAAAAD+/9D/VgAAAAAAAAD9/8z/VgAAAAAAAAD8/8v/WQAAAAAAAAD8/8r/VgAAAAAAAAD7/8v/VgAAAAAAAAD7/8z/VgAAAAAAAAD7/83/NgAAAAAAAAD7/87/VgAAAAAAAAD7/8//WgAAAAAAAAD+/9T/VgAAAAAAAAD9/8//VgAAAAAAAAD9/9L/VgAAAAAAAAD6/8z/VgAAAAAAAAD5/83/VgAAAAAAAAD8/87/VgAAAAAAAAD6/8j/VgAAAAAAAAD5/8n/VgAAAAAAAAD5/8r/VgAAAAAAAAD5/8v/VgAAAAAAAAD5/8z/VgAAAAAAAAD6/8//VgAAAAAAAAD6/83/VgAAAAAAAAD4/83/VgAAAAAAAAD4/87/VgAAAAAAAAD6/87/VgAAAAAAAAD6/9D/VgAAAAAAAAAAAP3/VgAAAAAAAAD5/8b/VgAAAAAAAAD4/8f/VgAAAAAAAAD5/8j/VgAAAAAAAAD4/8n/WgAAAAAAAAD5/8f/VgAAAAAAAAD4/8j/VgAAAAAAAAD8/83/VgAAAAAAAAD9/8r/VgAAAAAAAAD8/8z/VgAAAAAAAAD9/8n/VgAAAAAAAAD+/8r/VgAAAAAAAAD+/8n/WQAAAAAAAAD+/8j/VgAAAAAAAAD9/8f/VgAAAAAAAAD9/8j/VgAAAAAAAAD8/8n/VgAAAAAAAAD9/8v/VgAAAAAAAAD2/8z/VgAAAAAAAAD2/83/WgAAAAAAAAD3/87/VgAAAAAAAAD3/8//WAAAAAAAAAAAANH/VgAAAAAAAAABAND/VgAAAAAAAAABANH/VgAAAAAAAAACAND/VgAAAAAAAAACANH/VgAAAAAAAAADANL/WgAAAAAAAAACANP/VgAAAAAAAAADANT/VgAAAAAAAAADANP/VgAAAAAAAAACAMv/VgAAAAAAAAADAMz/VgAAAAAAAAACAM3/VgAAAAAAAAADAM7/VgAAAAAAAAADAM//VgAAAAAAAAADAM3/VgAAAAAAAAACAMz/WAAAAAAAAAABAMv/VgAAAAAAAAABAMz/VgAAAAAAAAABAM3/WgAAAAAAAAABAM7/VgAAAAAAAAABAM//VgAAAAAAAAACAM//VgAAAAAAAAACAM7/VgAAAAAAAAAAAM3/VgAAAAAAAAAAAMz/VgAAAAAAAAD//83/VgAAAAAAAAD//87/VgAAAAAAAAD//8//VgAAAAAAAAAAAM//VgAAAAAAAAAAAM7/VgAAAAAAAAAAAMv/VgAAAAAAAAABAMr/WgAAAAAAAAD//8z/VgAAAAAAAAD+/83/VgAAAAAAAAD//8r/VgAAAAAAAAD+/8v/VgAAAAAAAAD+/8z/VgAAAAAAAAADANH/WAAAAAAAAAAEANL/VgAAAAAAAAAEANP/VgAAAAAAAAAEANT/VgAAAAAAAAAEANX/XwAAAAAAAAAEANH/WgAAAAAAAAAEAND/WgAAAAAAAAACANL/VgAAAAAAAAADANX/VgAAAAAAAAAEAM//VgAAAAAAAAAEAM7/VgAAAAAAAAAFANT/YQAAAAAAAAAFANX/YwAAAAAAAAAFANP/VgAAAAAAAAAFANL/VgAAAAAAAAAFANH/VgAAAAAAAAAFAND/VgAAAAAAAAAEANb/VgAAAAAAAAAEANf/VgAAAAAAAAAFANj/VgAAAAAAAAAFANn/VgAAAAAAAAAGANr/VgAAAAAAAAAGANn/VgAAAAAAAAAGANj/XAAAAAAAAAAGANf/YAAAAAAAAAAGANb/YwAAAAAAAAAGANT/WgAAAAAAAAAGANP/VgAAAAAAAAAGANL/VgAAAAAAAAAFANb/XQAAAAAAAAAFANv/WAAAAAAAAAAGANz/VgAAAAAAAAAGANv/VgAAAAAAAAAHANr/VgAAAAAAAAAGANX/VgAAAAAAAAAFANf/XQAAAAAAAAAGAN3/YgAAAAAAAAAHANz/YQAAAAAAAAAGAOH/XAAAAAAAAAAHAOH/VgAAAAAAAAAHAOD/XgAAAAAAAAAHAN//XgAAAAAAAAAIAN7/YAAAAAAAAAAHAN3/YwAAAAAAAAAIANz/VgAAAAAAAAAHANv/VgAAAAAAAAAIANr/VgAAAAAAAAAHANn/VgAAAAAAAAAHAN7/WwAAAAAAAAAGAN//WwAAAAAAAAAIAOL/VgAAAAAAAAAIAOH/VgAAAAAAAAAJAOD/VgAAAAAAAAAIAN//VgAAAAAAAAAIAN3/VgAAAAAAAAAIANv/VgAAAAAAAAAIANn/VgAAAAAAAAAIANj/VgAAAAAAAAAHANf/VgAAAAAAAAAHANb/WAAAAAAAAAAHANT/VgAAAAAAAAAHANX/VgAAAAAAAAAIANb/VgAAAAAAAAAJANr/VgAAAAAAAAAJANz/VgAAAAAAAAAJAN3/VgAAAAAAAAAKAN7/VgAAAAAAAAAKAN//VgAAAAAAAAALAOD/VgAAAAAAAAALAOH/WgAAAAAAAAAKAN3/VgAAAAAAAAAKANz/VgAAAAAAAAAJANv/VgAAAAAAAAAJANn/VgAAAAAAAAAJANj/VgAAAAAAAAAIANf/WAAAAAAAAAAHANj/VgAAAAAAAAAIAOD/VgAAAAAAAAAIAOP/VgAAAAAAAAAJAOT/VgAAAAAAAAAIAOX/VgAAAAAAAAAIAOT/VgAAAAAAAAAIAOb/VgAAAAAAAAAIAOf/VgAAAAAAAAAIAOj/VgAAAAAAAAAIAOz/VgAAAAAAAAAIAOv/VgAAAAAAAAAJAOr/VgAAAAAAAAAJAOn/VgAAAAAAAAAJAOj/VgAAAAAAAAAJAOf/VgAAAAAAAAAKAOb/VgAAAAAAAAAKAOX/VgAAAAAAAAAKAOT/VgAAAAAAAAAIAOn/VgAAAAAAAAAKAOP/WQAAAAAAAAALAOL/VgAAAAAAAAAJAOb/VgAAAAAAAAAJAOX/VgAAAAAAAAAJAOP/VgAAAAAAAAAKAOL/VgAAAAAAAAAKAOH/VgAAAAAAAAAKAOj/VgAAAAAAAAAKAOf/VgAAAAAAAAALAOb/VgAAAAAAAAALAOX/VgAAAAAAAAALAOT/VgAAAAAAAAALAOP/VgAAAAAAAAAMAOL/VgAAAAAAAAAMAOT/VgAAAAAAAAAMAOH/VgAAAAAAAAAMAOD/WgAAAAAAAAALAN//VgAAAAAAAAALAN7/VgAAAAAAAAAKANr/VgAAAAAAAAAKANv/VgAAAAAAAAALANz/WQAAAAAAAAAKAOD/VgAAAAAAAAAJAOH/VgAAAAAAAAAJAOL/VgAAAAAAAAAJAN//VgAAAAAAAAAJAN7/VgAAAAAAAAAMAOP/VgAAAAAAAAAMAN7/VgAAAAAAAAALAN3/VgAAAAAAAAAMAN//WQAAAAAAAAAGAO3/VgAAAAAAAAAGAO7/VgAAAAAAAAAGAOz/VgAAAAAAAAD9/8b/VgAAAAAAAAD8/8f/VgAAAAAAAAD8/8j/VgAAAAAAAAD7/8n/VgAAAAAAAAD7/8r/VgAAAAAAAAD6/8v/VgAAAAAAAAD7/8j/VgAAAAAAAAD7/8f/VgAAAAAAAAD8/8b/VgAAAAAAAAD8/8X/VgAAAAAAAAD8/8T/WQAAAAAAAAD7/8T/VgAAAAAAAAD6/8L/VgAAAAAAAAD6/8P/VgAAAAAAAAD7/8X/VgAAAAAAAAD7/8b/VgAAAAAAAAD6/8f/VgAAAAAAAAD6/8b/VgAAAAAAAAD6/8X/VgAAAAAAAAD6/8T/VgAAAAAAAAD5/8X/VgAAAAAAAAAOAO//VgAAAAAAAAAOAPD/VgAAAAAAAAANAPH/VgAAAAAAAAANAPL/VgAAAAAAAAAMAPP/VgAAAAAAAAAMAPT/VgAAAAAAAAALAPX/VgAAAAAAAAALAPb/VgAAAAAAAAAKAPf/VgAAAAAAAAAKAPj/VgAAAAAAAAAJAPn/VgAAAAAAAAAJAPr/VgAAAAAAAAAIAPv/VgAAAAAAAAAIAPz/VgAAAAAAAAAHAP3/VgAAAAAAAAAHAP7/VgAAAAAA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AAAJANL/XQAAAAAAAAAJANP/XAAAAAAAAAAKANT/VgAAAAAAAAAKANX/VgAAAAAAAAALANb/VgAAAAAAAAALANf/WgAAAAAAAAAMANj/VgAAAAAAAAAMANn/VgAAAAAAAAANANr/VgAAAAAAAAANANv/VgAAAAAAAAAOANz/VgAAAAAAAAAOAN3/VgAAAAAAAAAPAN7/VgAAAAAAAAAPAOD/VgAAAAAAAAAOAN//VgAAAAAAAAAOAN7/WQAAAAAAAAANAN3/VgAAAAAAAAANANz/VgAAAAAAAAAMANv/VgAAAAAAAAAMANr/VgAAAAAAAAALANn/VgAAAAAAAAALANj/VgAAAAAAAAAKANf/VgAAAAAAAAAKANb/WgAAAAAAAAAJANX/VgAAAAAAAAAJANT/VgAAAAAAAAAIANP/VgAAAAAAAAAIANL/VgAAAAAAAAAHANH/VgAAAAAAAAAGAM//VgAAAAAAAAAHAND/VgAAAAAAAAAGANH/VgAAAAAAAAAHANL/VgAAAAAAAAAHANP/VgAAAAAAAAAIANT/VgAAAAAAAAAIANX/VgAAAAAAAAAJANb/VgAAAAAAAAAJANf/VgAAAAAAAAAKANj/VgAAAAAAAAAKANn/VgAAAAAAAAALANr/VgAAAAAAAAALANv/VgAAAAAAAAAMANz/VgAAAAAAAAAMAN3/VgAAAAAAAAANAN7/WgAAAAAAAAANAN//VgAAAAAAAAAOAOD/VgAAAAAAAAAOAOH/VgAAAAAAAAAOAOb/VgAAAAAAAAANAOf/VgAAAAAAAAANAOj/VgAAAAAAAAAMAOn/VgAAAAAAAAAMAOr/VgAAAAAAAAALAOv/VgAAAAAAAAALAOz/VgAAAAAAAAAKAO3/VgAAAAAAAAAKAO7/VgAAAAAAAAAJAPL/VgAAAAAAAAAIAPP/VgAAAAAAAAAIAPT/VgAAAAAAAAAHAPX/VgAAAAAAAAAHAPb/VgAAAAAAAAAGAPf/VgAAAAAAAAAGAPj/VgAAAAAAAAAFAPn/VgAAAAAAAAAFAPr/WgAAAAAAAAAEAPv/VgAAAAAAAAAEAPz/WQAAAAAAAAADAP3/VgAAAAAAAAADAP7/VgAAAAAAAAACAP//VgAAAAAAAAACAAAAVgAAAAAAAAABAAEAVgAAAAAAAAAOAOT/VgAAAAAAAAANAOX/VgAAAAAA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AAD//w8AWQAAAAAAAAAAAA4AVgAAAAAAAAAAAA0AVgAAAAAAAAABAAwAVgAAAAAAAAABAAsAWAAAAAAAAAACAAoAVgAAAAAAAAACAAkAVgAAAAAAAAADAAgAVgAAAAAAAAADAAcAVgAAAAAAAAAEAAYAVgAAAAAAAAAEAAUAVgAAAAAAAAAFAAQAWQAAAAAAAAAFAAMAWQAAAAAAAAAGAAIAWgAAAAAAAAAGAAEAVgAAAAAAAAAHAAAAVgAAAAAAAAAHAP//VgAAAAAAAAAIAP7/VgAAAAAAAAAIAP3/VgAAAAAAAAAJAPz/VgAAAAAAAAD+/xMAVgAAAAAAAAD//xIAVgAAAAAAAAD//xEAVgAAAAAAAAAAABAAWQAAAAAAAAAAAA8AVgAAAAAAAAABAA4AVgAAAAAAAAABAA0AVgAAAAAAAAACAAwAVgAAAAAAAAACAAsAVgAAAAAAAAADAAoAVgAAAAAAAAADAAkAVgAAAAAAAAAEAAgAVgAAAAAAAAAEAAcAVgAAAAAAAAAFAAYAVgAAAAAAAAAFAAUAVgAAAAAAAAAGAAQAVgAAAAAAAAAGAAMAVgAAAAAAAAAHAAIAVgAAAAAAAAAHAAEAVgAAAAAAAAAIAAAAVgAAAAAAAAAIAP//VgAAAAAAAAAJAP7/VgAAAAAAAAD//xQAVgAAAAAAAAD//xMAVgAAAAAAAAAAABIAVgAAAAAAAAAAABEAVgAAAAAAAAABABAAVgAAAAAAAAABAA8AVgAAAAAAAAACAA4AVgAAAAAAAAACAA0AVgAAAAAAAAADAAwAVgAAAAAAAAADAAsAVgAAAAAAAAAEAAoAVgAAAAAAAAAEAAkAVgAAAAAAAAAFAAgAVgAAAAAAAAAFAAcAVgAAAAAAAAAGAAYAVgAAAAAAAAAGAAUAVgAAAAAAAAAHAAQAVgAAAAAAAAAHAAMAVgAAAAAAAAAIAAIAVgAAAAAAAAAIAAEAVgAAAAAAAAAJAAAAVgAAAAAAAAD//xUAVgAAAAAAAAAAABQAVgAAAAAAAAAAABMAVgAAAAAAAAABABIAVgAAAAAAAAABABEAVgAAAAAAAAACABAAVgAAAAAAAAACAA8AVgAAAAAAAAADAA4AVgAAAAAAAAADAA0AVgAAAAAAAAAEAAwAVgAAAAAAAAAEAAsAVgAAAAAAAAAFAAoAVgAAAAAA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AAANAPP/TwAAAAAAAAANAPT/TwAAAAAAAAAMAPX/TwAAAAAAAAAMAPb/TwAAAAAAAAALAPf/TwAAAAAAAAAOAO3/SQAAAAAAAAAOAOv/SQAAAAAAAAAPAO//RQAAAAAAAAAPAO7/HgAAAAAAAAAPAOz/RQAAAAAAAAAPAOr/RQAAAAAAAAAOAOn/SQAAAAAAAAAOAOf/SQAAAAAAAAAOAOX/SQAAAAAAAAAOAOP/SQAAAAAAAAAOANv/SQAAAAAAAAAPAOL/TwAAAAAAAAAPAOH/TwAAAAAAAAAQAOD/TwAAAAAAAAAPAOb/RQAAAAAAAAAPAOj/RQAAAAAAAAAPAOT/RQAAAAAAAAAQAN//RQAAAAAAAAAPANn/RQAAAAAAAAAQAN7/HwAAAAAAAAAPAN3/HwAAAAAAAAAPANz/HwAAAAAAAAAPANj/HwAAAAAAAAAOANf/HwAAAAAAAAAOANb/HwAAAAAAAAANANX/HwAAAAAAAAANANT/HgAAAAAAAAAGAMf/HwAAAAAAAAAHAMj/HwAAAAAAAAAHAMn/HwAAAAAAAAAIAMr/HgAAAAAAAAAIAMv/HwAAAAAAAAAJAMz/HwAAAAAAAAAJAM3/HwAAAAAAAAAKAM7/HwAAAAAAAAAKAM//HgAAAAAAAAALAND/HwAAAAAAAAALANH/HwAAAAAAAAAMANL/HwAAAAAAAAAMANP/HwAAAAAAAAAPANr/TwAAAAAAAAAFAMX/GwAAAAAAAAAFAMb/HQAAAAAAAAAEAMf/HQAAAAAAAAAEAMj/HQAAAAAAAAAGAMb/HgAAAAAAAAA=")
+tile_set = ExtResource("2")
+rendering_quadrant_size = 17
+metadata/_edit_lock_ = true
+
+[node name="main" type="TileMapLayer" parent="base_tilesets" index="1"]
+z_index = -3
+tile_map_data = PackedByteArray("AAD5//3/LwAAAAAAAAD4//v/MAAAAAAAAAD1//j/LwAAAAAAAAD0//f/MwAAAAAAAAD0//b/MAAAAAAAAADz//X/MQAAAAAAAADz//T/MQAAAAAAAADy//P/MgAAAAAAAADy//L/MQAAAAAAAADx//H/MgAAAAAAAADx//D/MQAAAAAAAADw/+//MQAAAAAAAADw/+7/MgAAAAAAAADv/+3/MQAAAAAAAADv/+z/MQAAAAAAAADu/+v/MgAAAAAAAADu/+r/MQAAAAAAAAD5//v/LwAAAAAAAAD4//n/MAAAAAAAAAD4//b/SwAAAAAAAAD3//X/TAAAAAAAAAD6//f/SwAAAAAAAAD5//n/LwAAAAAAAAD6//b/SwAAAAAAAAD5//X/SAAAAAAAAAD5//b/TwAAAAAAAAD5//f/LwAAAAAAAAD4//f/SgAAAAAAAAD3//T/SwAAAAAAAAD2//L/SwAAAAAAAAD1//D/SAAAAAAAAAD1//H/SwAAAAAAAAD1//L/LwAAAAAAAAD1//T/LwAAAAAAAAD1//b/LwAAAAAAAAD0//T/MAAAAAAAAADz//P/MQAAAAAAAAD0//L/SgAAAAAAAADz//H/TAAAAAAAAADz//D/SwAAAAAAAADy/+//TAAAAAAAAADy/+7/SwAAAAAAAADx/+3/SwAAAAAAAAD0//H/TwAAAAAAAADy//H/MQAAAAAAAADz//L/MgAAAAAAAADy//D/MgAAAAAAAADx/+//MQAAAAAAAADx/+7/MQAAAAAAAADw/+3/MgAAAAAAAADw/+z/MQAAAAAAAADv/+v/MQAAAAAAAADv/+r/MgAAAAAAAADu/+n/MQAAAAAAAADv/+j/SwAAAAAAAADv/+n/TAAAAAAAAADw/+r/SwAAAAAAAADw/+v/SwAAAAAAAADu/+b/SwAAAAAAAADu/+f/TAAAAAAAAADu/+j/MQAAAAAAAAD2//P/TAAAAAAAAAABAPb/UAAAAAAAAAABAPX/TwAAAAAAAAACAPT/UAAAAAAAAAACAPP/UAAAAAAAAAADAPL/TwAAAAAAAAADAPH/TwAAAAAAAAAEAPD/UAAAAAAAAAAEAO//UAAAAAAAAAAFAO7/TwAAAAAAAAAFAO3/UAAAAAAAAAAGAOz/TwAAAAAAAAAGAOv/TwAAAAAAAAAHAOr/UAAAAAAAAAAHAOn/UAAAAAAAAAAIAOj/UAAAAAAAAAABAPf/NAAAAAAAAAABAPn/MwAAAAAAAAABAPv/NAAAAAAAAAABAP3/MwAAAAAAAAACAPb/MwAAAAAAAAACAPf/MwAAAAAAAAACAPj/NAAAAAAAAAACAPn/NAAAAAAAAAACAPr/MwAAAAAAAAACAPv/MwAAAAAAAAACAPz/NAAAAAAAAAADAPr/NAAAAAAAAAADAPn/MwAAAAAAAAADAPj/MwAAAAAAAAACAPX/NAAAAAAAAAADAPb/NAAAAAAAAAADAPf/NAAAAAAAAAAEAPj/NAAAAAAAAAAEAPf/NAAAAAAAAAAEAPb/NAAAAAAAAAAEAPX/MwAAAAAAAAAFAPT/MwAAAAAAAAAFAPP/NAAAAAAAAAAFAPb/MwAAAAAAAAAFAPX/MwAAAAAAAAAGAPT/NAAAAAAAAAAGAPP/NAAAAAAAAAAGAPL/NAAAAAAAAAAGAPH/MwAAAAAAAAAHAPD/NAAAAAAAAAAHAO//MwAAAAAAAAAIAO7/MwAAAAAAAAAIAOz/NAAAAAAAAAAIAPD/MwAAAAAAAAAHAPH/NAAAAAAAAAAHAPL/MwAAAAAAAAAHAOv/NAAAAAAAAAAHAOz/MwAAAAAAAAAGAO3/MwAAAAAAAAAGAO7/NAAAAAAAAAAFAO//MwAAAAAAAAAFAPD/NAAAAAAAAAAEAPH/NAAAAAAAAAAFAPL/NAAAAAAAAAAEAPP/MwAAAAAAAAAEAPT/MwAAAAAAAAADAPX/NAAAAAAAAAADAPT/NAAAAAAAAAADAPP/MwAAAAAAAAAEAPL/MwAAAAAAAAAFAPH/NAAAAAAAAAAGAPD/MwAAAAAAAAAGAO//NAAAAAAAAAAHAO7/MwAAAAAAAAAHAO3/MwAAAAAAAAABAPz/MwAAAAAAAAABAPr/NAAAAAAAAAABAPj/MwAAAAAAAAABAP7/NAAAAAAAAAD7//j/UwAAAAAAAAD+//v/SgAAAAAAAAD///n/TwAAAAAAAAAAAPf/TwAAAAAAAAAAAPn/NAAAAAAAAAAAAPj/UAAAAAAAAAD///r/UAAAAAAAAAD+//r/SwAAAAAAAADr/+P/MgAAAAAAAADs/+L/TAAAAAAAAADt/+X/TAAAAAAAAADt/+T/SwAAAAAAAADs/+P/TAAAAAAAAADs/+T/MgAAAAAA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AADw//L/MQAAAAAAAADv//P/MQAAAAAAAADw//T/MgAAAAAAAADv//L/MQAAAAAAAADv//H/MQAAAAAAAADw//D/MQAAAAAAAADu//H/MgAAAAAAAADv//D/MgAAAAAAAADv/+//MgAAAAAAAADv/+7/MQAAAAAAAADu/+//MQAAAAAAAADu//D/MQAAAAAAAADt/+//MQAAAAAAAADu/+3/MQAAAAAAAADu/+z/MgAAAAAAAADt/+3/MgAAAAAAAADt/+7/MgAAAAAAAADu/+7/MQAAAAAAAADt/+v/MQAAAAAAAADt/+z/MQAAAAAAAADs/+v/MQAAAAAAAADs/+z/MQAAAAAAAADs/+3/MQAAAAAAAADs/+j/MgAAAAAAAADs/+r/MQAAAAAAAADr/+v/MQAAAAAAAADs/+n/MQAAAAAAAADt/+r/MQAAAAAAAAD0//j/MAAAAAAAAAD0//r/MAAAAAAAAAD4//3/MAAAAAAAAAD4////MAAAAAAAAAD8//z/MAAAAAAAAAD8//7/MAAAAAAAAAD8/wAAMAAAAAAAAAD+//3/MAAAAAAAAAD+////MAAAAAAAAAD+/wEAMAAAAAAAAAD+/wMAMAAAAAAAAAD9//r/LwAAAAAAAAD9//z/LwAAAAAAAAD9//7/LwAAAAAAAAD9/wAALwAAAAAAAADx//X/MgAAAAAAAADx//b/MgAAAAAAAADw//X/MQAAAAAAAADz//f/MQAAAAAAAADz//n/MQAAAAAAAADx//n/MQAAAAAAAADy//r/MQAAAAAAAADy//v/MQAAAAAAAADz//r/MQAAAAAAAADy//n/MQAAAAAAAADz//j/MQAAAAAAAADy//f/MQAAAAAAAADz//b/MQAAAAAAAADy//j/MQAAAAAAAAD0//z/MAAAAAAAAAD4/wEAMAAAAAAAAADz//v/MQAAAAAAAADz//z/MQAAAAAAAADz//3/MQAAAAAAAAD0//7/MAAAAAAAAAD1//r/LwAAAAAAAAD1//z/LwAAAAAAAAD4/wMAMAAAAAAAAAD5/wEALwAAAAAAAAD0//P/MwAAAAAAAAD0//X/MwAAAAAAAAD0//n/MwAAAAAAAAD0//v/MwAAAAAAAAD0//3/MwAAAAAAAAD1//P/MQAAAAAAAAD2//T/MgAAAAAAAAD2//X/MQAAAAAAAAD3//b/MgAAAAAAAAD3//f/MQAAAAAAAAD4//j/MQAAAAAAAAD4//r/MQAAAAAAAAD3//n/MQAAAAAAAAD3//j/MQAAAAAAAAD2//f/MgAAAAAAAAD2//b/MQAAAAAAAAD1//X/MgAAAAAAAAD1//f/MQAAAAAAAAD2//j/MgAAAAAAAAD2//n/MQAAAAAAAAD3//r/MQAAAAAAAAD3//v/MQAAAAAAAAD4//z/MQAAAAAAAAD4//7/MQAAAAAAAAD3//3/MQAAAAAAAAD3//z/MQAAAAAAAAD2//v/MQAAAAAAAAD2//r/MQAAAAAAAAD1//n/MgAAAAAAAAD1//v/MQAAAAAAAAD2//z/MQAAAAAAAAD2//3/MQAAAAAAAAD3//7/MQAAAAAAAAD3////MQAAAAAAAAD4/wAAMQAAAAAAAAD4/wIAMQAAAAAAAAD3/wEAMQAAAAAAAAD3/wAAMQAAAAAAAAD2////MQAAAAAAAAD2//7/MQAAAAAAAAD1//3/MQAAAAAAAAD7//r/NgAAAAAAAAD6//n/NwAAAAAAAAD6//j/MQAAAAAAAAD6//r/MgAAAAAAAAD6//v/MQAAAAAAAAD7//3/MQAAAAAAAAD7////MQAAAAAAAAD6//z/MQAAAAAAAAD7/wAAMQAAAAAAAAD7/wEAMQAAAAAAAAD7/wIAMQAAAAAAAAD6/wEAMQAAAAAAAAD6/wAAMQAAAAAAAAD5//j/MwAAAAAAAAD5//r/MwAAAAAAAAD5//z/MwAAAAAAAAD5//7/MwAAAAAAAAD5/wAAMwAAAAAAAAD5/wIAMwAAAAAAAAD8//v/MwAAAAAAAAD8//3/MwAAAAAAAAD8////MwAAAAAAAAD8/wEAMwAAAAAAAAAAAPr/MwAAAAAAAAD///v/NAAAAAAAAAD///z/MwAAAAAAAAD///3/MwAAAAAAAAD///7/MwAAAAAAAAAAAPz/NAAAAAAAAAAAAPv/MwAAAAAAAAAAAP3/NAAAAAAAAAAAAP7/MwAAAAAAAAD/////MwAAAAAAAAD//wAAMwAAAAAAAAD//wEAMwAAAAAAAAD//wIAMwAAAAAAAAAAAAAAMwAAAAAAAAAAAP//MwAAAAAAAAD9//v/MQAAAAAAAAD+//z/MQAAAAAAAAD9//3/MQAAAAAAAAD+//7/MQAAAAAAAAD9////MQAAAAAAAAD+/wAAMQAAAAAAAAD9/wEAMQAAAAAAAAD+/wIAMQAAAAAAAAD9//j/SAAAAAAAAAD6//3/NgAAAAAAAADq/9//QAAAAAAAAADq/+D/JAAAAAAAAADt/9r/HQAAAAAAAADs/9z/HQAAAAAAAADr/93/HAAAAAAAAADr/97/HQAAAAAAAADp/+r/AAAAAAAAAADp/+v/DQAAAAAAAADo/+n/JAAAAAAAAADp/+b/JAAAAAAAAADp/+P/JAAAAAAAAADs/93/VgAAAAAAAADs/97/VgAAAAAAAADr/9//VgAAAAAAAADs/+D/VgAAAAAAAADs/+H/VgAAAAAAAADt/+D/VgAAAAAAAADs/9//VgAAAAAAAADt/+L/VgAAAAAAAAD6/wQAMgAAAAAAAAD5/wUAMgAAAAAAAAD6/wYAMgAAAAAAAAD6/wUAMgAAAAAAAAD8/wIAVgAAAAAAAAD8/wMAVgAAAAAAAAA=")
+tile_set = ExtResource("2")
+rendering_quadrant_size = 17
+metadata/_edit_lock_ = true
+
+[node name="entry" type="TileMapLayer" parent="base_tilesets" index="2"]
+z_index = -3
+position = Vector2(-756, 380)
+tile_map_data = PackedByteArray("AAD///3/VAAAAAAAAAAAAPz/TwAAAAAAAAAAAPv/RQAAAAAAAAD+////TwAAAAAAAAD9////SwAAAAAAAAD+/wAASgAAAAAAAAD9//7/PwAAAAAAAAD8//3/PwAAAAAAAAD7//v/QQAAAAAAAAD7//r/aAAAAAAAAAD8//7/MgAAAAAAAAD8////MgAAAAAAAAD9/wAAMQAAAAAAAAD8/wAAMgAAAAAAAAD8/wEAMQAAAAAAAAD9/wIAMQAAAAAAAAD8/wMAMQAAAAAAAAD8/wIAMQAAAAAAAAD9/wEAMQAAAAAAAAD9/wQAMQAAAAAAAAD9/wMAMQAAAAAAAAD+/wIAMAAAAAAAAAD+/wQAMAAAAAAAAAD7/wMADQAAAAAAAAD8/wQADQAAAAAAAAD8/wUADQAAAAAAAAD9/wYADQAAAAAAAAD9/wcADQAAAAAAAAD+/wgACAAAAAAAAAD+/wcAEwAAAAAAAAD//wYAEwAAAAAAAAD//wUAEwAAAAAAAAD7//3/JQAAAAAAAAD7////JQAAAAAAAAD7/wEAJQAAAAAAAAD7/wIAAwAAAAAAAAD9/wUAMQAAAAAAAAD+/wEAMwAAAAAAAAD+/wMAMwAAAAAAAAD+/wUAMwAAAAAAAAD+/wYAMAAAAAAAAAD//wAAKwAAAAAAAAD//wEALgAAAAAAAAD//wMAKwAAAAAAAAAAAAIALAAAAAAAAAD//wIAMwAAAAAAAAD//wQAMwAAAAAAAAAAAAAAOgAAAAAAAAAAAP7/OQAAAAAAAAAAAAEANAAAAAAAAAAAAP3/MwAAAAAAAAABAAAAKwAAAAAAAAABAP7/LgAAAAAAAAAAAP//NAAAAAAAAAD7/wAAJwAAAAAAAAD7//7/JwAAAAAAAAD7//z/JgAAAAAAAAD///7/RQAAAAAAAAD///v/EwAAAAAAAAD///z/EwAAAAAAAAD+//3/CAAAAAAAAAD+//7/VgAAAAAAAAD9//3/VgAAAAAAAAD9//z/VgAAAAAAAAD8//v/VgAAAAAAAAD8//r/VgAAAAAAAAD9//v/DQAAAAAAAAD+//z/DQAAAAAAAAD9//f/KAAAAAAAAAD9//n/IwAAAAAAAAD+//b/IwAAAAAAAAD9//b/NQAAAAAAAAD9//X/JAAAAAAAAAAAAPr/HwAAAAAAAAD9//r/AQAAAAAAAAD7//n/HAAAAAAAAAD8//j/HAAAAAAAAAD8//f/NwAAAAAAAAD9//j/JAAAAAAAAAD/////LAAAAAAAAAD8//z/PwAAAAAAAAA=")
+tile_set = ExtResource("2")
+rendering_quadrant_size = 17
+
+[node name="level1" type="TileMapLayer" parent="base_tilesets" index="3"]
+z_index = -3
+tile_map_data = PackedByteArray("AAD1/83/QQAAAAAAAAD2/87/UwAAAAAAAAD3/9D/TAAAAAAAAAD3/9H/TQAAAAAAAAD4/9L/TQAAAAAAAAD4/9P/TQAAAAAAAAD5/9T/TQAAAAAAAAD5/9X/TQAAAAAAAAD6/9b/TQAAAAAAAAD6/9f/SwAAAAAAAAD6/8//SwAAAAAAAAD6/87/SwAAAAAAAAD6/9D/MQAAAAAAAAD5/83/SwAAAAAAAAD5/8z/SwAAAAAAAAD4/8v/SwAAAAAAAAD4/8r/SwAAAAAAAAD3/8n/TAAAAAAAAAD3/8j/QQAAAAAAAAD3/8v/MQAAAAAAAAD4/8z/MQAAAAAAAAD4/83/MQAAAAAAAAD5/87/MQAAAAAAAAD5/8//MQAAAAAAAAD8/9L/QgAAAAAAAAD8/9P/QQAAAAAAAAD5/9D/DQAAAAAAAAD4/8//DQAAAAAAAAD4/87/DQAAAAAAAAD3/83/DQAAAAAAAAD3/8z/DQAAAAAAAAD6/9n/DgAAAAAAAAD6/9j/DQAAAAAAAAD5/9f/DQAAAAAAAAD5/9b/DQAAAAAAAAD4/9X/DQAAAAAAAAD4/9T/DQAAAAAAAAD3/9P/DQAAAAAAAAD3/9L/DQAAAAAAAAD2/9H/DgAAAAAAAAD1/8//IAAAAAAAAAD1/8z/aAAAAAAAAAD1/8v/HQAAAAAAAAD2/8r/HQAAAAAAAAD3/8r/JQAAAAAAAAD2/8n/JgAAAAAAAAD2/8f/aAAAAAAAAAD3/8b/HQAAAAAAAAD3/8X/HQAAAAAAAAD4/8T/HQAAAAAAAAD8/9v/SgAAAAAAAAD7/9n/TAAAAAAAAAD8/9r/TAAAAAAAAAD7/9j/TAAAAAAAAAD9/9r/TwAAAAAAAAD9/9n/TwAAAAAAAAD+/9j/TwAAAAAAAAD+/9f/TwAAAAAAAAD//9b/TwAAAAAAAAD//9X/TwAAAAAAAAAAANT/TwAAAAAAAAAAANP/TwAAAAAAAAABANL/TwAAAAAAAAABANH/TwAAAAAAAAACAM//VAAAAAAAAAD9/9T/aQAAAAAAAAD9/9P/TwAAAAAAAAD+/9L/TwAAAAAAAAD+/9H/UAAAAAAAAAD//9D/TwAAAAAAAAD//8//UAAAAAAAAAAAAM7/TwAAAAAAAAAAAM3/UAAAAAAAAAD8/9X/JQAAAAAAAAAAAM//MwAAAAAAAAAAAND/NAAAAAAAAAD//9H/MwAAAAAAAAD//9L/NAAAAAAAAAD+/9P/MwAAAAAAAAD+/9T/MwAAAAAAAAD9/9X/NAAAAAAAAAD9/9b/MAAAAAAAAAD7/9P/NgAAAAAAAAD7/9H/UwAAAAAAAAD7/9D/SwAAAAAAAAD6/9H/MQAAAAAAAAD7/9L/MgAAAAAAAAADAM7/QwAAAAAAAAADAM3/RgAAAAAAAAADAMz/HgAAAAAAAAACAMv/HwAAAAAAAAACAMr/HgAAAAAAAAABAMn/HwAAAAAAAAABAM7/KwAAAAAAAAABAMz/RQAAAAAAAAAAAMv/HgAAAAAAAAABAMj/GwAAAAAAAAAAAMn/HQAAAAAAAAD//8v/HAAAAAAAAAAAAMr/GwAAAAAAAAD1/87/AgAAAAAAAAD7/9r/DgAAAAAAAAD7/9v/DgAAAAAAAAD8/9z/DQAAAAAAAAD9/9z/EwAAAAAAAAD9/9v/EwAAAAAAAAD+/9r/EwAAAAAAAAD+/9n/EwAAAAAAAAD//9j/EwAAAAAAAAD//9f/EwAAAAAAAAABANP/EwAAAAAAAAABANT/EwAAAAAAAAAAANX/EwAAAAAAAAAAANb/EwAAAAAAAAABAND/EwAAAAAAAAAAANH/FAAAAAAAAAAAANL/FAAAAAAAAAD//9P/FAAAAAAAAAD//9T/FAAAAAAAAAD+/9X/FAAAAAAAAAD+/9b/FAAAAAAAAAD9/9f/FAAAAAAAAAD5/9H/DQAAAAAAAAD6/9L/DQAAAAAAAAD6/9P/DgAAAAAAAAD8/9f/DQAAAAAAAAADAM//BQAAAAAAAAD8/93/CAAAAAAAAAD9/9j/CAAAAAAAAAD8/9T/JgAAAAAAAAD2/8//QAAAAAAAAAADAND/IQAAAAAAAAABAM//BgAAAAAAAAD2/8v/AwAAAAAAAAABAM3/LAAAAAAAAAD2/9D/JAAAAAAAAAABAMr/VgAAAAAAAAACAMz/VgAAAAAAAAACAM3/VgAAAAAAAAABAMv/VgAAAAAAAAD8/9b/AwAAAAAAAAA=")
+tile_set = ExtResource("2")
+metadata/_edit_lock_ = true
+
+[node name="level2" type="TileMapLayer" parent="base_tilesets" index="4"]
+z_index = -2
+tile_map_data = PackedByteArray("AAD4/8b/IwAAAAAAAAD5/8b/TAAAAAAAAAD5/8f/TAAAAAAAAAD6/8j/TAAAAAAAAAD4/8X/TAAAAAAAAAD4/8T/QAAAAAAAAAD4/8f/MgAAAAAAAAD5/8j/MgAAAAAAAAD5/8n/MgAAAAAAAAD4/8j/DgAAAAAAAAD4/8n/DgAAAAAAAAD5/8r/DgAAAAAAAAD8/83/PwAAAAAAAAD9/87/SgAAAAAAAAD9/83/TwAAAAAAAAD+/8z/TwAAAAAAAAD+/8v/TwAAAAAAAAD//8r/UAAAAAAAAAD//8n/QwAAAAAAAAD//8v/KQAAAAAAAAD//8z/MwAAAAAAAAD+/83/MwAAAAAAAAD+/87/MwAAAAAAAAD9/8//MwAAAAAAAAD9/9D/MAAAAAAAAAD8/8//MQAAAAAAAAD6/8r/MgAAAAAAAAD6/8n/TAAAAAAAAAD7/8v/UwAAAAAAAAD7/8r/TAAAAAAAAAD6/8v/MgAAAAAAAAD8/8z/QAAAAAAAAAD//8f/HwAAAAAAAAD//8b/HwAAAAAAAAD+/8X/HwAAAAAAAAD+/8T/HwAAAAAAAAD9/8P/HwAAAAAAAAAAAMr/KgAAAAAAAAAAAMj/RgAAAAAAAAD8/87/IwAAAAAAAAD7/8z/NwAAAAAAAAD6/8z/DgAAAAAAAAD6/83/DgAAAAAAAAD8/9D/DQAAAAAAAAD8/9H/DQAAAAAAAAD//83/EwAAAAAAAAD//87/EwAAAAAAAAD+/8//EwAAAAAAAAD+/9D/EwAAAAAAAAD9/9H/EwAAAAAAAAD4/8P/HQAAAAAAAAD3/8f/AQAAAAAAAAD7/8//AQAAAAAAAAAAAMz/BAAAAAAAAAD3/8X/JAAAAAAAAAD7/83/JAAAAAAAAAD9/9L/CAAAAAAAAAD8/8X/OAAAAAAAAAD9/8L/GwAAAAAAAAD5/8L/HAAAAAAAAAA=")
+tile_set = ExtResource("2")
+
+[node name="level3" type="TileMapLayer" parent="base_tilesets" index="5"]
+z_index = -2
+tile_map_data = PackedByteArray("AAD7/8r/PAAAAAAAAAD6/8n/PAAAAAAAAAD6/8j/PAAAAAAAAAD5/8f/PAAAAAAAAAD5/8b/PAAAAAAAAAD5/8T/JQAAAAAAAAD4/8P/JwAAAAAAAAD8/8r/EwAAAAAAAAD8/8n/EwAAAAAAAAD7/8n/MAAAAAAAAAD7/8f/MAAAAAAAAAD7/8X/SgAAAAAAAAD8/8b/KwAAAAAAAAD8/8f/LgAAAAAAAAD9/8b/OgAAAAAAAAD8/8P/VAAAAAAAAAD9/8L/RQAAAAAAAAD9/8X/LgAAAAAAAAD7/8T/SwAAAAAAAAD6/8P/TAAAAAAAAAD6/8L/TAAAAAAAAAD5/8H/SwAAAAAAAAD8/8H/HwAAAAAAAAD8/8D/HwAAAAAAAAD7/7//HwAAAAAAAAD7/77/HwAAAAAAAAD5/8P/MgAAAAAAAAD6/8T/MgAAAAAAAAD5/8X/MgAAAAAAAAD6/8b/MQAAAAAAAAD6/8X/MQAAAAAAAAD7/8b/MQAAAAAAAAD6/8f/MQAAAAAAAAD7/8j/MQAAAAAAAAD8/8j/MwAAAAAAAAD7/8v/PQAAAAAAAAD9/8f/IQAAAAAAAAD9/8j/LAAAAAAAAAD+/8b/LAAAAAAAAAD8/8T/RQAAAAAAAAD8/8X/LAAAAAAAAAD9/8T/KwAAAAAAAAD9/8P/LAAAAAAAAAA=")
+tile_set = ExtResource("2")
+
+[node name="level3_1" type="TileMapLayer" parent="base_tilesets" index="6"]
+z_index = -2
+tile_map_data = PackedByteArray("AAD9/8r/SgAAAAAAAAD+/8f/VAAAAAAAAAD//8b/RQAAAAAAAAD9/8n/UAAAAAAAAAD8/8n/QAAAAAAAAAD8/8v/PAAAAAAAAAD9/8z/PQAAAAAAAAD+/8r/GQAAAAAAAAD9/8v/BwAAAAAAAAD+/8j/RQAAAAAAAAD+/8n/LAAAAAAAAAD//8f/LAAAAAAAAAD//8j/IgAAAAAAAAD8/8r/JAAAAAAAAAA=")
+tile_set = ExtResource("2")
+
+[node name="mud_higher" type="TileMapLayer" parent="base_tilesets" index="7"]
+z_index = -1
+tile_map_data = PackedByteArray("AAAGAOP/SgAAAAAAAAAGAOL/SwAAAAAAAAAFAOH/SwAAAAAAAAAFAOD/SwAAAAAAAAAEAN//SwAAAAAAAAAEAN7/SwAAAAAAAAADAN3/SwAAAAAAAAADANz/SwAAAAAAAAACANv/QAAAAAAAAAADANr/HQAAAAAAAAADANn/HQAAAAAAAAAJAN7/RgAAAAAAAAAIAN//QwAAAAAAAAAIAOD/UAAAAAAAAAAHAOH/UAAAAAAAAAAHAOL/UAAAAAAAAAAHANv/SQAAAAAAAAAIANr/TwAAAAAAAAAIANn/TwAAAAAAAAAIANz/HgAAAAAAAAAIAN3/HgAAAAAAAAAJANf/RQAAAAAAAAAJANj/UAAAAAAAAAADANv/VgAAAAAAAAAGAOT/DQAAAAAAAAAFAOP/DQAAAAAAAAAFAOL/DQAAAAAAAAAEAOH/DQAAAAAAAAAEAOD/DQAAAAAAAAADAN//DQAAAAAAAAADAN7/DQAAAAAAAAACAN3/DQAAAAAAAAACANz/JAAAAAAAAAA=")
+tile_set = ExtResource("2")
+
+[node name="lowercliff2" type="TileMapLayer" parent="base_tilesets" index="8"]
+z_index = -4
+tile_map_data = PackedByteArray("AAAJANn/KwAAAAAAAAAKANr/LgAAAAAAAAAKAN3/LgAAAAAAAAAKANz/KwAAAAAAAAAJANv/MwAAAAAAAAAJANr/MwAAAAAAAAAIANv/MwAAAAAAAAAIANz/MwAAAAAAAAAJANz/MwAAAAAAAAAIAN3/MwAAAAAAAAAJAN3/MwAAAAAAAAAJAN7/MwAAAAAAAAAIAN//MwAAAAAAAAAKAN7/MwAAAAAAAAAJAN//MwAAAAAAAAAJAOD/MwAAAAAAAAAIAOH/MwAAAAAAAAAKAN//EwAAAAAAAAAKAOD/EwAAAAAAAAAJAOH/EwAAAAAAAAAJAOL/EwAAAAAAAAAIANr/TwAAAAAAAAAIANn/TwAAAAAAAAAJANj/TwAAAAAAAAAKANj/LAAAAAAAAAAKANv/LAAAAAAAAAALAN7/LAAAAAAAAAA=")
+tile_set = ExtResource("2")
+
+[node name="lowercliff" type="TileMapLayer" parent="base_tilesets" index="9"]
+z_index = -4
+tile_map_data = PackedByteArray("AAAIAOP/KQAAAAAAAAAIAOf/KQAAAAAAAAAIAOX/KQAAAAAAAAAJAOb/LQAAAAAAAAAJAOT/LQAAAAAAAAAIAOL/NAAAAAAAAAAHAOP/NAAAAAAAAAAHAOT/NAAAAAAAAAAHAOX/NAAAAAAAAAAIAOb/NAAAAAAAAAAIAOT/NAAAAAAAAAAIAOH/KQAAAAAAAAAJAOD/KgAAAAAAAAAJAN7/NAAAAAAAAAAIAN//NAAAAAAAAAAJAOL/LQAAAAAAAAAJAOj/BAAAAAAAAAAIAOn/FAAAAAAAAAA=")
+tile_set = ExtResource("2")
+
+[node name="map_customization" type="TileMapLayer" parent="base_tilesets" index="10"]
+z_index = -1
+tile_map_data = PackedByteArray("AABJAc78BAAAAAAAAAD7AJL9BAAAAAAAAADzACb+BAAAAAAAAAC4AEn+BAAAAAAAAABQAK7/BAAAAAAAAABmALv+BAAAAAAAAABfAJb/AwAAAAAAAABbAMv+AwAAAAAAAAB1AJ/+AwAAAAAAAADxAL79AwAAAAAAAADkAE/+AwAAAAAAAAA8AcD9AwAAAAAAAABFAf78AwAAAAAAAAAjAcr9BAAAAAAAAADTAAv+BAAAAAAAAACEAOv+BAAAAAAAAACUAPb+BQAAAAAAAAB5ACX/BQAAAAAAAAAh///2AAAAAAAAAAA2/233AAAAAAAAAACQ/0j4AgAAAAAAAACb/zz4AgAAAAAAAABb/wH4AgAAAAAAAAB9/7L3AgAAAAAAAABx//f3AgAAAAAAAACm/3r3AgAAAAAAAACT/1z3AgAAAAAAAADY/9P3AgAAAAAAAAAV/0f3AgAAAAAAAAD+/tz3AgAAAAAAAABC/zP4AgAAAAAAAACM/9z4AQAAAAAAAACQ/6P4AQAAAAAAAADK/7b4AQAAAAAAAABY/z34AQAAAAAAAACo/+74AQAAAAAAAAAf/8f3AQAAAAAAAABT/673AQAAAAAAAAAc/1j3AQAAAAAAAACj/xT3AQAAAAAAAACl/yH4AQAAAAAAAABS/4r3AAAAAAAAAAA+/0P4AAAAAAAAAADk/2n4AAAAAAAAAAD3/zX4AAAAAAAAAACr/8r4AAAAAAAAAABr/8n3AAAAAAAAAABD/0D3AAAAAAAAAAC6/vn+BAAAAAAAAAAM/U/8BAAAAAAAAAAx/Rb9BAAAAAAAAAAZ/ub9BAAAAAAAAAAs/if/BAAAAAAAAACG/fX8BAAAAAAAAAAF/gb/BAAAAAAAAACi/nn+BAAAAAAAAABA/lL+AwAAAAAAAAAQ/uP9AwAAAAAAAAAf/jD/AwAAAAAAAADf/cL9AwAAAAAAAACa/Qf9AwAAAAAAAAAD/vr9AwAAAAAAAABe/fz8AwAAAAAAAAAp/SD8AwAAAAAAAADz/JX8AwAAAAAAAAAk/u7+AwAAAAAAAACC/jj+AwAAAAAAAABP/uD+AwAAAAAAAACO/h3/AwAAAAAAAAAx/Ur8BQAAAAAAAAD+/Mz7BQAAAAAAAAAN/sf9BQAAAAAAAACD/ij+BQAAAAAAAADf/uv+BQAAAAAAAADL/uP/BQAAAAAAAACh/qX/BQAAAAAAAAA6/m7/BQAAAAAAAABi/8n/BAAAAAAAAABm/7//AwAAAAAAAACC/9EAAwAAAAAAAAB9/+gABAAAAAAAAACC/9gABQAAAAAAAAB6/1D/AwAAAAAAAABv/1b/BAAAAAAAABC4/2YAAwAAAAAAAACp/3sABQAAAAAAAACx/2YAAwAAAAAAABB9/2j3AQAAAAAAAABw/373AAAAAAAAAAA=")
+tile_set = ExtResource("3")
+
+[node name="world_sfx" type="TileMapLayer" parent="base_tilesets" index="11"]
+z_index = -1
+tile_map_data = PackedByteArray("AABR/0r/AQAAAAAACABS/0D/AQAAAAAABwAA/3T/AQAAAAAAAwDo/of/AQAAAAAABwDo/pH/AQAAAAAACABr/yX/AgAAAAAAAQBt/yb/AgAAAAAAAQBv/yf/AgAAAAAAAQBw/yj/AgAAAAAAAQBt/yX/AgAAAAAAAQBw/yf/AgAAAAAAAQCE/wz/AgAAAAAAAQCJ/w//AgAAAAAAAQBz/yL/AgAAAAAAAQB1/yL/AgAAAAAAAQB1/yT/AgAAAAAAAQB3/yP/AgAAAAAAAQB3/yX/AgAAAAAAAQB5/yT/AgAAAAAAAQB0/yH/AgAAAAAAAQBm/y3/AgAAAAAAAQBn/y//AgAAAAAAAQBq/y//AgAAAAAAAQBq/zH/AgAAAAAAAQBs/zD/AgAAAAAAAQBc/zH/AgAAAAAAAQBb/zP/AgAAAAAAAQBe/zP/AgAAAAAAAQBd/zX/AgAAAAAAAQBg/zT/AgAAAAAAAQBT/zb/AgAAAAAAAQBW/zj/AgAAAAAAAQBQ/zf/AgAAAAAAAQBT/zj/AgAAAAAAAQBV/zr/AgAAAAAAAQBN/0T/AgAAAAAAAQBP/0L/AgAAAAAAAQBR/0T/AgAAAAAAAQBT/0L/AgAAAAAAAQBV/0T/AgAAAAAAAQBO/03/AgAAAAAAAQBM/0//AgAAAAAAAQBR/1H/AgAAAAAAAQBP/0//AgAAAAAAAQBR/03/AgAAAAAAAQBT/0//AgAAAAAAAQBV/03/AgAAAAAAAQBD/1T/AgAAAAAAAQBC/1X/AgAAAAAAAQBE/1b/AgAAAAAAAQBC/1f/AgAAAAAAAQBE/1f/AgAAAAAAAQA6/1b/AgAAAAAAAQA+/1n/AgAAAAAAAQA8/1j/AgAAAAAAAQAI/3D/AgAAAAAAAQAK/3H/AgAAAAAAAQAI/3L/AgAAAAAAAQAL/3L/AgAAAAAAAQAK/3T/AgAAAAAAAQAN/3P/AgAAAAAAAQD3/nj/AgAAAAAAAQD5/nj/AgAAAAAAAQD5/nn/AgAAAAAAAQD7/nn/AgAAAAAAAQD7/nr/AgAAAAAAAQD9/nr/AgAAAAAAAQDo/n7/AgAAAAAAAQDq/n7/AgAAAAAAAQDq/oD/AgAAAAAAAQDs/oD/AgAAAAAAAQDs/oL/AgAAAAAAAQDj/oX/AgAAAAAAAQDn/ob/AgAAAAAAAQDq/ob/AgAAAAAAAQDo/oX/AgAAAAAAAQDl/oX/AgAAAAAAAQDm/o//AgAAAAAAAQDo/o7/AgAAAAAAAQDq/o//AgAAAAAAAQDs/o7/AgAAAAAAAQDt/o//AgAAAAAAAQDk/pP/AgAAAAAAAQDm/pT/AgAAAAAAAQDo/pX/AgAAAAAAAQDq/pb/AgAAAAAAAQDk/pX/AgAAAAAAAQDl/pb/AgAAAAAAAQDn/pf/AgAAAAAAAQDb/pn/AgAAAAAAAQDd/pr/AgAAAAAAAQDf/pv/AgAAAAAAAQDg/pz/AgAAAAAAAQAnACf/AgAAAAAAAgAwACz/AgAAAAAAAgA6ADH/AgAAAAAAAgBFADf/AgAAAAAAAgBPAD3/AgAAAAAAAgAcADD/AgAAAAAAAgAkADX/AgAAAAAAAgAuADr/AgAAAAAAAgA4AD//AgAAAAAAAgBCAEX/AgAAAAAAAgA6AE3/AgAAAAAAAgAyAEj/AgAAAAAAAgAoAEL/AgAAAAAAAgAdADz/AgAAAAAAAgAUADb/AgAAAAAAAgCH/w7/AgAAAAAAAQCF/w3/AgAAAAAAAQCF/wv/AgAAAAAAAQCI/w3/AgAAAAAAAQCK/w7/AgAAAAAAAQCG/wz/AgAAAAAAAQCP/wX/AgAAAAAAAQCR/wb/AgAAAAAAAQCS/wj/AgAAAAAAAQCU/wf/AgAAAAAAAQCP/wf/AgAAAAAAAQCN/wb/AgAAAAAAAQA=")
+tile_set = ExtResource("4")
+
+[node name="road" type="TileMapLayer" parent="base_tilesets" index="12"]
+z_index = -2
+position = Vector2(-102.02, 3.535)
+tile_map_data = PackedByteArray("AAD7/wEABQAAAAAAAAD6////DQAAAAAAAAD7/wAADAAAAAAAAAD8//f/EQAAAAAAAAD8//b/HgAAAAAAAAD7//X/EwAAAAAAAAD8//T/EQAAAAAAAAD7//P/IAAAAAAAAAD8//j/AQAAAAAAAAD7//L/BgAAAAAAABD7//H/DgAAAAAAAAD8//D/GQAAAAAAAAD8/+//BwAAAAAAAAD9//D/CwAAAAAAAAD+//D/CwAAAAAAAAD9/+//BwAAAAAAAAD+/+//CgAAAAAAAAD//+3/CgAAAAAAAAAAAOv/CgAAAAAAAAABAOn/CgAAAAAAAAD//+7/DgAAAAAAAAAAAOz/DgAAAAAAAAABAOr/DgAAAAAAAAACAOj/GgAAAAAAAAACAOf/CQAAAAAAAAACAOb/HgAAAAAAAAABAOX/HgAAAAAAAAABAOT/DQAAAAAAAAABAOP/EQAAAAAAAAABAOL/DQAAAAAAAAACAOD/AQAAAAAAAAABAOH/AQAAAAAAAAD6//H/AAAAAAAAAAD6//D/DQAAAAAAAAD6/+//EQAAAAAAAAD6/+7/CAAAAAAAAAD5/+3/HwAAAAAAAAD5/+z/BgAAAAAAABD6/+r/CQAAAAAAAAD5/+v/CgAAAAAAAAD5/+n/CAAAAAAAAAD4/+f/DQAAAAAAAAD5/+j/DAAAAAAAAAD5/+b/DgAAAAAAAAD5/+X/CgAAAAAAAAD6/+T/CQAAAAAAAAD5/+P/DQAAAAAAAAD6/+L/DgAAAAAAAAD6/+H/CgAAAAAAAAD7/+D/CQAAAAAAAAD6/9//BAAAAAAAAAD4/+v/HwAAAAAAAAD4/+r/CAAAAAAAAAD3/+n/DAAAAAAAAAD3/+j/CAAAAAAAAAD2/+f/BwAAAAAAAAD1/+r/CwAAAAAAAAD0/+r/CwAAAAAAAAD0/+n/BwAAAAAAAADz/+n/DAAAAAAAAADz/+j/DQAAAAAAAADz/+f/CQAAAAAAAADz/+b/IAAAAAAAAADy/+X/HgAAAAAAAADy/+T/BAAAAAAAAAD1/+n/HAAAAAAAAAD2/+j/GwAAAAAAAADx/+L/BQAAAAAAAADw/+H/HgAAAAAAAADw/+D/HQAAAAAAAADv/9//HwAAAAAAAADv/97/BwAAAAAAAADu/9//DgAAAAAAAADu/+D/CgAAAAAAAADt/+H/CwAAAAAAAADs/9//DQAAAAAAAADt/+D/DAAAAAAAAADt/97/GgAAAAAAAADt/93/CgAAAAAAAADu/9v/CgAAAAAAAADu/9z/DgAAAAAAAADv/9r/DgAAAAAAAADw/9j/DgAAAAAAAADv/9n/CgAAAAAAAADw/9f/BwAAAAAAAADx/9j/CwAAAAAAAADx/9f/CgAAAAAAAADy/9X/CgAAAAAAAADz/9P/CgAAAAAAAADy/9b/DgAAAAAAAADz/9T/DgAAAAAAAAD0/9L/AgAAAAAAAAACAN7/AAAAAAAAAAABAN3/BAAAAAAAAAACAN//CQAAAAAAAAD2/+L/BAAAAAAAAAD2/+P/CQAAAAAAAAD2/+T/CgAAAAAAAAD1/+X/DgAAAAAAAAD1/+b/EwAAAAAAAAD1/+f/BQAAAAAAAAA=")
+tile_set = SubResource("TileSet_5xakg")
+
+[node name="road2" type="TileMapLayer" parent="base_tilesets" index="13"]
+z_index = -2
+position = Vector2(15.805, -82.255)
+tile_map_data = PackedByteArray("AAD3/87/EAAAAAAAAAD3/8//HgAAAAAAAAD4/9D/HgAAAAAAAAD5/9L/HQAAAAAAAAD5/9P/AAAAAAAAAAD6/9T/AAAAAAAAAAD6/9X/AAAAAAAAAAD9/9n/DgAAAAAAAAD+/9f/DgAAAAAAAAD//9X/DgAAAAAAAAAAANP/DgAAAAAAAAD+/9j/CgAAAAAAAAD//9b/CgAAAAAAAAAAANT/CgAAAAAAAAABANL/CgAAAAAAAAABANH/AgAAAAAAAAD9/9r/EgAAAAAAAAD7/9b/BgAAAAAAABD7/9f/CAAAAAAAAAD8/9j/DAAAAAAAAAD8/9n/IAAAAAAAAAA=")
+tile_set = SubResource("TileSet_5xakg")
+
+[node name="rocks" type="TileMapLayer" parent="base_tilesets" index="14"]
+z_index = -1
+tile_map_data = PackedByteArray("AAB//+38CQAAAAAAAACD/+z8CQAAAAAAAACD//b8CQAAAAAAAACH//P8CQAAAAAAAACB//L8CAAAAAAAAACA/+n8CAAAAAAAAACG/+38CAAAAAAAAACE/+/8BwAAAAAAAACC/+78BwAAAAAAAAB9/+38BwAAAAAAAACC/+b8BwAAAAAAAACF//X8BgAAAAAAAACD//P8BgAAAAAAAACE/+r8BgAAAAAAAACK//X8BAAAAAAAAAB7/+n8AwAAAAAAAAB+/+T8AgAAAAAAAAA=")
+tile_set = SubResource("TileSet_ludsr")
+
+[node name="area1" type="Node2D" parent="objects/searchable" index="0"]
+y_sort_enabled = true
+script = ExtResource("48")
+location = "mount_gemma"
+area_id = 1
+
+[node name="BaseObject17" parent="objects/searchable/area1" index="0" instance=ExtResource("49")]
+position = Vector2(-673, 71)
+
+[node name="BaseObject18" parent="objects/searchable/area1" index="1" instance=ExtResource("50")]
+position = Vector2(-1684, -137)
+
+[node name="BaseObject19" parent="objects/searchable/area1" index="2" instance=ExtResource("50")]
+position = Vector2(-1920, -41)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject25" parent="objects/searchable/area1" index="3" instance=ExtResource("51")]
+position = Vector2(-467, -2210)
+
+[node name="BaseObject26" parent="objects/searchable/area1" index="4" instance=ExtResource("51")]
+position = Vector2(241, -2512)
+
+[node name="BaseObject27" parent="objects/searchable/area1" index="5" instance=ExtResource("51")]
+position = Vector2(278, -1356)
+
+[node name="BaseObject28" parent="objects/searchable/area1" index="6" instance=ExtResource("51")]
+position = Vector2(443, -1264)
+
+[node name="BaseObject29" parent="objects/searchable/area1" index="7" instance=ExtResource("51")]
+position = Vector2(-267, -744)
+
+[node name="BaseObject30" parent="objects/searchable/area1" index="8" instance=ExtResource("51")]
+position = Vector2(-438, -610)
+
+[node name="BaseObject31" parent="objects/searchable/area1" index="9" instance=ExtResource("51")]
+position = Vector2(-600, -1238)
+
+[node name="BaseObject32" parent="objects/searchable/area1" index="10" instance=ExtResource("51")]
+position = Vector2(-1022, -1038)
+
+[node name="BaseObject33" parent="objects/searchable/area1" index="11" instance=ExtResource("51")]
+position = Vector2(-1752, -96)
+
+[node name="BaseObject34" parent="objects/searchable/area1" index="12" instance=ExtResource("51")]
+position = Vector2(-3291, -1173)
+
+[node name="BaseObject35" parent="objects/searchable/area1" index="13" instance=ExtResource("51")]
+position = Vector2(-2410, -1937)
+
+[node name="BaseObject36" parent="objects/searchable/area1" index="14" instance=ExtResource("51")]
+position = Vector2(-1401, -2067)
+
+[node name="BaseObject40" parent="objects/searchable/area1" index="15" instance=ExtResource("52")]
+position = Vector2(617, -2419)
+
+[node name="BaseObject49" parent="objects/searchable/area1" index="16" instance=ExtResource("53")]
+position = Vector2(-3990, -1440)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject50" parent="objects/searchable/area1" index="17" instance=ExtResource("54")]
+position = Vector2(-1976, -758)
+
+[node name="BaseObject51" parent="objects/searchable/area1" index="18" instance=ExtResource("54")]
+position = Vector2(-3038, -2108)
+
+[node name="BaseObject53" parent="objects/searchable/area1" index="19" instance=ExtResource("50")]
+position = Vector2(-1311, -1943)
+
+[node name="BaseObject54" parent="objects/searchable/area1" index="20" instance=ExtResource("49")]
+position = Vector2(-1033, -1632)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject56" parent="objects/searchable/area1" index="21" instance=ExtResource("50")]
+position = Vector2(205, -661)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject57" parent="objects/searchable/area1" index="22" instance=ExtResource("50")]
+position = Vector2(1405, -1720)
+
+[node name="BaseObject58" parent="objects/searchable/area1" index="23" instance=ExtResource("54")]
+position = Vector2(1739, -1673)
+
+[node name="BaseObject59" parent="objects/searchable/area1" index="24" instance=ExtResource("49")]
+position = Vector2(2144, -1967)
+
+[node name="BaseObject89" parent="objects/searchable/area1" index="25" instance=ExtResource("55")]
+position = Vector2(-1070, -2353)
+
+[node name="BaseObject91" parent="objects/searchable/area1" index="26" instance=ExtResource("56")]
+position = Vector2(-372, -2479)
+
+[node name="BaseObject92" parent="objects/searchable/area1" index="27" instance=ExtResource("57")]
+position = Vector2(-126, -2230)
+
+[node name="BaseObject93" parent="objects/searchable/area1" index="28" instance=ExtResource("55")]
+position = Vector2(32, -1726)
+
+[node name="BaseObject98" parent="objects/searchable/area1" index="29" instance=ExtResource("56")]
+position = Vector2(-748, -548)
+
+[node name="BaseObject99" parent="objects/searchable/area1" index="30" instance=ExtResource("58")]
+position = Vector2(-909, -627)
+
+[node name="BaseObject100" parent="objects/searchable/area1" index="31" instance=ExtResource("57")]
+position = Vector2(-1190, 371)
+
+[node name="BaseObject101" parent="objects/searchable/area1" index="32" instance=ExtResource("57")]
+position = Vector2(-3162, -1591)
+
+[node name="BaseObject102" parent="objects/searchable/area1" index="33" instance=ExtResource("59")]
+position = Vector2(-1483, -675)
+
+[node name="BaseObject103" parent="objects/searchable/area1" index="34" instance=ExtResource("60")]
+position = Vector2(-2089, -785)
+
+[node name="BaseObject104" parent="objects/searchable/area1" index="35" instance=ExtResource("61")]
+position = Vector2(-2897, -1455)
+
+[node name="BaseObject105" parent="objects/searchable/area1" index="36" instance=ExtResource("62")]
+position = Vector2(-3621, -1173)
+
+[node name="BaseObject106" parent="objects/searchable/area1" index="37" instance=ExtResource("63")]
+position = Vector2(-3541, -1087)
+
+[node name="BaseObject108" parent="objects/searchable/area1" index="38" instance=ExtResource("60")]
+position = Vector2(-2887, -1880)
+
+[node name="BaseObject109" parent="objects/searchable/area1" index="39" instance=ExtResource("60")]
+position = Vector2(-4311, -1633)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject111" parent="objects/searchable/area1" index="40" instance=ExtResource("60")]
+position = Vector2(-2050, -1799)
+
+[node name="BaseObject129" parent="objects/searchable/area1" index="41" instance=ExtResource("52")]
+position = Vector2(-37, -2456)
+
+[node name="BaseObject131" parent="objects/searchable/area1" index="42" instance=ExtResource("60")]
+position = Vector2(994, -2388)
+
+[node name="BaseObject132" parent="objects/searchable/area1" index="43" instance=ExtResource("60")]
+position = Vector2(1911, -1558)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject133" parent="objects/searchable/area1" index="44" instance=ExtResource("61")]
+position = Vector2(2057, -1558)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject175" parent="objects/searchable/area1" index="45" instance=ExtResource("64")]
+position = Vector2(471, -2497)
+
+[node name="BaseObject176" parent="objects/searchable/area1" index="46" instance=ExtResource("65")]
+position = Vector2(-105, -2552)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject177" parent="objects/searchable/area1" index="47" instance=ExtResource("65")]
+position = Vector2(-233, -2429)
+
+[node name="BaseObject179" parent="objects/searchable/area1" index="48" instance=ExtResource("66")]
+position = Vector2(-792, -2374)
+
+[node name="BaseObject186" parent="objects/searchable/area1" index="49" instance=ExtResource("67")]
+position = Vector2(1368, -2011)
+
+[node name="BaseObject187" parent="objects/searchable/area1" index="50" instance=ExtResource("67")]
+position = Vector2(1724, -1918)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject188" parent="objects/searchable/area1" index="51" instance=ExtResource("68")]
+position = Vector2(1510, -1830)
+
+[node name="BaseObject189" parent="objects/searchable/area1" index="52" instance=ExtResource("68")]
+position = Vector2(1234, -1721)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject190" parent="objects/searchable/area1" index="53" instance=ExtResource("68")]
+position = Vector2(-92, -1235)
+
+[node name="BaseObject192" parent="objects/searchable/area1" index="54" instance=ExtResource("67")]
+position = Vector2(237, -2058)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject194" parent="objects/searchable/area1" index="55" instance=ExtResource("68")]
+position = Vector2(-359, -1932)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject195" parent="objects/searchable/area1" index="56" instance=ExtResource("69")]
+position = Vector2(-62, -2035)
+
+[node name="BaseObject196" parent="objects/searchable/area1" index="57" instance=ExtResource("69")]
+position = Vector2(977, -2188)
+
+[node name="BaseObject197" parent="objects/searchable/area1" index="58" instance=ExtResource("69")]
+position = Vector2(997, -1617)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject198" parent="objects/searchable/area1" index="59" instance=ExtResource("69")]
+position = Vector2(-23, -888)
+
+[node name="BaseObject199" parent="objects/searchable/area1" index="60" instance=ExtResource("70")]
+position = Vector2(-559, -485)
+
+[node name="BaseObject200" parent="objects/searchable/area1" index="61" instance=ExtResource("70")]
+position = Vector2(-305, -357)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject201" parent="objects/searchable/area1" index="62" instance=ExtResource("71")]
+position = Vector2(-620, -691)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject202" parent="objects/searchable/area1" index="63" instance=ExtResource("72")]
+position = Vector2(155, -1580)
+
+[node name="BaseObject203" parent="objects/searchable/area1" index="64" instance=ExtResource("72")]
+position = Vector2(548, -899)
+
+[node name="BaseObject204" parent="objects/searchable/area1" index="65" instance=ExtResource("67")]
+position = Vector2(300, -927)
+
+[node name="BaseObject207" parent="objects/searchable/area1" index="66" instance=ExtResource("68")]
+position = Vector2(519, -1061)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject208" parent="objects/searchable/area1" index="67" instance=ExtResource("73")]
+position = Vector2(121, -1094)
+
+[node name="BaseObject209" parent="objects/searchable/area1" index="68" instance=ExtResource("74")]
+position = Vector2(64, -1237)
+
+[node name="BaseObject210" parent="objects/searchable/area1" index="69" instance=ExtResource("73")]
+position = Vector2(607, -1804)
+
+[node name="BaseObject211" parent="objects/searchable/area1" index="70" instance=ExtResource("73")]
+position = Vector2(984, -2028)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject212" parent="objects/searchable/area1" index="71" instance=ExtResource("73")]
+position = Vector2(447, -2369)
+
+[node name="BaseObject214" parent="objects/searchable/area1" index="72" instance=ExtResource("68")]
+position = Vector2(2313, -1882)
+
+[node name="BaseObject224" parent="objects/searchable/area1" index="73" instance=ExtResource("72")]
+position = Vector2(-1789, -975)
+
+[node name="BaseObject225" parent="objects/searchable/area1" index="74" instance=ExtResource("75")]
+position = Vector2(-1991, -1121)
+
+[node name="BaseObject226" parent="objects/searchable/area1" index="75" instance=ExtResource("75")]
+position = Vector2(-2891, -1692)
+
+[node name="BaseObject239" parent="objects/searchable/area1" index="76" instance=ExtResource("51")]
+position = Vector2(1165, -1140)
+
+[node name="BaseObject240" parent="objects/searchable/area1" index="77" instance=ExtResource("51")]
+position = Vector2(1554, -1430)
+
+[node name="BaseObject241" parent="objects/searchable/area1" index="78" instance=ExtResource("76")]
+position = Vector2(1036, -1404)
+
+[node name="BaseObject242" parent="objects/searchable/area1" index="79" instance=ExtResource("50")]
+position = Vector2(1472, -1338)
+
+[node name="BaseObject243" parent="objects/searchable/area1" index="80" instance=ExtResource("49")]
+position = Vector2(1269, -1374)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject244" parent="objects/searchable/area1" index="81" instance=ExtResource("65")]
+position = Vector2(-859, 129)
+
+[node name="BaseObject245" parent="objects/searchable/area1" index="82" instance=ExtResource("64")]
+position = Vector2(-976, 169)
+
+[node name="BaseObject246" parent="objects/searchable/area1" index="83" instance=ExtResource("52")]
+position = Vector2(-1715, 18)
+
+[node name="BaseObject247" parent="objects/searchable/area1" index="84" instance=ExtResource("71")]
+position = Vector2(-1541, -840)
+
+[node name="BaseObject248" parent="objects/searchable/area1" index="85" instance=ExtResource("64")]
+position = Vector2(-1831, -799)
+
+[node name="BaseObject249" parent="objects/searchable/area1" index="86" instance=ExtResource("64")]
+position = Vector2(-2095, -677)
+
+[node name="BaseObject250" parent="objects/searchable/area1" index="87" instance=ExtResource("64")]
+position = Vector2(-2213, -742)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject251" parent="objects/searchable/area1" index="88" instance=ExtResource("77")]
+position = Vector2(-2300, -869)
+
+[node name="BaseObject252" parent="objects/searchable/area1" index="89" instance=ExtResource("54")]
+position = Vector2(-2411, -1462)
+
+[node name="BaseObject253" parent="objects/searchable/area1" index="90" instance=ExtResource("52")]
+position = Vector2(-2269, -1366)
+
+[node name="BaseObject254" parent="objects/searchable/area1" index="91" instance=ExtResource("70")]
+position = Vector2(-2459, -1274)
+
+[node name="BaseObject262" parent="objects/searchable/area1" index="92" instance=ExtResource("78")]
+position = Vector2(-1437, -2364)
+
+[node name="BaseObject263" parent="objects/searchable/area1" index="93" instance=ExtResource("79")]
+position = Vector2(-1231, -2484)
+
+[node name="BaseObject306" parent="objects/searchable/area1" index="94" instance=ExtResource("70")]
+position = Vector2(-4474, -1533)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject308" parent="objects/searchable/area1" index="95" instance=ExtResource("64")]
+position = Vector2(-4202, -1683)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject310" parent="objects/searchable/area1" index="96" instance=ExtResource("51")]
+position = Vector2(-4058, -1658)
+
+[node name="BaseObject311" parent="objects/searchable/area1" index="97" instance=ExtResource("66")]
+position = Vector2(-3886, -1270)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject313" parent="objects/searchable/area1" index="98" instance=ExtResource("65")]
+position = Vector2(-3649, -1315)
+
+[node name="BaseObject314" parent="objects/searchable/area1" index="99" instance=ExtResource("64")]
+position = Vector2(-3556, -1381)
+
+[node name="BaseObject315" parent="objects/searchable/area1" index="100" instance=ExtResource("64")]
+position = Vector2(-3441, -1243)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject316" parent="objects/searchable/area1" index="101" instance=ExtResource("70")]
+position = Vector2(-2932, -1096)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject317" parent="objects/searchable/area1" index="102" instance=ExtResource("77")]
+position = Vector2(-2711, -1086)
+
+[node name="BaseObject318" parent="objects/searchable/area1" index="103" instance=ExtResource("64")]
+position = Vector2(-2571, -1034)
+
+[node name="BaseObject319" parent="objects/searchable/area1" index="104" instance=ExtResource("64")]
+position = Vector2(-2511, -929)
+
+[node name="BaseObject320" parent="objects/searchable/area1" index="105" instance=ExtResource("65")]
+position = Vector2(-2385, -1070)
+
+[node name="BaseObject321" parent="objects/searchable/area1" index="106" instance=ExtResource("66")]
+position = Vector2(-2792, -1516)
+
+[node name="BaseObject322" parent="objects/searchable/area1" index="107" instance=ExtResource("64")]
+position = Vector2(-2760, -1408)
+
+[node name="BaseObject323" parent="objects/searchable/area1" index="108" instance=ExtResource("64")]
+position = Vector2(-1872, -1255)
+
+[node name="BaseObject324" parent="objects/searchable/area1" index="109" instance=ExtResource("65")]
+position = Vector2(-1952, -1568)
+
+[node name="BaseObject326" parent="objects/searchable/area1" index="110" instance=ExtResource("66")]
+position = Vector2(-1554, -1256)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject327" parent="objects/searchable/area1" index="111" instance=ExtResource("64")]
+position = Vector2(-1555, -1181)
+
+[node name="BaseObject328" parent="objects/searchable/area1" index="112" instance=ExtResource("60")]
+position = Vector2(-1265, -1535)
+
+[node name="BaseObject329" parent="objects/searchable/area1" index="113" instance=ExtResource("64")]
+position = Vector2(-1301, -1657)
+
+[node name="BaseObject330" parent="objects/searchable/area1" index="114" instance=ExtResource("64")]
+position = Vector2(-1148, -852)
+
+[node name="BaseObject331" parent="objects/searchable/area1" index="115" instance=ExtResource("64")]
+position = Vector2(-1243, -561)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject332" parent="objects/searchable/area1" index="116" instance=ExtResource("65")]
+position = Vector2(-844, -786)
+
+[node name="BaseObject333" parent="objects/searchable/area1" index="117" instance=ExtResource("65")]
+position = Vector2(-345, -1002)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject334" parent="objects/searchable/area1" index="118" instance=ExtResource("64")]
+position = Vector2(-397, -1111)
+
+[node name="BaseObject335" parent="objects/searchable/area1" index="119" instance=ExtResource("70")]
+position = Vector2(-738, -1042)
+
+[node name="BaseObject336" parent="objects/searchable/area1" index="120" instance=ExtResource("64")]
+position = Vector2(-896, -1302)
+
+[node name="BaseObject337" parent="objects/searchable/area1" index="121" instance=ExtResource("64")]
+position = Vector2(-782, -1454)
+
+[node name="BaseObject338" parent="objects/searchable/area1" index="122" instance=ExtResource("66")]
+position = Vector2(-320, -1577)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject339" parent="objects/searchable/area1" index="123" instance=ExtResource("66")]
+position = Vector2(795, -2272)
+
+[node name="BaseObject340" parent="objects/searchable/area1" index="124" instance=ExtResource("75")]
+position = Vector2(845, -1854)
+
+[node name="BaseObject341" parent="objects/searchable/area1" index="125" instance=ExtResource("80")]
+position = Vector2(-1106, -447)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject342" parent="objects/searchable/area1" index="126" instance=ExtResource("74")]
+position = Vector2(-1284, 342)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject358" parent="objects/searchable/area1" index="127" instance=ExtResource("80")]
+position = Vector2(-1212, -1172)
+
+[node name="BaseObject359" parent="objects/searchable/area1" index="128" instance=ExtResource("74")]
+position = Vector2(-439, -1332)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject363" parent="objects/searchable/area1" index="129" instance=ExtResource("75")]
+position = Vector2(-2338, -1821)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject364" parent="objects/searchable/area1" index="130" instance=ExtResource("64")]
+position = Vector2(-2472, -1789)
+
+[node name="BaseObject365" parent="objects/searchable/area1" index="131" instance=ExtResource("64")]
+position = Vector2(-2320, -1754)
+
+[node name="BaseObject366" parent="objects/searchable/area1" index="132" instance=ExtResource("71")]
+position = Vector2(-3027, -1963)
+
+[node name="BaseObject379" parent="objects/searchable/area1" index="133" instance=ExtResource("81")]
+position = Vector2(-301, -2177)
+
+[node name="BaseObject41" parent="objects/searchable/area1" index="134" instance=ExtResource("54")]
+position = Vector2(866, -2606)
+
+[node name="BaseObject52" parent="objects/searchable/area1" index="135" instance=ExtResource("50")]
+position = Vector2(-1617, -2576)
+
+[node name="BaseObject84" parent="objects/searchable/area1" index="136" instance=ExtResource("55")]
+position = Vector2(-2771, -2279)
+
+[node name="BaseObject85" parent="objects/searchable/area1" index="137" instance=ExtResource("82")]
+position = Vector2(-2132, -2176)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject86" parent="objects/searchable/area1" index="138" instance=ExtResource("55")]
+position = Vector2(-2079, -3076)
+
+[node name="BaseObject87" parent="objects/searchable/area1" index="139" instance=ExtResource("57")]
+position = Vector2(-1978, -3089)
+
+[node name="BaseObject88" parent="objects/searchable/area1" index="140" instance=ExtResource("56")]
+position = Vector2(-1377, -2559)
+
+[node name="BaseObject90" parent="objects/searchable/area1" index="141" instance=ExtResource("57")]
+position = Vector2(-899, -1851)
+
+[node name="BaseObject94" parent="objects/searchable/area1" index="142" instance=ExtResource("55")]
+position = Vector2(32, -2699)
+
+[node name="BaseObject95" parent="objects/searchable/area1" index="143" instance=ExtResource("56")]
+position = Vector2(-140, -2854)
+
+[node name="BaseObject112" parent="objects/searchable/area1" index="144" instance=ExtResource("79")]
+position = Vector2(-1965, -2434)
+
+[node name="BaseObject113" parent="objects/searchable/area1" index="145" instance=ExtResource("62")]
+position = Vector2(-2025, -2642)
+
+[node name="BaseObject114" parent="objects/searchable/area1" index="146" instance=ExtResource("59")]
+position = Vector2(-2575, -2888)
+
+[node name="BaseObject125" parent="objects/searchable/area1" index="147" instance=ExtResource("83")]
+position = Vector2(8, -2975)
+
+[node name="BaseObject126" parent="objects/searchable/area1" index="148" instance=ExtResource("76")]
+position = Vector2(-305, -2837)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject127" parent="objects/searchable/area1" index="149" instance=ExtResource("57")]
+position = Vector2(57, -3076)
+
+[node name="BaseObject128" parent="objects/searchable/area1" index="150" instance=ExtResource("62")]
+position = Vector2(-401, -2705)
+
+[node name="BaseObject130" parent="objects/searchable/area1" index="151" instance=ExtResource("61")]
+position = Vector2(366, -2795)
+
+[node name="BaseObject171" parent="objects/searchable/area1" index="152" instance=ExtResource("77")]
+position = Vector2(-10, -2829)
+
+[node name="BaseObject172" parent="objects/searchable/area1" index="153" instance=ExtResource("77")]
+position = Vector2(212, -2853)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject173" parent="objects/searchable/area1" index="154" instance=ExtResource("84")]
+position = Vector2(-129, -2983)
+
+[node name="BaseObject174" parent="objects/searchable/area1" index="155" instance=ExtResource("65")]
+position = Vector2(558, -2603)
+
+[node name="BaseObject178" parent="objects/searchable/area1" index="156" instance=ExtResource("70")]
+position = Vector2(-640, -2599)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject182" parent="objects/searchable/area1" index="157" instance=ExtResource("75")]
+position = Vector2(717, -2645)
+
+[node name="BaseObject191" parent="objects/searchable/area1" index="158" instance=ExtResource("67")]
+position = Vector2(-679, -1658)
+
+[node name="BaseObject205" parent="objects/searchable/area1" index="159" instance=ExtResource("68")]
+position = Vector2(813, -973)
+
+[node name="BaseObject206" parent="objects/searchable/area1" index="160" instance=ExtResource("67")]
+position = Vector2(685, -1244)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject213" parent="objects/searchable/area1" index="161" instance=ExtResource("67")]
+position = Vector2(2021, -1744)
+
+[node name="BaseObject215" parent="objects/searchable/area1" index="162" instance=ExtResource("68")]
+position = Vector2(-28, -3035)
+
+[node name="BaseObject255" parent="objects/searchable/area1" index="163" instance=ExtResource("75")]
+position = Vector2(-1134, -2701)
+
+[node name="BaseObject256" parent="objects/searchable/area1" index="164" instance=ExtResource("60")]
+position = Vector2(-1372, -2765)
+
+[node name="BaseObject257" parent="objects/searchable/area1" index="165" instance=ExtResource("61")]
+position = Vector2(-1676, -2977)
+
+[node name="BaseObject258" parent="objects/searchable/area1" index="166" instance=ExtResource("54")]
+position = Vector2(-1937, -2913)
+
+[node name="BaseObject264" parent="objects/searchable/area1" index="167" instance=ExtResource("65")]
+position = Vector2(-2141, -2805)
+
+[node name="BaseObject266" parent="objects/searchable/area1" index="168" instance=ExtResource("77")]
+position = Vector2(-2389, -2966)
+
+[node name="BaseObject267" parent="objects/searchable/area1" index="169" instance=ExtResource("84")]
+position = Vector2(-2662, -3107)
+
+[node name="BaseObject269" parent="objects/searchable/area1" index="170" instance=ExtResource("77")]
+position = Vector2(-2747, -2689)
+
+[node name="BaseObject270" parent="objects/searchable/area1" index="171" instance=ExtResource("66")]
+position = Vector2(-2511, -2462)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject325" parent="objects/searchable/area1" index="172" instance=ExtResource("70")]
+position = Vector2(-1749, -1590)
+
+[node name="BaseObject353" parent="objects/searchable/area1" index="173" instance=ExtResource("74")]
+position = Vector2(-2446, -3189)
+
+[node name="BaseObject354" parent="objects/searchable/area1" index="174" instance=ExtResource("74")]
+position = Vector2(-2702, -2756)
+
+[node name="BaseObject355" parent="objects/searchable/area1" index="175" instance=ExtResource("74")]
+position = Vector2(-2223, -2487)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject356" parent="objects/searchable/area1" index="176" instance=ExtResource("74")]
+position = Vector2(-2016, -2092)
+
+[node name="BaseObject357" parent="objects/searchable/area1" index="177" instance=ExtResource("80")]
+position = Vector2(-1523, -1805)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject360" parent="objects/searchable/area1" index="178" instance=ExtResource("75")]
+position = Vector2(-1837, -2526)
+
+[node name="BaseObject361" parent="objects/searchable/area1" index="179" instance=ExtResource("80")]
+position = Vector2(-1885, -2636)
+
+[node name="BaseObject362" parent="objects/searchable/area1" index="180" instance=ExtResource("75")]
+position = Vector2(-1723, -2109)
+
+[node name="BaseObject376" parent="objects/searchable/area1" index="181" instance=ExtResource("84")]
+position = Vector2(-1712, -1764)
+
+[node name="BaseObject377" parent="objects/searchable/area1" index="182" instance=ExtResource("85")]
+position = Vector2(-817, -2167)
+
+[node name="BaseObject378" parent="objects/searchable/area1" index="183" instance=ExtResource("74")]
+position = Vector2(-914, -2205)
+
+[node name="BaseObject9" parent="objects/searchable/area1" index="184" instance=ExtResource("80")]
+position = Vector2(-2969, -2393)
+
+[node name="BaseObject10" parent="objects/searchable/area1" index="185" instance=ExtResource("57")]
+position = Vector2(-2825, -2378)
+
+[node name="BaseObject96" parent="objects/searchable/area1" index="186" instance=ExtResource("58")]
+position = Vector2(667, -1609)
+
+[node name="BaseObject97" parent="objects/searchable/area1" index="187" instance=ExtResource("56")]
+position = Vector2(627, -1545)
+
+[node name="BaseObject107" parent="objects/searchable/area1" index="188" instance=ExtResource("79")]
+position = Vector2(-3370, -1736)
+
+[node name="BaseObject110" parent="objects/searchable/area1" index="189" instance=ExtResource("83")]
+position = Vector2(-3800, -2151)
+
+[node name="BaseObject193" parent="objects/searchable/area1" index="190" instance=ExtResource("68")]
+position = Vector2(-102, -1733)
+
+[node name="BaseObject265" parent="objects/searchable/area1" index="191" instance=ExtResource("65")]
+position = Vector2(-2257, -2629)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject307" parent="objects/searchable/area1" index="192" instance=ExtResource("64")]
+position = Vector2(-4331, -1783)
+
+[node name="BaseObject312" parent="objects/searchable/area1" index="193" instance=ExtResource("64")]
+position = Vector2(-4144, -1355)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject367" parent="objects/searchable/area1" index="194" instance=ExtResource("66")]
+position = Vector2(-3633, -1771)
+
+[node name="BaseObject368" parent="objects/searchable/area1" index="195" instance=ExtResource("75")]
+position = Vector2(-3757, -2020)
+
+[node name="BaseObject369" parent="objects/searchable/area1" index="196" instance=ExtResource("86")]
+position = Vector2(-3630, -2036)
+
+[node name="BaseObject370" parent="objects/searchable/area1" index="197" instance=ExtResource("57")]
+position = Vector2(-4237, -1953)
+
+[node name="BaseObject309" parent="objects/searchable/area1" index="198" instance=ExtResource("64")]
+position = Vector2(-4277, -1417)
+
+[node name="BaseObject" parent="objects/searchable/area1" index="199" instance=ExtResource("87")]
+position = Vector2(-2966, -2622)
+
+[node name="BaseObject2" parent="objects/searchable/area1" index="200" instance=ExtResource("88")]
+position = Vector2(1780, -1414)
+
+[node name="area2" type="Node2D" parent="objects/searchable" index="1"]
+y_sort_enabled = true
+script = ExtResource("48")
+location = "mount_gemma"
+area_id = 2
+
+[node name="BaseObject23" parent="objects/searchable/area2" index="0" instance=ExtResource("50")]
+position = Vector2(-5249, -2044)
+
+[node name="Sprite2D" parent="objects/searchable/area2/BaseObject23" index="0"]
+texture = ExtResource("89")
+
+[node name="Label" parent="objects/searchable/area2/BaseObject23" index="2"]
+text = "Index: 0"
+
+[node name="BaseObject24" parent="objects/searchable/area2" index="1" instance=ExtResource("49")]
+position = Vector2(-4366, -2440)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject37" parent="objects/searchable/area2" index="2" instance=ExtResource("51")]
+position = Vector2(-3431, -2912)
+
+[node name="BaseObject38" parent="objects/searchable/area2" index="3" instance=ExtResource("51")]
+position = Vector2(-3835, -3514)
+
+[node name="BaseObject46" parent="objects/searchable/area2" index="4" instance=ExtResource("52")]
+position = Vector2(-4207, -2953)
+
+[node name="BaseObject47" parent="objects/searchable/area2" index="5" instance=ExtResource("54")]
+position = Vector2(-4681, -2925)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject48" parent="objects/searchable/area2" index="6" instance=ExtResource("52")]
+position = Vector2(-4031, -2438)
+
+[node name="BaseObject72" parent="objects/searchable/area2" index="7" instance=ExtResource("56")]
+position = Vector2(-2736, -3445)
+
+[node name="BaseObject73" parent="objects/searchable/area2" index="8" instance=ExtResource("57")]
+position = Vector2(-2768, -3340)
+
+[node name="BaseObject74" parent="objects/searchable/area2" index="9" instance=ExtResource("55")]
+position = Vector2(-3923, -3425)
+
+[node name="BaseObject75" parent="objects/searchable/area2" index="10" instance=ExtResource("55")]
+position = Vector2(-4067, -2749)
+
+[node name="BaseObject76" parent="objects/searchable/area2" index="11" instance=ExtResource("57")]
+position = Vector2(-4903, -2535)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject77" parent="objects/searchable/area2" index="12" instance=ExtResource("58")]
+position = Vector2(-4921, -2068)
+
+[node name="BaseObject78" parent="objects/searchable/area2" index="13" instance=ExtResource("55")]
+position = Vector2(-4642, -2132)
+
+[node name="BaseObject79" parent="objects/searchable/area2" index="14" instance=ExtResource("82")]
+position = Vector2(-4852, -1744)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject81" parent="objects/searchable/area2" index="15" instance=ExtResource("58")]
+position = Vector2(-5735, -2644)
+
+[node name="BaseObject82" parent="objects/searchable/area2" index="16" instance=ExtResource("55")]
+position = Vector2(-5584, -2641)
+
+[node name="BaseObject83" parent="objects/searchable/area2" index="17" instance=ExtResource("56")]
+position = Vector2(-5432, -2087)
+
+[node name="BaseObject117" parent="objects/searchable/area2" index="18" instance=ExtResource("61")]
+position = Vector2(-3073, -3670)
+
+[node name="BaseObject118" parent="objects/searchable/area2" index="19" instance=ExtResource("60")]
+position = Vector2(-3635, -2993)
+
+[node name="BaseObject119" parent="objects/searchable/area2" index="20" instance=ExtResource("59")]
+position = Vector2(-3028, -2847)
+
+[node name="BaseObject120" parent="objects/searchable/area2" index="21" instance=ExtResource("76")]
+position = Vector2(-3663, -3468)
+
+[node name="BaseObject121" parent="objects/searchable/area2" index="22" instance=ExtResource("83")]
+position = Vector2(-4059, -3471)
+
+[node name="BaseObject122" parent="objects/searchable/area2" index="23" instance=ExtResource("56")]
+position = Vector2(-4019, -3387)
+
+[node name="BaseObject123" parent="objects/searchable/area2" index="24" instance=ExtResource("61")]
+position = Vector2(-4260, -3326)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject124" parent="objects/searchable/area2" index="25" instance=ExtResource("59")]
+position = Vector2(-5595, -2426)
+
+[node name="BaseObject216" parent="objects/searchable/area2" index="26" instance=ExtResource("68")]
+position = Vector2(-4843, -3133)
+
+[node name="BaseObject229" parent="objects/searchable/area2" index="27" instance=ExtResource("64")]
+position = Vector2(-3003, -3420)
+
+[node name="BaseObject230" parent="objects/searchable/area2" index="28" instance=ExtResource("64")]
+position = Vector2(-3073, -3335)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject231" parent="objects/searchable/area2" index="29" instance=ExtResource("64")]
+position = Vector2(-3204, -3570)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject232" parent="objects/searchable/area2" index="30" instance=ExtResource("64")]
+position = Vector2(-3327, -3440)
+
+[node name="BaseObject233" parent="objects/searchable/area2" index="31" instance=ExtResource("75")]
+position = Vector2(-3549, -3282)
+
+[node name="BaseObject234" parent="objects/searchable/area2" index="32" instance=ExtResource("90")]
+position = Vector2(-3117, -3600)
+
+[node name="BaseObject235" parent="objects/searchable/area2" index="33" instance=ExtResource("90")]
+position = Vector2(-3237, -3484)
+
+[node name="BaseObject236" parent="objects/searchable/area2" index="34" instance=ExtResource("90")]
+position = Vector2(-4314, -2948)
+
+[node name="BaseObject237" parent="objects/searchable/area2" index="35" instance=ExtResource("90")]
+position = Vector2(-4193, -2879)
+
+[node name="BaseObject259" parent="objects/searchable/area2" index="36" instance=ExtResource("58")]
+position = Vector2(-4578, -2626)
+
+[node name="BaseObject260" parent="objects/searchable/area2" index="37" instance=ExtResource("56")]
+position = Vector2(-4546, -2487)
+
+[node name="BaseObject268" parent="objects/searchable/area2" index="38" instance=ExtResource("85")]
+position = Vector2(-2916, -3017)
+
+[node name="BaseObject272" parent="objects/searchable/area2" index="39" instance=ExtResource("64")]
+position = Vector2(-2984, -3067)
+
+[node name="BaseObject273" parent="objects/searchable/area2" index="40" instance=ExtResource("64")]
+position = Vector2(-3355, -2811)
+
+[node name="BaseObject274" parent="objects/searchable/area2" index="41" instance=ExtResource("64")]
+position = Vector2(-3574, -3075)
+
+[node name="BaseObject275" parent="objects/searchable/area2" index="42" instance=ExtResource("64")]
+position = Vector2(-3622, -3120)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject277" parent="objects/searchable/area2" index="43" instance=ExtResource("77")]
+position = Vector2(-3955, -3110)
+
+[node name="BaseObject278" parent="objects/searchable/area2" index="44" instance=ExtResource("65")]
+position = Vector2(-4033, -2922)
+
+[node name="BaseObject279" parent="objects/searchable/area2" index="45" instance=ExtResource("64")]
+position = Vector2(-3958, -2886)
+
+[node name="BaseObject280" parent="objects/searchable/area2" index="46" instance=ExtResource("65")]
+position = Vector2(-4210, -2310)
+
+[node name="BaseObject281" parent="objects/searchable/area2" index="47" instance=ExtResource("70")]
+position = Vector2(-4109, -2477)
+
+[node name="BaseObject282" parent="objects/searchable/area2" index="48" instance=ExtResource("64")]
+position = Vector2(-3992, -3571)
+
+[node name="BaseObject283" parent="objects/searchable/area2" index="49" instance=ExtResource("64")]
+position = Vector2(-4047, -3504)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject284" parent="objects/searchable/area2" index="50" instance=ExtResource("64")]
+position = Vector2(-4245, -3440)
+
+[node name="BaseObject285" parent="objects/searchable/area2" index="51" instance=ExtResource("64")]
+position = Vector2(-4087, -3232)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject286" parent="objects/searchable/area2" index="52" instance=ExtResource("71")]
+position = Vector2(-4590, -3053)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject287" parent="objects/searchable/area2" index="53" instance=ExtResource("65")]
+position = Vector2(-4745, -3116)
+
+[node name="BaseObject288" parent="objects/searchable/area2" index="54" instance=ExtResource("64")]
+position = Vector2(-4644, -2853)
+
+[node name="BaseObject289" parent="objects/searchable/area2" index="55" instance=ExtResource("64")]
+position = Vector2(-5060, -3018)
+
+[node name="BaseObject290" parent="objects/searchable/area2" index="56" instance=ExtResource("77")]
+position = Vector2(-5219, -2959)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject291" parent="objects/searchable/area2" index="57" instance=ExtResource("64")]
+position = Vector2(-5419, -2806)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject292" parent="objects/searchable/area2" index="58" instance=ExtResource("65")]
+position = Vector2(-5480, -2734)
+
+[node name="BaseObject294" parent="objects/searchable/area2" index="59" instance=ExtResource("64")]
+position = Vector2(-5078, -2509)
+
+[node name="BaseObject295" parent="objects/searchable/area2" index="60" instance=ExtResource("66")]
+position = Vector2(-5096, -2638)
+
+[node name="BaseObject299" parent="objects/searchable/area2" index="61" instance=ExtResource("77")]
+position = Vector2(-5218, -2381)
+
+[node name="BaseObject300" parent="objects/searchable/area2" index="62" instance=ExtResource("64")]
+position = Vector2(-5032, -2358)
+
+[node name="BaseObject301" parent="objects/searchable/area2" index="63" instance=ExtResource("64")]
+position = Vector2(-5043, -2210)
+
+[node name="BaseObject302" parent="objects/searchable/area2" index="64" instance=ExtResource("64")]
+position = Vector2(-5174, -1861)
+
+[node name="BaseObject303" parent="objects/searchable/area2" index="65" instance=ExtResource("64")]
+position = Vector2(-5032, -1789)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject304" parent="objects/searchable/area2" index="66" instance=ExtResource("63")]
+position = Vector2(-4632, -1756)
+
+[node name="BaseObject305" parent="objects/searchable/area2" index="67" instance=ExtResource("64")]
+position = Vector2(-4768, -1667)
+
+[node name="BaseObject352" parent="objects/searchable/area2" index="68" instance=ExtResource("74")]
+position = Vector2(-3294, -3637)
+
+[node name="BaseObject371" parent="objects/searchable/area2" index="69" instance=ExtResource("86")]
+position = Vector2(-3168, -2794)
+
+[node name="BaseObject2" parent="objects/searchable/area2" index="70" instance=ExtResource("50")]
+position = Vector2(-3703, -3676)
+
+[node name="BaseObject80" parent="objects/searchable/area2" index="71" instance=ExtResource("82")]
+position = Vector2(-6206, -2430)
+
+[node name="BaseObject228" parent="objects/searchable/area2" index="72" instance=ExtResource("75")]
+position = Vector2(-2602, -3429)
+
+[node name="BaseObject271" parent="objects/searchable/area2" index="73" instance=ExtResource("71")]
+position = Vector2(-3078, -3112)
+
+[node name="BaseObject276" parent="objects/searchable/area2" index="74" instance=ExtResource("64")]
+position = Vector2(-3803, -3220)
+
+[node name="BaseObject293" parent="objects/searchable/area2" index="75" instance=ExtResource("71")]
+position = Vector2(-5683, -2464)
+
+[node name="BaseObject296" parent="objects/searchable/area2" index="76" instance=ExtResource("64")]
+position = Vector2(-6030, -2523)
+
+[node name="BaseObject297" parent="objects/searchable/area2" index="77" instance=ExtResource("64")]
+position = Vector2(-6004, -2271)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject298" parent="objects/searchable/area2" index="78" instance=ExtResource("77")]
+position = Vector2(-5900, -2363)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject5" parent="objects/searchable/area2" index="79" instance=ExtResource("91")]
+position = Vector2(-3527, -3616)
+
+[node name="BaseObject3" parent="objects/searchable/area2" index="80" instance=ExtResource("92")]
+position = Vector2(-5844, -2533)
+
+[node name="BaseObject4" parent="objects/searchable/area2" index="81" instance=ExtResource("93")]
+position = Vector2(-3821, -2789)
+scale = Vector2(-1, 1)
+
+[node name="area3" type="Node2D" parent="objects/searchable" index="2"]
+y_sort_enabled = true
+script = ExtResource("48")
+location = "mount_gemma"
+area_id = 3
+
+[node name="BaseObject" parent="objects/searchable/area3" index="0" instance=ExtResource("49")]
+position = Vector2(-2719, -3973)
+
+[node name="BaseObject4" parent="objects/searchable/area3" index="1" instance=ExtResource("49")]
+position = Vector2(655, -3999)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject5" parent="objects/searchable/area3" index="2" instance=ExtResource("50")]
+position = Vector2(468, -4102)
+
+[node name="BaseObject8" parent="objects/searchable/area3" index="3" instance=ExtResource("50")]
+position = Vector2(1328, -2873)
+
+[node name="BaseObject42" parent="objects/searchable/area3" index="4" instance=ExtResource("53")]
+position = Vector2(1740, -2747)
+
+[node name="BaseObject43" parent="objects/searchable/area3" index="5" instance=ExtResource("52")]
+position = Vector2(1642, -2861)
+
+[node name="BaseObject44" parent="objects/searchable/area3" index="6" instance=ExtResource("54")]
+position = Vector2(1302, -2756)
+
+[node name="BaseObject60" parent="objects/searchable/area3" index="7" instance=ExtResource("56")]
+position = Vector2(2593, -2478)
+
+[node name="BaseObject61" parent="objects/searchable/area3" index="8" instance=ExtResource("82")]
+position = Vector2(2051, -2239)
+
+[node name="BaseObject62" parent="objects/searchable/area3" index="9" instance=ExtResource("59")]
+position = Vector2(1752, -2466)
+
+[node name="BaseObject63" parent="objects/searchable/area3" index="10" instance=ExtResource("58")]
+position = Vector2(2512, -3155)
+
+[node name="BaseObject64" parent="objects/searchable/area3" index="11" instance=ExtResource("55")]
+position = Vector2(958, -3816)
+
+[node name="BaseObject67" parent="objects/searchable/area3" index="12" instance=ExtResource("56")]
+position = Vector2(546, -3809)
+
+[node name="BaseObject115" parent="objects/searchable/area3" index="13" instance=ExtResource("61")]
+position = Vector2(-1985, -3335)
+
+[node name="BaseObject116" parent="objects/searchable/area3" index="14" instance=ExtResource("60")]
+position = Vector2(-1845, -3539)
+
+[node name="BaseObject134" parent="objects/searchable/area3" index="15" instance=ExtResource("70")]
+position = Vector2(2768, -3103)
+
+[node name="BaseObject135" parent="objects/searchable/area3" index="16" instance=ExtResource("65")]
+position = Vector2(2514, -2823)
+
+[node name="BaseObject136" parent="objects/searchable/area3" index="17" instance=ExtResource("71")]
+position = Vector2(2683, -2455)
+
+[node name="BaseObject137" parent="objects/searchable/area3" index="18" instance=ExtResource("66")]
+position = Vector2(1958, -2840)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject138" parent="objects/searchable/area3" index="19" instance=ExtResource("70")]
+position = Vector2(1425, -2975)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject140" parent="objects/searchable/area3" index="20" instance=ExtResource("64")]
+position = Vector2(1564, -3104)
+
+[node name="BaseObject141" parent="objects/searchable/area3" index="21" instance=ExtResource("64")]
+position = Vector2(1713, -2953)
+
+[node name="BaseObject142" parent="objects/searchable/area3" index="22" instance=ExtResource("65")]
+position = Vector2(2092, -2189)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject143" parent="objects/searchable/area3" index="23" instance=ExtResource("77")]
+position = Vector2(2431, -3239)
+
+[node name="BaseObject145" parent="objects/searchable/area3" index="24" instance=ExtResource("70")]
+position = Vector2(1076, -3806)
+
+[node name="BaseObject146" parent="objects/searchable/area3" index="25" instance=ExtResource("64")]
+position = Vector2(1044, -3749)
+
+[node name="BaseObject147" parent="objects/searchable/area3" index="26" instance=ExtResource("71")]
+position = Vector2(783, -3676)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject149" parent="objects/searchable/area3" index="27" instance=ExtResource("64")]
+position = Vector2(344, -4007)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject150" parent="objects/searchable/area3" index="28" instance=ExtResource("64")]
+position = Vector2(497, -3995)
+
+[node name="BaseObject183" parent="objects/searchable/area3" index="29" instance=ExtResource("79")]
+position = Vector2(-958, -3079)
+
+[node name="BaseObject184" parent="objects/searchable/area3" index="30" instance=ExtResource("60")]
+position = Vector2(-755, -2980)
+
+[node name="BaseObject185" parent="objects/searchable/area3" index="31" instance=ExtResource("56")]
+position = Vector2(-910, -2801)
+
+[node name="BaseObject217" parent="objects/searchable/area3" index="32" instance=ExtResource("90")]
+position = Vector2(-539, -3104)
+
+[node name="BaseObject218" parent="objects/searchable/area3" index="33" instance=ExtResource("94")]
+position = Vector2(-293, -3082)
+
+[node name="BaseObject219" parent="objects/searchable/area3" index="34" instance=ExtResource("94")]
+position = Vector2(-170, -3278)
+
+[node name="BaseObject220" parent="objects/searchable/area3" index="35" instance=ExtResource("90")]
+position = Vector2(311, -3379)
+
+[node name="BaseObject227" parent="objects/searchable/area3" index="36" instance=ExtResource("90")]
+position = Vector2(-2609, -3629)
+
+[node name="BaseObject238" parent="objects/searchable/area3" index="37" instance=ExtResource("85")]
+position = Vector2(-2637, -3888)
+
+[node name="BaseObject343" parent="objects/searchable/area3" index="38" instance=ExtResource("74")]
+position = Vector2(1228, -2613)
+
+[node name="BaseObject344" parent="objects/searchable/area3" index="39" instance=ExtResource("80")]
+position = Vector2(1096, -2689)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject345" parent="objects/searchable/area3" index="40" instance=ExtResource("80")]
+position = Vector2(1337, -3505)
+
+[node name="BaseObject346" parent="objects/searchable/area3" index="41" instance=ExtResource("74")]
+position = Vector2(765, -3833)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject349" parent="objects/searchable/area3" index="42" instance=ExtResource("80")]
+position = Vector2(-2971, -3802)
+
+[node name="BaseObject372" parent="objects/searchable/area3" index="43" instance=ExtResource("86")]
+position = Vector2(-2370, -3776)
+
+[node name="BaseObject6" parent="objects/searchable/area3" index="44" instance=ExtResource("50")]
+position = Vector2(1264, -3786)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject7" parent="objects/searchable/area3" index="45" instance=ExtResource("49")]
+position = Vector2(1479, -3736)
+
+[node name="BaseObject39" parent="objects/searchable/area3" index="46" instance=ExtResource("51")]
+position = Vector2(1675, -3623)
+
+[node name="BaseObject139" parent="objects/searchable/area3" index="47" instance=ExtResource("64")]
+position = Vector2(1525, -2804)
+
+[node name="BaseObject144" parent="objects/searchable/area3" index="48" instance=ExtResource("83")]
+position = Vector2(1664, -3505)
+
+[node name="BaseObject148" parent="objects/searchable/area3" index="49" instance=ExtResource("64")]
+position = Vector2(806, -3930)
+
+[node name="BaseObject10" parent="objects/searchable/area3" index="50" instance=ExtResource("95")]
+position = Vector2(2190, -2514)
+
+[node name="BaseObject2" parent="objects/searchable/area3" index="51" instance=ExtResource("96")]
+position = Vector2(1574, -2636)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject3" parent="objects/searchable/area3" index="52" instance=ExtResource("93")]
+position = Vector2(1874, -3563)
+
+[node name="BaseObject9" parent="objects/searchable/area3" index="53" instance=ExtResource("97")]
+position = Vector2(2660, -2892)
+
+[node name="area4" type="Node2D" parent="objects/searchable" index="3"]
+y_sort_enabled = true
+script = ExtResource("48")
+location = "mount_gemma"
+area_id = 4
+
+[node name="BaseObject3" parent="objects/searchable/area4" index="0" instance=ExtResource("50")]
+position = Vector2(-1033, -4035)
+
+[node name="BaseObject65" parent="objects/searchable/area4" index="1" instance=ExtResource("57")]
+position = Vector2(-785, -3340)
+
+[node name="BaseObject66" parent="objects/searchable/area4" index="2" instance=ExtResource("56")]
+position = Vector2(-262, -3661)
+
+[node name="BaseObject68" parent="objects/searchable/area4" index="3" instance=ExtResource("58")]
+position = Vector2(-567, -4170)
+
+[node name="BaseObject70" parent="objects/searchable/area4" index="4" instance=ExtResource("56")]
+position = Vector2(-1407, -3767)
+
+[node name="BaseObject151" parent="objects/searchable/area4" index="5" instance=ExtResource("65")]
+position = Vector2(380, -3870)
+
+[node name="BaseObject152" parent="objects/searchable/area4" index="6" instance=ExtResource("60")]
+position = Vector2(210, -3822)
+
+[node name="BaseObject153" parent="objects/searchable/area4" index="7" instance=ExtResource("76")]
+position = Vector2(167, -3945)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject154" parent="objects/searchable/area4" index="8" instance=ExtResource("64")]
+position = Vector2(61, -3853)
+
+[node name="BaseObject155" parent="objects/searchable/area4" index="9" instance=ExtResource("71")]
+position = Vector2(-55, -3667)
+
+[node name="BaseObject156" parent="objects/searchable/area4" index="10" instance=ExtResource("77")]
+position = Vector2(-728, -3446)
+
+[node name="BaseObject157" parent="objects/searchable/area4" index="11" instance=ExtResource("81")]
+position = Vector2(-776, -4090)
+
+[node name="BaseObject158" parent="objects/searchable/area4" index="12" instance=ExtResource("78")]
+position = Vector2(-274, -4319)
+
+[node name="BaseObject159" parent="objects/searchable/area4" index="13" instance=ExtResource("84")]
+position = Vector2(-694, -3947)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject160" parent="objects/searchable/area4" index="14" instance=ExtResource("85")]
+position = Vector2(-333, -4288)
+
+[node name="BaseObject161" parent="objects/searchable/area4" index="15" instance=ExtResource("85")]
+position = Vector2(-237, -4176)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject169" parent="objects/searchable/area4" index="16" instance=ExtResource("78")]
+position = Vector2(-1599, -3726)
+
+[node name="BaseObject170" parent="objects/searchable/area4" index="17" instance=ExtResource("85")]
+position = Vector2(-1832, -3840)
+
+[node name="BaseObject221" parent="objects/searchable/area4" index="18" instance=ExtResource("90")]
+position = Vector2(-983, -3859)
+
+[node name="BaseObject222" parent="objects/searchable/area4" index="19" instance=ExtResource("94")]
+position = Vector2(-911, -3829)
+
+[node name="BaseObject347" parent="objects/searchable/area4" index="20" instance=ExtResource("80")]
+position = Vector2(-47, -3785)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject373" parent="objects/searchable/area4" index="21" instance=ExtResource("86")]
+position = Vector2(-1676, -3886)
+
+[node name="BaseObject69" parent="objects/searchable/area4" index="22" instance=ExtResource("57")]
+position = Vector2(-858, -4639)
+
+[node name="BaseObject163" parent="objects/searchable/area4" index="23" instance=ExtResource("61")]
+position = Vector2(-1199, -4470)
+
+[node name="BaseObject55" parent="objects/searchable/area4" index="24" instance=ExtResource("98")]
+position = Vector2(-2048, -5136)
+
+[node name="BaseObject180" parent="objects/searchable/area4" index="25" instance=ExtResource("78")]
+position = Vector2(-1840, -4767)
+
+[node name="BaseObject181" parent="objects/searchable/area4" index="26" instance=ExtResource("81")]
+position = Vector2(-1828, -5057)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject375" parent="objects/searchable/area4" index="27" instance=ExtResource("57")]
+position = Vector2(-1733, -4703)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject449" parent="objects/searchable/area4" index="28" instance=ExtResource("99")]
+position = Vector2(-1254, -4714)
+
+[node name="BaseObject" parent="objects/searchable/area4" index="29" instance=ExtResource("100")]
+position = Vector2(-2562, -4279)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject2" parent="objects/searchable/area4" index="30" instance=ExtResource("57")]
+position = Vector2(-883, -4133)
+
+[node name="BaseObject71" parent="objects/searchable/area4" index="31" instance=ExtResource("58")]
+position = Vector2(-2422, -4136)
+
+[node name="BaseObject166" parent="objects/searchable/area4" index="32" instance=ExtResource("81")]
+position = Vector2(-2422, -4323)
+
+[node name="BaseObject167" parent="objects/searchable/area4" index="33" instance=ExtResource("84")]
+position = Vector2(-2337, -4235)
+
+[node name="BaseObject168" parent="objects/searchable/area4" index="34" instance=ExtResource("77")]
+position = Vector2(-1934, -4039)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject348" parent="objects/searchable/area4" index="35" instance=ExtResource("74")]
+position = Vector2(-2199, -4023)
+
+[node name="BaseTextDisplayObject" parent="objects/not_searchable" index="0" instance=ExtResource("101")]
+position = Vector2(-1027, -3186)
+display_text = "Summit"
+
+[node name="object" parent="objects/not_searchable" index="1" instance=ExtResource("102")]
+position = Vector2(-4336, -2125)
+
+[node name="fix" type="Node2D" parent="objects/not_searchable" index="2"]
+
+[node name="Waterfall" type="Sprite2D" parent="objects/not_searchable/fix" index="0"]
+z_index = -2
+position = Vector2(-1760, -4028)
+texture = ExtResource("103")
+
+[node name="GemmaBwl1" type="Sprite2D" parent="objects/not_searchable/fix" index="1"]
+z_index = -3
+position = Vector2(-1433, -3307)
+texture = ExtResource("104")
+
+[node name="GemmaBwl2" type="Sprite2D" parent="objects/not_searchable/fix" index="2"]
+z_index = -3
+position = Vector2(-1434, -3763)
+texture = ExtResource("104")
+
+[node name="road" type="Node2D" parent="objects/not_searchable/fix" index="3"]
+z_index = -1
+
+[node name="part1" type="Node2D" parent="objects/not_searchable/fix/road" index="0"]
+
+[node name="RoadTallHill5" type="Sprite2D" parent="objects/not_searchable/fix/road/part1" index="0"]
+position = Vector2(-1124, -3388)
+texture = ExtResource("18")
+flip_h = true
+
+[node name="RoadSmallCircle2" type="Sprite2D" parent="objects/not_searchable/fix/road/part1" index="1"]
+position = Vector2(-1010, -3483)
+texture = ExtResource("14")
+
+[node name="RoadDiagonal1" type="Sprite2D" parent="objects/not_searchable/fix/road/part1" index="2"]
+position = Vector2(-1161, -3559)
+texture = ExtResource("5")
+
+[node name="RoadEnd3" type="Sprite2D" parent="objects/not_searchable/fix/road/part1" index="3"]
+position = Vector2(-1313, -3635)
+texture = ExtResource("32")
+
+[node name="RoadShortHill" type="Sprite2D" parent="objects/not_searchable/fix/road/part1" index="4"]
+position = Vector2(-1200, -3274)
+texture = ExtResource("12")
+flip_h = true
+
+[node name="part2" type="Node2D" parent="objects/not_searchable/fix/road" index="1"]
+
+[node name="RoadSmallCircle3" type="Sprite2D" parent="objects/not_searchable/fix/road/part2" index="0"]
+position = Vector2(-756, -3829)
+texture = ExtResource("15")
+
+[node name="RoadEnd3" type="Sprite2D" parent="objects/not_searchable/fix/road/part2" index="1"]
+position = Vector2(-907, -3905)
+texture = ExtResource("32")
+
+[node name="RoadDiagonal2" type="Sprite2D" parent="objects/not_searchable/fix/road/part2" index="2"]
+position = Vector2(-603, -3904)
+texture = ExtResource("6")
+
+[node name="RoadEnd1" type="Sprite2D" parent="objects/not_searchable/fix/road/part2" index="3"]
+position = Vector2(-451, -3980)
+texture = ExtResource("17")
+
+[node name="part3" type="Node2D" parent="objects/not_searchable/fix/road" index="2"]
+
+[node name="RoadTallHill" type="Sprite2D" parent="objects/not_searchable/fix/road/part3" index="0"]
+position = Vector2(-1509, -92)
+texture = ExtResource("18")
+flip_h = true
+
+[node name="RoadTallHill2" type="Sprite2D" parent="objects/not_searchable/fix/road/part3" index="1"]
+position = Vector2(-1433, -206)
+texture = ExtResource("18")
+flip_h = true
+
+[node name="RoadTallHill3" type="Sprite2D" parent="objects/not_searchable/fix/road/part3" index="2"]
+position = Vector2(-1357, -320)
+texture = ExtResource("18")
+flip_h = true
+
+[node name="RoadTallHill4" type="Sprite2D" parent="objects/not_searchable/fix/road/part3" index="3"]
+position = Vector2(-1281, -434)
+texture = ExtResource("18")
+flip_h = true
+
+[node name="part4" type="Node2D" parent="objects/not_searchable/fix/road" index="3"]
+
+[node name="RoadShortHill" type="Sprite2D" parent="objects/not_searchable/fix/road/part4" index="0"]
+position = Vector2(840, -3557)
+texture = ExtResource("12")
+
+[node name="Transition6" type="Sprite2D" parent="objects/not_searchable/fix/road/part4" index="1"]
+position = Vector2(991, -3481)
+texture = ExtResource("29")
+
+[node name="Transition7" type="Sprite2D" parent="objects/not_searchable/fix/road/part4" index="2"]
+position = Vector2(1143, -3405)
+texture = ExtResource("29")
+
+[node name="Transition8" type="Sprite2D" parent="objects/not_searchable/fix/road/part4" index="3"]
+position = Vector2(1294, -3329)
+texture = ExtResource("29")
+
+[node name="Transition9" type="Sprite2D" parent="objects/not_searchable/fix/road/part4" index="4"]
+position = Vector2(1446, -3253)
+texture = ExtResource("29")
+
+[node name="Transition10" type="Sprite2D" parent="objects/not_searchable/fix/road/part4" index="5"]
+position = Vector2(1597, -3177)
+texture = ExtResource("30")
+
+[node name="RoadLargeOval5" type="Sprite2D" parent="objects/not_searchable/fix/road/part4" index="6"]
+position = Vector2(1748, -3101)
+texture = ExtResource("8")
+
+[node name="RoadLargeOval4" type="Sprite2D" parent="objects/not_searchable/fix/road/part4" index="7"]
+position = Vector2(1900, -3177)
+texture = ExtResource("7")
+
+[node name="Transition11" type="Sprite2D" parent="objects/not_searchable/fix/road/part4" index="8"]
+position = Vector2(727, -3652)
+texture = ExtResource("29")
+
+[node name="RoadVertical1" type="Sprite2D" parent="objects/not_searchable/fix/road/part4" index="9"]
+position = Vector2(577, -3729)
+texture = ExtResource("19")
+
+[node name="RoadVertical2" type="Sprite2D" parent="objects/not_searchable/fix/road/part4" index="10"]
+position = Vector2(729, -3805)
+texture = ExtResource("20")
+
+[node name="Transition12" type="Sprite2D" parent="objects/not_searchable/fix/road/part4" index="11"]
+position = Vector2(577, -3881)
+texture = ExtResource("31")
+
+[node name="RoadEnd3" type="Sprite2D" parent="objects/not_searchable/fix/road/part4" index="12"]
+position = Vector2(426, -3957)
+texture = ExtResource("32")
+
+[node name="RoadEnd1" type="Sprite2D" parent="objects/not_searchable/fix/road/part4" index="13"]
+position = Vector2(2051, -3253)
+texture = ExtResource("17")
+
+[node name="part5" type="Node2D" parent="objects/not_searchable/fix/road" index="4"]
+
+[node name="RoadShortHill" type="Sprite2D" parent="objects/not_searchable/fix/road/part5" index="0"]
+position = Vector2(-2682, -3711)
+texture = ExtResource("12")
+flip_h = true
+
+[node name="RoadShortHill2" type="Sprite2D" parent="objects/not_searchable/fix/road/part5" index="1"]
+position = Vector2(-2795, -3616)
+texture = ExtResource("12")
+flip_h = true
+
+[node name="RoadEnd2" type="Sprite2D" parent="objects/not_searchable/fix/road/part5" index="2"]
+position = Vector2(-2947, -3540)
+texture = ExtResource("28")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="objects/not_searchable/fix" index="4"]
+z_index = -2
+offset_left = -908.0
+offset_top = -4497.0
+offset_right = -877.0
+offset_bottom = -4466.0
+texture = ExtResource("105")
+region_rect = Rect2(0, 65.2897, 28.3708, 25.8091)
+
+[node name="river" type="Node2D" parent="objects/not_searchable" index="3"]
+z_index = -2
+
+[node name="Waterfall2" type="Sprite2D" parent="objects/not_searchable/river" index="0"]
+position = Vector2(-1887, -3894)
+texture = ExtResource("106")
+
+[node name="Waterfall1" type="Sprite2D" parent="objects/not_searchable/river" index="1"]
+position = Vector2(-2000, -3667)
+texture = ExtResource("107")
+
+[node name="Waterfall3" type="Sprite2D" parent="objects/not_searchable/river" index="2"]
+position = Vector2(-2076, -3819)
+texture = ExtResource("108")
+
+[node name="Waterfall5" type="Sprite2D" parent="objects/not_searchable/river" index="3"]
+position = Vector2(-2229, -3515)
+texture = ExtResource("109")
+
+[node name="Waterfall6" type="Sprite2D" parent="objects/not_searchable/river" index="4"]
+position = Vector2(-2381, -3402)
+texture = ExtResource("110")
+
+[node name="RiverLargeOval8" type="Sprite2D" parent="objects/not_searchable/river" index="5"]
+position = Vector2(-2635, -3226)
+texture = ExtResource("111")
+
+[node name="RiverSmallCircle2" type="Sprite2D" parent="objects/not_searchable/river" index="6"]
+position = Vector2(-2635, -2922)
+texture = ExtResource("112")
+
+[node name="RiverSmallCircle4" type="Sprite2D" parent="objects/not_searchable/river" index="7"]
+position = Vector2(-2939, -3074)
+texture = ExtResource("113")
+
+[node name="RiverLargeOval4" type="Sprite2D" parent="objects/not_searchable/river" index="8"]
+position = Vector2(-2939, -2770)
+texture = ExtResource("114")
+
+[node name="RiverSmallCircle5" type="Sprite2D" parent="objects/not_searchable/river" index="9"]
+position = Vector2(-4623, -1932)
+texture = ExtResource("113")
+
+[node name="RiverSmallCircle3" type="Sprite2D" parent="objects/not_searchable/river" index="10"]
+position = Vector2(-4319, -1780)
+texture = ExtResource("112")
+
+[node name="Waterfall4" type="Sprite2D" parent="objects/not_searchable/river" index="11"]
+position = Vector2(-4586, -1628)
+texture = ExtResource("106")
+
+[node name="RiverVertical1" type="Sprite2D" parent="objects/not_searchable/river" index="12"]
+position = Vector2(-4514, -1307)
+texture = ExtResource("115")
+
+[node name="RiverWaterfallTransition" type="Sprite2D" parent="objects/not_searchable/river" index="13"]
+position = Vector2(-4818, -1458)
+texture = ExtResource("116")
+
+[node name="RiverVertical4" type="Sprite2D" parent="objects/not_searchable/river" index="14"]
+position = Vector2(-4514, -701)
+texture = ExtResource("115")
+
+[node name="RiverVertical2" type="Sprite2D" parent="objects/not_searchable/river" index="15"]
+position = Vector2(-4514, -1005)
+texture = ExtResource("115")
+
+[node name="RiverVertical3" type="Sprite2D" parent="objects/not_searchable/river" index="16"]
+position = Vector2(-4818, -1156)
+texture = ExtResource("117")
+
+[node name="Transition5" type="Sprite2D" parent="objects/not_searchable/river" index="17"]
+position = Vector2(-3292, -2643)
+texture = ExtResource("118")
+
+[node name="Transition6" type="Sprite2D" parent="objects/not_searchable/river" index="18"]
+position = Vector2(-4356, -2103)
+texture = ExtResource("118")
+
+[node name="RiverAngle1" type="Sprite2D" parent="objects/not_searchable/river" index="19"]
+position = Vector2(-4004, -2231)
+texture = ExtResource("119")
+
+[node name="RiverVertical5" type="Sprite2D" parent="objects/not_searchable/river" index="20"]
+position = Vector2(-4818, -853)
+texture = ExtResource("117")
+
+[node name="PeakTest" type="Sprite2D" parent="objects/not_searchable" index="4"]
+z_index = -1
+position = Vector2(-1780, -4853)
+texture = ExtResource("120")
+metadata/_edit_lock_ = true
+
+[node name="other" type="Node2D" parent="objects/not_searchable" index="5"]
+y_sort_enabled = true
+
+[node name="object" parent="objects/not_searchable/other" index="0" instance=ExtResource("121")]
+position = Vector2(1291, -2248)
+
+[node name="object2" parent="objects/not_searchable/other" index="1" instance=ExtResource("122")]
+position = Vector2(2053, -4018)
+
+[node name="object3" parent="objects/not_searchable/other" index="2" instance=ExtResource("123")]
+position = Vector2(3124, -3459)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="object5" parent="objects/not_searchable/other" index="3" instance=ExtResource("122")]
+position = Vector2(229, 1055)
+
+[node name="object6" parent="objects/not_searchable/other" index="4" instance=ExtResource("122")]
+position = Vector2(-918, 1317)
+
+[node name="object7" parent="objects/not_searchable/other" index="5" instance=ExtResource("121")]
+position = Vector2(-348, 1694)
+
+[node name="object8" parent="objects/not_searchable/other" index="6" instance=ExtResource("124")]
+z_index = -3
+position = Vector2(-6125, -2180)
+metadata/_edit_lock_ = true
+
+[node name="object9" parent="objects/not_searchable/other" index="7" instance=ExtResource("125")]
+z_index = -1
+position = Vector2(830, -3138)
+
+[node name="object10" parent="objects/not_searchable/other" index="8" instance=ExtResource("124")]
+z_index = -2
+position = Vector2(-1009, -4750)
+rotation = 3.14159
+scale = Vector2(1, -1)
+metadata/_edit_lock_ = true
+
+[node name="object11" parent="objects/not_searchable/other" index="9" instance=ExtResource("126")]
+z_index = -4
+position = Vector2(-3849, -3575)
+metadata/_edit_lock_ = true
+
+[node name="object14" parent="objects/not_searchable/other" index="10" instance=ExtResource("122")]
+position = Vector2(-3248, -3822)
+
+[node name="object15" parent="objects/not_searchable/other" index="11" instance=ExtResource("123")]
+position = Vector2(-3440, -3739)
+
+[node name="object12" parent="objects/not_searchable/other" index="12" instance=ExtResource("126")]
+z_index = -3
+position = Vector2(1385, -3788)
+rotation = 3.14159
+scale = Vector2(1, -1)
+metadata/_edit_lock_ = true
+
+[node name="object13" parent="objects/not_searchable/other" index="13" instance=ExtResource("126")]
+position = Vector2(-4346, 73)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="object16" parent="objects/not_searchable/other" index="14" instance=ExtResource("126")]
+position = Vector2(-744, 964)
+
+[node name="object17" parent="objects/not_searchable/other" index="15" instance=ExtResource("127")]
+position = Vector2(-3539, -2458)
+
+[node name="object2" parent="objects/not_searchable" index="6" instance=ExtResource("102")]
+position = Vector2(-2092, -3576)
+
+[node name="searchable" type="Node2D" parent="objects/not_searchable" index="7"]
+y_sort_enabled = true
+
+[node name="BaseObject9" parent="objects/not_searchable/searchable" index="0" instance=ExtResource("49")]
+position = Vector2(3213, -3274)
+
+[node name="BaseObject10" parent="objects/not_searchable/searchable" index="1" instance=ExtResource("50")]
+position = Vector2(3797, -3235)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject11" parent="objects/not_searchable/searchable" index="2" instance=ExtResource("50")]
+position = Vector2(3455, -2572)
+
+[node name="BaseObject12" parent="objects/not_searchable/searchable" index="3" instance=ExtResource("49")]
+position = Vector2(3313, -2055)
+
+[node name="BaseObject13" parent="objects/not_searchable/searchable" index="4" instance=ExtResource("50")]
+position = Vector2(71, 1176)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject14" parent="objects/not_searchable/searchable" index="5" instance=ExtResource("50")]
+position = Vector2(-903, 1448)
+
+[node name="BaseObject15" parent="objects/not_searchable/searchable" index="6" instance=ExtResource("49")]
+position = Vector2(-1500, 1480)
+
+[node name="BaseObject16" parent="objects/not_searchable/searchable" index="7" instance=ExtResource("49")]
+position = Vector2(-1721, 832)
+
+[node name="BaseObject20" parent="objects/not_searchable/searchable" index="8" instance=ExtResource("49")]
+position = Vector2(-5976, -1152)
+
+[node name="BaseObject21" parent="objects/not_searchable/searchable" index="9" instance=ExtResource("50")]
+position = Vector2(-6872, -1619)
+
+[node name="BaseObject22" parent="objects/not_searchable/searchable" index="10" instance=ExtResource("49")]
+z_index = -2
+position = Vector2(-6750, -1738)
+
+[node name="BaseObject380" parent="objects/not_searchable/searchable" index="11" instance=ExtResource("86")]
+position = Vector2(3123, -2092)
+
+[node name="BaseObject381" parent="objects/not_searchable/searchable" index="12" instance=ExtResource("60")]
+position = Vector2(2878, -1960)
+
+[node name="BaseObject382" parent="objects/not_searchable/searchable" index="13" instance=ExtResource("63")]
+position = Vector2(2904, -1866)
+
+[node name="BaseObject383" parent="objects/not_searchable/searchable" index="14" instance=ExtResource("62")]
+position = Vector2(2918, -2139)
+
+[node name="BaseObject384" parent="objects/not_searchable/searchable" index="15" instance=ExtResource("83")]
+position = Vector2(3113, -2207)
+
+[node name="BaseObject385" parent="objects/not_searchable/searchable" index="16" instance=ExtResource("59")]
+position = Vector2(3466, -2293)
+
+[node name="BaseObject386" parent="objects/not_searchable/searchable" index="17" instance=ExtResource("61")]
+position = Vector2(3573, -2717)
+
+[node name="BaseObject387" parent="objects/not_searchable/searchable" index="18" instance=ExtResource("51")]
+position = Vector2(3508, -1392)
+
+[node name="BaseObject388" parent="objects/not_searchable/searchable" index="19" instance=ExtResource("51")]
+position = Vector2(3163, -969)
+
+[node name="BaseObject389" parent="objects/not_searchable/searchable" index="20" instance=ExtResource("51")]
+position = Vector2(2069, -523)
+
+[node name="BaseObject390" parent="objects/not_searchable/searchable" index="21" instance=ExtResource("51")]
+position = Vector2(2278, -468)
+
+[node name="BaseObject391" parent="objects/not_searchable/searchable" index="22" instance=ExtResource("79")]
+position = Vector2(2391, -769)
+
+[node name="BaseObject392" parent="objects/not_searchable/searchable" index="23" instance=ExtResource("61")]
+position = Vector2(2259, -775)
+
+[node name="BaseObject393" parent="objects/not_searchable/searchable" index="24" instance=ExtResource("51")]
+position = Vector2(689, 384)
+
+[node name="BaseObject394" parent="objects/not_searchable/searchable" index="25" instance=ExtResource("51")]
+position = Vector2(-297, 995)
+
+[node name="BaseObject395" parent="objects/not_searchable/searchable" index="26" instance=ExtResource("51")]
+position = Vector2(-96, 1076)
+
+[node name="BaseObject396" parent="objects/not_searchable/searchable" index="27" instance=ExtResource("51")]
+position = Vector2(-1372, 1583)
+
+[node name="BaseObject397" parent="objects/not_searchable/searchable" index="28" instance=ExtResource("51")]
+position = Vector2(-1190, 1656)
+
+[node name="BaseObject398" parent="objects/not_searchable/searchable" index="29" instance=ExtResource("70")]
+position = Vector2(-774, 1422)
+
+[node name="BaseObject399" parent="objects/not_searchable/searchable" index="30" instance=ExtResource("66")]
+position = Vector2(-1716, 1350)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject400" parent="objects/not_searchable/searchable" index="31" instance=ExtResource("66")]
+position = Vector2(-719, 1166)
+
+[node name="BaseObject401" parent="objects/not_searchable/searchable" index="32" instance=ExtResource("75")]
+position = Vector2(-1894, 902)
+
+[node name="BaseObject402" parent="objects/not_searchable/searchable" index="33" instance=ExtResource("78")]
+position = Vector2(-2091, 964)
+
+[node name="BaseObject403" parent="objects/not_searchable/searchable" index="34" instance=ExtResource("53")]
+position = Vector2(-2163, 796)
+
+[node name="BaseObject404" parent="objects/not_searchable/searchable" index="35" instance=ExtResource("77")]
+position = Vector2(-2063, 722)
+
+[node name="BaseObject405" parent="objects/not_searchable/searchable" index="36" instance=ExtResource("52")]
+position = Vector2(-2145, 681)
+
+[node name="BaseObject406" parent="objects/not_searchable/searchable" index="37" instance=ExtResource("51")]
+position = Vector2(-5090, -549)
+
+[node name="BaseObject407" parent="objects/not_searchable/searchable" index="38" instance=ExtResource("51")]
+position = Vector2(-5342, -445)
+
+[node name="BaseObject408" parent="objects/not_searchable/searchable" index="39" instance=ExtResource("70")]
+position = Vector2(-5709, -713)
+
+[node name="BaseObject409" parent="objects/not_searchable/searchable" index="40" instance=ExtResource("66")]
+position = Vector2(-5862, -812)
+
+[node name="BaseObject410" parent="objects/not_searchable/searchable" index="41" instance=ExtResource("66")]
+position = Vector2(-7180, -1439)
+
+[node name="BaseObject411" parent="objects/not_searchable/searchable" index="42" instance=ExtResource("53")]
+position = Vector2(-7020, -1314)
+
+[node name="BaseObject412" parent="objects/not_searchable/searchable" index="43" instance=ExtResource("67")]
+position = Vector2(-6672, -1389)
+
+[node name="BaseObject413" parent="objects/not_searchable/searchable" index="44" instance=ExtResource("68")]
+position = Vector2(-6783, -1144)
+
+[node name="BaseObject414" parent="objects/not_searchable/searchable" index="45" instance=ExtResource("67")]
+position = Vector2(-6448, -1158)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject415" parent="objects/not_searchable/searchable" index="46" instance=ExtResource("68")]
+position = Vector2(-5490, -853)
+
+[node name="BaseObject416" parent="objects/not_searchable/searchable" index="47" instance=ExtResource("68")]
+position = Vector2(-5256, -672)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject417" parent="objects/not_searchable/searchable" index="48" instance=ExtResource("67")]
+position = Vector2(-5522, -617)
+
+[node name="BaseObject418" parent="objects/not_searchable/searchable" index="49" instance=ExtResource("67")]
+position = Vector2(-2965, 212)
+
+[node name="BaseObject419" parent="objects/not_searchable/searchable" index="50" instance=ExtResource("67")]
+position = Vector2(-2739, 560)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject420" parent="objects/not_searchable/searchable" index="51" instance=ExtResource("68")]
+position = Vector2(-3191, 482)
+
+[node name="BaseObject421" parent="objects/not_searchable/searchable" index="52" instance=ExtResource("67")]
+position = Vector2(-1571, 963)
+
+[node name="BaseObject422" parent="objects/not_searchable/searchable" index="53" instance=ExtResource("68")]
+position = Vector2(-1845, 1100)
+
+[node name="BaseObject423" parent="objects/not_searchable/searchable" index="54" instance=ExtResource("67")]
+position = Vector2(-1070, 885)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject426" parent="objects/not_searchable/searchable" index="55" instance=ExtResource("67")]
+position = Vector2(-521, 1318)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject427" parent="objects/not_searchable/searchable" index="56" instance=ExtResource("68")]
+position = Vector2(-872, 1632)
+
+[node name="BaseObject428" parent="objects/not_searchable/searchable" index="57" instance=ExtResource("67")]
+position = Vector2(154, 725)
+
+[node name="BaseObject429" parent="objects/not_searchable/searchable" index="58" instance=ExtResource("68")]
+position = Vector2(69, 336)
+
+[node name="BaseObject430" parent="objects/not_searchable/searchable" index="59" instance=ExtResource("68")]
+position = Vector2(278, 364)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject431" parent="objects/not_searchable/searchable" index="60" instance=ExtResource("67")]
+position = Vector2(419, 156)
+
+[node name="BaseObject433" parent="objects/not_searchable/searchable" index="61" instance=ExtResource("67")]
+position = Vector2(994, 183)
+
+[node name="BaseObject434" parent="objects/not_searchable/searchable" index="62" instance=ExtResource("67")]
+position = Vector2(1113, -94)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject435" parent="objects/not_searchable/searchable" index="63" instance=ExtResource("68")]
+position = Vector2(1743, -339)
+
+[node name="BaseObject436" parent="objects/not_searchable/searchable" index="64" instance=ExtResource("67")]
+position = Vector2(2809, -875)
+
+[node name="BaseObject437" parent="objects/not_searchable/searchable" index="65" instance=ExtResource("67")]
+position = Vector2(3157, -1627)
+
+[node name="BaseObject438" parent="objects/not_searchable/searchable" index="66" instance=ExtResource("68")]
+position = Vector2(3502, -1690)
+
+[node name="BaseObject439" parent="objects/not_searchable/searchable" index="67" instance=ExtResource("67")]
+position = Vector2(3897, -2364)
+
+[node name="BaseObject440" parent="objects/not_searchable/searchable" index="68" instance=ExtResource("68")]
+position = Vector2(4108, -2229)
+
+[node name="BaseObject442" parent="objects/not_searchable/searchable" index="69" instance=ExtResource("64")]
+position = Vector2(2893, -3574)
+
+[node name="BaseObject443" parent="objects/not_searchable/searchable" index="70" instance=ExtResource("77")]
+position = Vector2(2802, -3758)
+
+[node name="BaseObject444" parent="objects/not_searchable/searchable" index="71" instance=ExtResource("78")]
+position = Vector2(2337, -3855)
+
+[node name="BaseObject445" parent="objects/not_searchable/searchable" index="72" instance=ExtResource("81")]
+position = Vector2(2271, -3982)
+
+[node name="BaseObject446" parent="objects/not_searchable/searchable" index="73" instance=ExtResource("66")]
+position = Vector2(1760, -4250)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject447" parent="objects/not_searchable/searchable" index="74" instance=ExtResource("68")]
+position = Vector2(3517, -3032)
+
+[node name="BaseObject448" parent="objects/not_searchable/searchable" index="75" instance=ExtResource("67")]
+position = Vector2(3027, -3103)
+
+[node name="BaseObject441" parent="objects/not_searchable/searchable" index="76" instance=ExtResource("67")]
+position = Vector2(3511, -1997)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="object4" parent="objects/not_searchable/searchable" index="77" instance=ExtResource("123")]
+position = Vector2(3891, -1894)
+
+[node name="BaseObject432" parent="objects/not_searchable/searchable" index="78" instance=ExtResource("68")]
+position = Vector2(765, 58)
+
+[node name="BaseObject424" parent="objects/not_searchable/searchable" index="79" instance=ExtResource("67")]
+position = Vector2(-1175, 1393)
+
+[node name="BaseObject425" parent="objects/not_searchable/searchable" index="80" instance=ExtResource("68")]
+position = Vector2(-459, 1062)
+
+[node name="object3" parent="objects/not_searchable" index="8" instance=ExtResource("128")]
+position = Vector2(-862, 392)
+
+[node name="object4" parent="objects/not_searchable" index="9" instance=ExtResource("128")]
+position = Vector2(-758, 343)
+
+[node name="objects" type="Node2D" parent="objects/not_searchable" index="10"]
+y_sort_enabled = true
+
+[node name="BaseObject45" parent="objects/not_searchable/objects" index="0" instance=ExtResource("54")]
+position = Vector2(-3082, -3992)
+
+[node name="BaseObject162" parent="objects/not_searchable/objects" index="1" instance=ExtResource("60")]
+position = Vector2(-2153, -4495)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject164" parent="objects/not_searchable/objects" index="2" instance=ExtResource("85")]
+position = Vector2(-2081, -4463)
+
+[node name="BaseObject165" parent="objects/not_searchable/objects" index="3" instance=ExtResource("60")]
+position = Vector2(-1998, -4401)
+
+[node name="BaseObject223" parent="objects/not_searchable/objects" index="4" instance=ExtResource("94")]
+position = Vector2(-1389, -4063)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject350" parent="objects/not_searchable/objects" index="5" instance=ExtResource("74")]
+position = Vector2(-2897, -4118)
+
+[node name="BaseObject351" parent="objects/not_searchable/objects" index="6" instance=ExtResource("80")]
+position = Vector2(-2975, -4053)
+
+[node name="cave_guard" parent="npc" index="0" instance=ExtResource("129")]
+position = Vector2(-2996, -2312)
+display_text = "Cave Guard"
+npc_dialogue_name = "Cave Guard"
+requirement = "earth_elementum"
+
+[node name="earth_elementum" parent="npc" index="1" instance=ExtResource("130")]
+position = Vector2(-1473, -4846)
+
+[node name="magicite_apprentice" parent="npc" index="2" instance=ExtResource("131")]
+position = Vector2(-4313, -2131)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="magicite_general" parent="npc" index="3" instance=ExtResource("132")]
+position = Vector2(-2796, -3652)
+
+[node name="magicite_commander" parent="npc" index="4" instance=ExtResource("133")]
+position = Vector2(-1117, -3369)
+
+[node name="gemma_explorer1" parent="npc" index="5" instance=ExtResource("134")]
+position = Vector2(-907, -1513)
+npc_dialogue_name = "Gemma Explorer 1"
+boss_quest = "magicite_apprentice"
+spawn_weekdays = [0, 1, 2]
+
+[node name="gemma_explorer2" parent="npc" index="6" instance=ExtResource("134")]
+position = Vector2(-3821, -3402)
+scale = Vector2(-1, 1)
+npc_dialogue_name = "Gemma Explorer 2"
+boss_quest = "magicite_general"
+spawn_weekdays = [3, 4]
+
+[node name="gemma_explorer3" parent="npc" index="7" instance=ExtResource("134")]
+position = Vector2(1914, -3412)
+npc_dialogue_name = "Gemma Explorer 3"
+boss_quest = "magicite_commander"
+spawn_weekdays = [5, 6]
+
+[node name="shack" parent="buildings" index="0" instance=ExtResource("135")]
+position = Vector2(2173, -3339)
+
+[node name="cave_entrance" parent="buildings" index="1" instance=ExtResource("136")]
+position = Vector2(-3132, -2320)
+area = 1
+
+[node name="area2" type="Marker2D" parent="spawns" index="0"]
+position = Vector2(-4491, -2197)
+
+[node name="area3" type="Marker2D" parent="spawns" index="1"]
+position = Vector2(-2685, -3735)
+
+[node name="area4" type="Marker2D" parent="spawns" index="2"]
+position = Vector2(-1107, -3543)
+
+[node name="cave" type="Marker2D" parent="spawns" index="3"]
+position = Vector2(-3064, -2276)
+
+[node name="shack" type="Marker2D" parent="spawns" index="4"]
+position = Vector2(2059, -3257)
+
+[node name="BaseAudio2dWithDelay" parent="sounds" index="0" instance=ExtResource("137")]
+position = Vector2(-1994, -3648)
+
+[node name="BaseAudio2dWithDelay2" parent="sounds" index="1" instance=ExtResource("137")]
+position = Vector2(-2369, -3370)
+
+[node name="BaseAudio2dWithDelay3" parent="sounds" index="2" instance=ExtResource("137")]
+position = Vector2(-4670, -1358)
+
+[node name="BaseAudio2dWithDelay4" parent="sounds" index="3" instance=ExtResource("138")]
+position = Vector2(-2786, -3142)
+
+[node name="BaseAudio2dWithDelay5" parent="sounds" index="4" instance=ExtResource("138")]
+position = Vector2(-2949, -2749)
+
+[node name="BaseAudio2dWithDelay6" parent="sounds" index="5" instance=ExtResource("138")]
+position = Vector2(-3877, -2307)
+
+[node name="BaseAudio2dWithDelay7" parent="sounds" index="6" instance=ExtResource("138")]
+position = Vector2(-4495, -1901)
+
+[node name="effects" parent="." index="6"]
+metadata/_edit_lock_ = true
+metadata/_edit_group_ = true
+
+[node name="BaseAnimatedObjectWithDelay" parent="effects" index="0" instance=ExtResource("139")]
+position = Vector2(-2365, -3370)
+
+[node name="BaseAnimatedObjectWithDelay2" parent="effects" index="1" instance=ExtResource("140")]
+position = Vector2(-2323, -3386)
+
+[node name="BaseAnimatedObjectWithDelay5" parent="effects" index="2" instance=ExtResource("140")]
+position = Vector2(-4635, -1366)
+
+[node name="BaseAnimatedObjectWithDelay6" parent="effects" index="3" instance=ExtResource("140")]
+position = Vector2(-4704, -1272)
+
+[node name="BaseAnimatedObjectWithDelay7" parent="effects" index="4" instance=ExtResource("140")]
+position = Vector2(-4628, -1174)
+
+[node name="BaseAnimatedObjectWithDelay8" parent="effects" index="5" instance=ExtResource("140")]
+position = Vector2(-4719, -1102)
+
+[node name="BaseAnimatedObjectWithDelay9" parent="effects" index="6" instance=ExtResource("140")]
+position = Vector2(-4640, -1032)
+
+[node name="BaseAnimatedObjectWithDelay10" parent="effects" index="7" instance=ExtResource("140")]
+position = Vector2(-4725, -960)
+
+[node name="BaseAnimatedObjectWithDelay11" parent="effects" index="8" instance=ExtResource("140")]
+position = Vector2(-4623, -874)
+
+[node name="BaseAnimatedObjectWithDelay3" parent="effects" index="9" instance=ExtResource("139")]
+position = Vector2(-1994, -3642)
+metadata/_edit_lock_ = true
+
+[node name="BaseAnimatedObjectWithDelay4" parent="effects" index="10" instance=ExtResource("140")]
+position = Vector2(-2010, -3678)
+
+[node name="background_areas_parent" type="Node2D" parent="." index="7"]
+visible = false
+script = ExtResource("141")
+
+[node name="5" type="Area2D" parent="background_areas_parent" index="0"]
+script = ExtResource("142")
+
+[node name="5" type="CollisionPolygon2D" parent="background_areas_parent/5" index="0"]
+polygon = PackedVector2Array(-509, 94, -1219, 437, -2092, -6, -1737, -236, -1599, -169, -1390, -491, -1846, -716, -2084, -603, -3208, -1109, -3441, -987, -4419, -1421, -4113, -1649, -3791, -2049, -3290, -2144, -2393, -2736, -2035, -3218, -867, -2647, 169, -3177, 963, -2758, 887, -2652, 2674, -1835, -282, -309, -759, -535, -1077, -400, -1175, -437, -1468, -33, -1046, 168, -612, -40)
+
+[node name="1" type="Area2D" parent="background_areas_parent" index="1"]
+script = ExtResource("142")
+
+[node name="1" type="CollisionPolygon2D" parent="background_areas_parent/1" index="0"]
+polygon = PackedVector2Array(-4441, -1433, -4113, -1698, -3798, -2078, -3559, -2097, -3855, -2609, -3477, -2698, -3536, -3026, -3408, -3220, -3432, -3644, -3688, -3772, -6309, -2432)
+
+[node name="2" type="Area2D" parent="background_areas_parent" index="2"]
+script = ExtResource("142")
+
+[node name="2" type="CollisionPolygon2D" parent="background_areas_parent/2" index="0"]
+polygon = PackedVector2Array(-2155, -5219, -1904, -4796, -1595, -5022)
+
+[node name="3" type="Area2D" parent="background_areas_parent" index="3"]
+script = ExtResource("142")
+
+[node name="3" type="CollisionPolygon2D" parent="background_areas_parent/3" index="0"]
+polygon = PackedVector2Array(-3417, -3643, -3371, -3205, -3517, -3000, -3450, -2683, -3818, -2599, -3534, -2114, -3308, -2169, -2410, -2745, -2017, -3255, -873, -2666, -781, -2820, -873, -2954, -672, -3322, 427, -3856, 168, -4014, 55, -3960, 76, -4207, -346, -4449, -1215, -4019, -2154, -4516, -3090, -3910)
+
+[node name="4" type="Area2D" parent="background_areas_parent" index="4"]
+script = ExtResource("142")
+
+[node name="4" type="CollisionPolygon2D" parent="background_areas_parent/4" index="0"]
+polygon = PackedVector2Array(-1896, -4783, -1577, -5027, -796, -4635, -1209, -4422)
+
+[node name="6" type="Area2D" parent="background_areas_parent" index="5"]
+script = ExtResource("142")
+
+[node name="6" type="CollisionPolygon2D" parent="background_areas_parent/6" index="0"]
+polygon = PackedVector2Array(-816, -3044, -728, -3018, 599, -3694, 200, -4034, 488, -4156, 767, -4017, 922, -4094, 2970, -3029, 2393, -2732, 2801, -2500, 2120, -2148, 967, -2721, 1547, -3125, 693, -3558, -771, -2824, -854, -2962)
+
+[node name="BaseFootstepUpdater" parent="footstep_updaters" index="0" instance=ExtResource("143")]
+footstep_name = "wood"
+footstep_name_exit = "dirt"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="footstep_updaters/BaseFootstepUpdater" index="0"]
+polygon = PackedVector2Array(-4515, -2162, -4369, -2109, -4254, -2027, -4153, -2080, -4270, -2157, -4416, -2211)
+
+[node name="BaseFootstepUpdater4" parent="footstep_updaters" index="1" instance=ExtResource("143")]
+footstep_name = "wood"
+footstep_name_exit = "dirt"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="footstep_updaters/BaseFootstepUpdater4" index="0"]
+polygon = PackedVector2Array(-2008, -3480, -1918, -3524, -2046, -3618, -2180, -3662, -2271, -3614, -2125, -3560)
+
+[node name="BaseFootstepUpdater9" parent="footstep_updaters" index="2" instance=ExtResource("143")]
+footstep_name = "gravel"
+footstep_name_exit = "dirt"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="footstep_updaters/BaseFootstepUpdater9" index="0"]
+polygon = PackedVector2Array(-1984, -3939, -1909, -3978, -1764, -3897, -1843, -3863)
+
+[node name="LocationChanger4" parent="location_changers" index="0" instance=ExtResource("144")]
+position = Vector2(-712, 523)
+location = "village"
+spawn_point = "mount_gemma"
+
+[node name="LocationUpdater" parent="location_changers" index="1" instance=ExtResource("145")]
+position = Vector2(-4237, -2078)
+location = "mount_gemma"
+area = 1
+
+[node name="LocationUpdater7" parent="location_changers" index="2" instance=ExtResource("145")]
+position = Vector2(656, -3236)
+location = "mount_gemma"
+area = 1
+
+[node name="CollisionPolygon2D" parent="location_changers/LocationUpdater7" index="0"]
+polygon = PackedVector2Array(542, 335, 72, 87, -243, -115)
+
+[node name="LocationUpdater2" parent="location_changers" index="3" instance=ExtResource("145")]
+position = Vector2(-4384, -2164)
+location = "mount_gemma"
+area = 2
+
+[node name="LocationUpdater3" parent="location_changers" index="4" instance=ExtResource("145")]
+position = Vector2(-2846, -3585)
+rotation = 3.14159
+scale = Vector2(1, -1)
+location = "mount_gemma"
+area = 2
+
+[node name="LocationUpdater4" parent="location_changers" index="5" instance=ExtResource("145")]
+position = Vector2(-2754, -3690)
+rotation = 3.14159
+scale = Vector2(1, -1)
+location = "mount_gemma"
+area = 3
+
+[node name="LocationUpdater5" parent="location_changers" index="6" instance=ExtResource("145")]
+position = Vector2(-1123, -3307)
+rotation = 3.14159
+scale = Vector2(1, -1)
+location = "mount_gemma"
+area = 3
+
+[node name="LocationUpdater6" parent="location_changers" index="7" instance=ExtResource("145")]
+position = Vector2(-1041, -3468)
+rotation = 2.61799
+scale = Vector2(1, -1)
+location = "mount_gemma"
+area = 4
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." index="10"]
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground" index="0"]
+motion_scale = Vector2(0.5, 0.5)
+motion_mirroring = Vector2(2304, 1296)
+metadata/_edit_lock_ = true
+
+[node name="TileMapLayer" type="TileMapLayer" parent="ParallaxBackground/ParallaxLayer" index="0"]
+modulate = Color(0.926824, 0.627551, 0.465101, 1)
+tile_map_data = PackedByteArray("AAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAAcAAAAAAAAAAAAHAAcAAAAAAAAAAAAHAAYAAAAAAAAAAAAHAAUAAAAAAAAAAAAHAAQAAAAAAAAAAAAHAAMAAAAAAAAAAAAHAAIAAAAAAAAAAAAHAAEAAAAAAAAAAAAHAAAAAAAAAAAAAAAGAAcAAAAAAAAAAAAFAAcAAAAAAAAAAAAEAAcAAAAAAAAAAAADAAcAAAAAAAAAAAACAAcAAAAAAAAAAAABAAcAAAAAAAAAAAABAAYAAAAAAAAAAAACAAYAAAAAAAAAAAADAAYAAAAAAAAAAAAEAAYAAAAAAAAAAAAFAAYAAAAAAAAAAAAGAAYAAAAAAAAAAAAGAAUAAAAAAAAAAAAFAAUAAAAAAAAAAAAEAAUAAAAAAAAAAAADAAUAAAAAAAAAAAACAAUAAAAAAAAAAAABAAUAAAAAAAAAAAABAAQAAAAAAAAAAAABAAMAAAAAAAAAAAACAAMAAAAAAAAAAAADAAMAAAAAAAAAAAAEAAMAAAAAAAAAAAAFAAMAAAAAAAAAAAAGAAMAAAAAAAAAAAAGAAIAAAAAAAAAAAAFAAQAAAAAAAAAAAAEAAQAAAAAAAAAAAADAAQAAAAAAAAAAAAGAAQAAAAAAAAAAAAGAAEAAAAAAAAAAAAFAAEAAAAAAAAAAAAEAAEAAAAAAAAAAAADAAEAAAAAAAAAAAADAAIAAAAAAAAAAAACAAIAAAAAAAAAAAABAAIAAAAAAAAAAAACAAEAAAAAAAAAAAAEAAIAAAAAAAAAAAAGAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAFAAIAAAAAAAAAAAABAAEAAAAAAAAAAAACAAAAAAAAAAAAAAABAP7/AwAAAAAAAAABAAAAAAAAAAAAAAACAAQAAAAAAAAAAAA=")
+tile_set = ExtResource("146")
+metadata/_edit_lock_ = true
+
+[node name="fog" type="ParallaxLayer" parent="ParallaxBackground" index="1"]
+motion_scale = Vector2(0.5, 0.5)
+motion_mirroring = Vector2(1604, 996)
+metadata/_edit_lock_ = true
+
+[node name="fog" type="ColorRect" parent="ParallaxBackground/fog" index="0"]
+material = SubResource("ShaderMaterial_useya")
+custom_minimum_size = Vector2(1604, 996)
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+color = Color(0.911, 0.442, 0.347, 0.448)
+metadata/_edit_lock_ = true
+
+[node name="player" parent="." index="11"]
+position = Vector2(-737, 479)
+
+[node name="NavigationRegion2D" parent="." index="12"]
+position = Vector2(2, 7)
+navigation_polygon = ExtResource("148")
+
+[editable path="objects/searchable/area2/BaseObject23"]
+[editable path="location_changers/LocationUpdater7"]

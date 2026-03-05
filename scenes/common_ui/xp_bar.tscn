@@ -1,0 +1,84 @@
+[gd_scene load_steps=7 format=3 uid="uid://co7kuf18r3g71"]
+
+[ext_resource type="Texture2D" uid="uid://cdeavybpuxm8" path="res://assets/scenes/common/XPBarBG2.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://c1g1hcs8lf0c7" path="res://assets/scenes/common/XPBarFrame2.png" id="2"]
+[ext_resource type="Script" uid="uid://2w46sl65hr1g" path="res://scenes/common_ui/xp_bar.gd" id="3"]
+[ext_resource type="Script" uid="uid://baffx0iqnp4pl" path="res://singletons/autosizer.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://dr3bokhd20yss" path="res://assets/scenes/common/XPicon.png" id="5"]
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_6vqu7"]
+color = Color(0.886262, 0.886261, 0.886262, 1)
+grow_end = 0.0
+
+[node name="xp_bar" type="TextureProgressBar"]
+offset_right = 97.0
+offset_bottom = 8.0
+mouse_filter = 2
+step = 0.05
+value = 5.0
+allow_greater = true
+nine_patch_stretch = true
+stretch_margin_left = 2
+stretch_margin_top = 2
+stretch_margin_right = 2
+stretch_margin_bottom = 2
+texture_under = ExtResource("1")
+texture_over = ExtResource("2")
+texture_progress_offset = Vector2(-1, 0)
+script = ExtResource("3")
+
+[node name="light" type="Panel" parent="."]
+self_modulate = Color(1, 1, 1, 0.160784)
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = -2.0
+offset_bottom = 6.0
+grow_horizontal = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxLine_6vqu7")
+
+[node name="xp" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -85.0
+offset_top = 1.0
+offset_right = -5.0
+offset_bottom = 11.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_colors/font_shadow_color = Color(0.14902, 0.235294, 0.32549, 1)
+theme_override_colors/font_outline_color = Color(0.14902, 0.235294, 0.32549, 1)
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 5
+theme_override_constants/shadow_outline_size = 2
+theme_override_font_sizes/font_size = 9
+text = "55/120"
+horizontal_alignment = 2
+script = ExtResource("4")
+min_font_size = 9
+max_font_size = 9
+max_width = 80
+max_height = 14
+max_lines = 1
+curr_alignment = 2
+metadata/_custom_type_script = ExtResource("4")
+
+[node name="icon" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+offset_left = -9.0
+offset_top = -5.0
+offset_right = 10.0
+offset_bottom = 14.0
+mouse_filter = 2
+texture = ExtResource("5")
+expand_mode = 1
+stretch_mode = 5

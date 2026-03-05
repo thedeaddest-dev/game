@@ -1,0 +1,140 @@
+[gd_resource type="SpriteFrames" load_steps=21 format=3 uid="uid://ififsgm5vx5p"]
+
+[ext_resource type="Texture2D" uid="uid://b5p01r712e8v6" path="res://assets/scenes/world/locations/vi_town/not_searchable/battle_arena_post.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://dcmfwdixl0ena" path="res://assets/scenes/world/locations/vi_town/not_searchable/gemshop_posts_dark.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://d0di3m6dw6u27" path="res://assets/scenes/world/locations/vi_town/not_searchable/gemshop_posts_light.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://e4vn2qesbmjw" path="res://assets/scenes/world/locations/vi_town/not_searchable/house01_posts_light.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://cd0exbkw0tg7f" path="res://assets/scenes/world/locations/vi_town/not_searchable/itemshop_posts_light.png" id="5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sgr0h"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 90, 95)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5niob"]
+atlas = ExtResource("1")
+region = Rect2(0, 95, 90, 95)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l0ed7"]
+atlas = ExtResource("1")
+region = Rect2(0, 190, 90, 95)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_88a6j"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 111, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_77ash"]
+atlas = ExtResource("2")
+region = Rect2(0, 106, 111, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uwdjh"]
+atlas = ExtResource("2")
+region = Rect2(0, 212, 111, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6lo55"]
+atlas = ExtResource("3")
+region = Rect2(0, 0, 111, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j1i1q"]
+atlas = ExtResource("3")
+region = Rect2(0, 106, 111, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6j0ek"]
+atlas = ExtResource("3")
+region = Rect2(0, 212, 111, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4bw4b"]
+atlas = ExtResource("4")
+region = Rect2(0, 0, 111, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2ef1k"]
+atlas = ExtResource("4")
+region = Rect2(0, 106, 111, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aoh58"]
+atlas = ExtResource("4")
+region = Rect2(0, 212, 111, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5d1f7"]
+atlas = ExtResource("5")
+region = Rect2(0, 0, 111, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4qvox"]
+atlas = ExtResource("5")
+region = Rect2(0, 106, 111, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ckfqe"]
+atlas = ExtResource("5")
+region = Rect2(0, 212, 111, 106)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sgr0h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5niob")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l0ed7")
+}],
+"loop": true,
+"name": &"battle_arena_post",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_88a6j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_77ash")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uwdjh")
+}],
+"loop": true,
+"name": &"gemshop_posts_dark",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6lo55")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j1i1q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6j0ek")
+}],
+"loop": true,
+"name": &"gemshop_posts_light",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4bw4b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2ef1k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aoh58")
+}],
+"loop": true,
+"name": &"house01_posts_light",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5d1f7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4qvox")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ckfqe")
+}],
+"loop": true,
+"name": &"itemshop_posts_light",
+"speed": 7.0
+}]

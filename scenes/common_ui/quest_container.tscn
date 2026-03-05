@@ -1,0 +1,186 @@
+[gd_scene load_steps=12 format=3 uid="uid://d1hkoo7aje16j"]
+
+[ext_resource type="Texture2D" uid="uid://dropv5iyls3kg" path="res://assets/scenes/common/ButtonBGDarkLightBlue.png" id="1"]
+[ext_resource type="Script" uid="uid://cxnlitm7u5baj" path="res://scenes/common_ui/quest.gd" id="2"]
+[ext_resource type="Script" uid="uid://baffx0iqnp4pl" path="res://singletons/autosizer.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://mfjmrg6fspq4" path="res://assets/scenes/common/ContentBGDarker.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://b4c6ajv0ti2mw" path="res://assets/achievements/268.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://d7mvkhaybc0n" path="res://assets/scenes/level/CheckmarkGreenLarge.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://oafpmiwfu5o3" path="res://assets/scenes/common/currency_gold.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://dhi0pgyqky0ow" path="res://assets/scenes/common/XPBarBG.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://bwkj4r1hac3lc" path="res://assets/scenes/common/XPBarFrame.png" id="9"]
+
+[sub_resource type="Gradient" id="Gradient_07gvu"]
+colors = PackedColorArray(0.427451, 0.545098, 0.117647, 1, 0.568627, 0.721569, 0.152941, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_2s7xu"]
+gradient = SubResource("Gradient_07gvu")
+
+[node name="quest_container" type="NinePatchRect"]
+offset_left = 12.0
+offset_top = 45.0
+offset_right = 468.0
+offset_bottom = 162.0
+scale = Vector2(1.0014, 1)
+texture = ExtResource("1")
+patch_margin_left = 5
+patch_margin_top = 7
+patch_margin_right = 6
+patch_margin_bottom = 8
+script = ExtResource("2")
+
+[node name="name" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -149.0
+offset_top = -36.0
+offset_right = 141.0
+offset_bottom = -6.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 18
+text = "Baby Steps"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 3
+script = ExtResource("3")
+min_font_size = 12
+max_font_size = 18
+max_width = 290
+max_height = 30
+max_lines = 1
+metadata/_custom_type_script = ExtResource("3")
+
+[node name="icon_background" type="NinePatchRect" parent="."]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 9.0
+offset_right = 104.0
+offset_bottom = 107.0
+texture = ExtResource("4")
+region_rect = Rect2(0, 0, 5, 9)
+patch_margin_left = 2
+patch_margin_top = 4
+patch_margin_right = 3
+patch_margin_bottom = 5
+
+[node name="icon" type="TextureRect" parent="icon_background"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -45.0
+offset_top = -45.0
+offset_right = 45.0
+offset_bottom = 45.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5")
+
+[node name="checkmark" type="TextureRect" parent="icon_background"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 63.0
+offset_top = 62.0
+offset_right = 104.0
+offset_bottom = 103.0
+texture = ExtResource("6")
+
+[node name="description" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 111.0
+offset_top = 10.0
+offset_right = 340.0
+offset_bottom = 105.0
+theme_override_colors/font_color = Color(0.141176, 0.25098, 0.34902, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 15
+text = "Find and Capture capture captur capture cap cacc  fffffffffffffffffffffffffffffff"
+autowrap_mode = 3
+
+[node name="completed" type="Label" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -99.0
+offset_top = 7.0
+offset_right = -8.0
+offset_bottom = 27.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 16
+text = "UQUEST_COMPLETE"
+text_overrun_behavior = 1
+
+[node name="reward_container" type="HBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -136.0
+offset_top = -35.0
+offset_right = -14.0
+offset_bottom = -5.0
+grow_horizontal = 0
+grow_vertical = 0
+alignment = 2
+
+[node name="reward_icon" type="TextureRect" parent="reward_container"]
+unique_name_in_owner = true
+layout_mode = 2
+texture = ExtResource("7")
+stretch_mode = 2
+
+[node name="reward_count" type="Label" parent="reward_container"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.141176, 0.25098, 0.34902, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 19
+text = "4355"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="progress" type="VBoxContainer" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 362.493
+offset_top = 9.0
+offset_right = 448.493
+offset_bottom = 36.0
+theme_override_constants/separation = 1
+
+[node name="text" type="Label" parent="progress"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.360784, 0.478431, 0.572549, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 12
+text = "Progress"
+horizontal_alignment = 1
+
+[node name="progress_bar" type="TextureProgressBar" parent="progress"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 11)
+layout_mode = 2
+step = 0.1
+value = 100.0
+nine_patch_stretch = true
+stretch_margin_left = 2
+stretch_margin_top = 2
+stretch_margin_right = 2
+stretch_margin_bottom = 2
+texture_under = ExtResource("8")
+texture_over = ExtResource("9")
+texture_progress = SubResource("GradientTexture2D_2s7xu")

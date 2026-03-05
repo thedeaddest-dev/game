@@ -1,0 +1,94 @@
+[gd_scene load_steps=6 format=3 uid="uid://ciuqc418ay44r"]
+
+[ext_resource type="Script" uid="uid://mm6btr6r3sjf" path="res://scenes/battle/summary_miscrit.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dxofssl7mh0xo" path="res://scenes/common_ui/miscrit_avatar.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://co7kuf18r3g71" path="res://scenes/common_ui/xp_bar.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://70ipd1bf4mtm" path="res://scenes/common_ui/hp_bar.tscn" id="4"]
+[ext_resource type="Script" uid="uid://baffx0iqnp4pl" path="res://singletons/autosizer.gd" id="5"]
+
+[node name="SummaryMiscrit" type="Control"]
+custom_minimum_size = Vector2(140, 84)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 140.0
+offset_bottom = 84.0
+script = ExtResource("1")
+
+[node name="miscrit_avatar" parent="." instance=ExtResource("2")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 28.0
+offset_right = 70.0
+border = true
+tooltip = true
+
+[node name="xp_bar" parent="." instance=ExtResource("3")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 8.0
+offset_top = 48.0
+offset_right = 132.0
+offset_bottom = 56.0
+
+[node name="hp_bar" parent="." instance=ExtResource("4")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 19.0
+offset_top = 64.0
+offset_right = 83.0
+offset_bottom = 72.0
+battle = true
+
+[node name="xp" type="Label" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 73.0
+offset_top = 11.0
+offset_right = 132.0
+offset_bottom = 38.0
+theme_override_colors/font_color = Color(0.772549, 1, 0.87451, 1)
+theme_override_colors/font_shadow_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 0
+theme_override_constants/shadow_outline_size = 5
+theme_override_font_sizes/font_size = 16
+text = "+27xp"
+vertical_alignment = 1
+script = ExtResource("5")
+max_font_size = 19
+max_width = 60
+max_height = 27
+max_lines = 1
+curr_alignment = 0
+metadata/_custom_type_script = "uid://baffx0iqnp4pl"
+
+[node name="captured" type="Label" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 12.0
+offset_top = 32.0
+offset_right = 92.0
+offset_bottom = 50.0
+theme_override_colors/font_color = Color(0.929412, 0.105882, 0.137255, 1)
+theme_override_colors/font_outline_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 14
+text = "Captured"
+horizontal_alignment = 1
+
+[node name="damage" type="Label" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 78.0
+offset_top = 15.0
+offset_right = 150.0
+offset_bottom = 33.0
+theme_override_colors/font_color = Color(0.929412, 0.105882, 0.137255, 1)
+theme_override_colors/font_outline_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 14
+text = "-12345"

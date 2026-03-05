@@ -1,0 +1,65 @@
+[gd_scene load_steps=6 format=3 uid="uid://b8hqcjihol877"]
+
+[ext_resource type="Texture2D" uid="uid://bicvndm15o284" path="res://assets/scenes/abilities/AbilityButtonConnectingBG.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://pqdtsag044wf" path="res://assets/scenes/abilities/AbilityButtonConnectingBGOver.png" id="2"]
+[ext_resource type="Script" uid="uid://cr2uhbtq57jo2" path="res://scenes/common_ui/abilities/ability_button.gd" id="3"]
+[ext_resource type="PackedScene" uid="uid://dmfjy30atd5ky" path="res://scenes/common_ui/abilities/ability_icon_large.tscn" id="4"]
+[ext_resource type="Script" uid="uid://baffx0iqnp4pl" path="res://singletons/autosizer.gd" id="5"]
+
+[node name="AbilityButton" type="TextureButton"]
+offset_right = 177.0
+offset_bottom = 60.0
+texture_normal = ExtResource("1")
+texture_hover = ExtResource("2")
+script = ExtResource("3")
+
+[node name="icon" parent="." instance=ExtResource("4")]
+unique_name_in_owner = true
+show_behind_parent = false
+layout_mode = 0
+offset_left = 6.0
+offset_top = 5.0
+offset_right = 54.0
+offset_bottom = 55.0
+ability_type = "Physical"
+enchant = false
+
+[node name="name" type="Label" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 43)
+layout_mode = 2
+offset_left = 55.0
+offset_top = 10.0
+offset_right = 155.0
+offset_bottom = 53.0
+theme_override_font_sizes/font_size = 14
+text = "OVERWHELM"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+justification_flags = 0
+uppercase = true
+script = ExtResource("5")
+max_width = 80
+max_height = 43
+metadata/_custom_type_script = "uid://baffx0iqnp4pl"
+
+[node name="enchanted" type="Label" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+offset_left = 53.0
+offset_top = 44.0
+offset_right = 153.0
+offset_bottom = 56.0
+theme_override_colors/font_color = Color(0.494118, 0.352941, 0.0980392, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 10
+text = "GABILITY_ENCHANTED"
+horizontal_alignment = 1
+text_overrun_behavior = 1
+
+[connection signal="button_down" from="." to="." method="_on_button_down"]
+[connection signal="button_up" from="." to="." method="_on_button_up"]
+[connection signal="pressed" from="." to="." method="_on_click"]

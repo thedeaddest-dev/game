@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://udo48aifqjm3"]
+
+[ext_resource type="PackedScene" uid="uid://ctbhi48oij744" path="res://scenes/world/base_objects/base_object_not_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://cycj8x4v64c4j" path="res://assets/scenes/world/locations/common/common_tiles/bridge/dock_post_short.png" id="2"]
+
+[node name="object" instance=ExtResource("1")]
+z_index = -1
+
+[node name="sprite" parent="." index="0"]
+z_index = -1
+position = Vector2(2, -9)
+texture = ExtResource("2")

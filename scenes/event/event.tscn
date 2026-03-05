@@ -1,0 +1,386 @@
+[gd_scene load_steps=20 format=3 uid="uid://5fmbc5h1b4ih"]
+
+[ext_resource type="Script" uid="uid://coym1g8klpei5" path="res://scenes/event/event.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cqrg268r04uyj" path="res://assets/scenes/event/frame.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://ysg4jrhy32ty" path="res://assets/scenes/event/event_bg.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://c2tgpv7bcukcs" path="res://assets/scenes/event/header.png" id="4"]
+[ext_resource type="PackedScene" uid="uid://drhjoj51kpeqe" path="res://scenes/common_ui/buttons/close_button.tscn" id="5"]
+[ext_resource type="Texture2D" uid="uid://bmodhrtaxjeop" path="res://assets/scenes/common/closebuttonlargebrown.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://csonq3oh3qbo" path="res://assets/scenes/event/event_decoration1.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://d1n6b6lw6iyn6" path="res://assets/scenes/event/event_decoration2.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://dquder8vggkfj" path="res://assets/scenes/event/event_decoratio42.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://ctxdxtaphqe6i" path="res://assets/scenes/event/event_decoration3.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://dx26doxlccu5h" path="res://assets/scenes/common/changer.png" id="11"]
+[ext_resource type="Script" uid="uid://b2p5js1fxyhh4" path="res://scenes/common_ui/buttons/default_changer.gd" id="12"]
+[ext_resource type="Script" uid="uid://dcoqdsgcqobl6" path="res://addons/tattomoosa.spinner/spinner.gd" id="13"]
+[ext_resource type="Texture2D" uid="uid://db4b2qu2j2nck" path="res://assets/scenes/event/event_icon_popup.png" id="14"]
+[ext_resource type="PackedScene" uid="uid://chb2rgfp5s4mn" path="res://scenes/common_ui/currency_panel.tscn" id="15"]
+[ext_resource type="Texture2D" uid="uid://c1shvg7vw6g20" path="res://assets/scenes/common/currency_event.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://dgh2o5adta1gg" path="res://assets/scenes/event/event_title.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://6g1yrn6li1ge" path="res://assets/scenes/event/infoButton.png" id="18"]
+[ext_resource type="Script" uid="uid://boroxfhyoqnkp" path="res://scenes/common_ui/buttons/default_texture_button.gd" id="19"]
+
+[node name="Event" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.333333)
+
+[node name="popup" type="NinePatchRect" parent="bg"]
+unique_name_in_owner = true
+top_level = true
+custom_minimum_size = Vector2(735, 568)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -439.5
+offset_top = -285.0
+offset_right = 439.5
+offset_bottom = 285.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+patch_margin_top = 15
+
+[node name="content" type="NinePatchRect" parent="bg/popup"]
+show_behind_parent = true
+clip_contents = true
+custom_minimum_size = Vector2(476, 242)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -431.5
+offset_top = -274.0
+offset_right = 428.5
+offset_bottom = 272.0
+grow_horizontal = 2
+grow_vertical = 2
+patch_margin_left = 150
+patch_margin_top = 150
+
+[node name="bg" type="TextureRect" parent="bg/popup/content"]
+layout_mode = 0
+offset_left = 1.5
+offset_top = -1.0
+offset_right = 865.5
+offset_bottom = 544.0
+texture = ExtResource("3")
+expand_mode = 1
+
+[node name="header" type="TextureRect" parent="bg/popup"]
+layout_mode = 0
+offset_left = 36.5
+offset_top = 18.0
+offset_right = 830.5
+offset_bottom = 44.0
+texture = ExtResource("4")
+stretch_mode = 5
+
+[node name="close" parent="bg/popup" instance=ExtResource("5")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 844.0
+offset_top = -14.0
+offset_right = 891.0
+offset_bottom = 37.0
+texture_normal = ExtResource("6")
+
+[node name="decoration1" type="TextureRect" parent="bg/popup"]
+layout_mode = 0
+offset_left = -82.5
+offset_top = -20.0
+offset_right = 201.5
+offset_bottom = 192.0
+texture = ExtResource("7")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="decoration2" type="TextureRect" parent="bg/popup"]
+layout_mode = 0
+offset_left = 773.5
+offset_top = -39.0
+offset_right = 915.5
+offset_bottom = 213.0
+mouse_filter = 2
+texture = ExtResource("8")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="decoration3" type="TextureRect" parent="bg/popup"]
+layout_mode = 0
+offset_left = -77.5
+offset_top = 361.0
+offset_right = 315.5
+offset_bottom = 598.0
+mouse_filter = 2
+texture = ExtResource("9")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="decoration4" type="TextureRect" parent="bg/popup"]
+layout_mode = 0
+offset_left = 759.5
+offset_top = 361.0
+offset_right = 1075.5
+offset_bottom = 598.0
+mouse_filter = 2
+texture = ExtResource("10")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="container" type="MarginContainer" parent="bg/popup"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -375.0
+offset_top = -348.0
+offset_right = 375.0
+offset_bottom = -30.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="items" type="GridContainer" parent="bg/popup/container"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 15
+theme_override_constants/v_separation = 40
+columns = 3
+
+[node name="left" type="TextureButton" parent="bg/popup"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -45.0
+offset_top = 21.0
+offset_right = 4.0
+offset_bottom = 129.0
+grow_vertical = 2
+texture_normal = ExtResource("11")
+stretch_mode = 5
+flip_h = true
+script = ExtResource("12")
+metadata/_custom_type_script = "uid://b2p5js1fxyhh4"
+
+[node name="right" type="TextureButton" parent="bg/popup"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -3.0
+offset_top = 21.0
+offset_right = 46.0
+offset_bottom = 129.0
+grow_horizontal = 0
+grow_vertical = 2
+texture_normal = ExtResource("11")
+stretch_mode = 5
+script = ExtResource("12")
+metadata/_custom_type_script = "uid://b2p5js1fxyhh4"
+
+[node name="progress" type="Control" parent="bg/popup"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = 1.0
+offset_right = 20.0
+offset_bottom = 41.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Spinner" type="Range" parent="bg/popup/progress"]
+_import_path = NodePath("")
+unique_name_in_owner = false
+process_mode = 0
+process_priority = 0
+process_physics_priority = 0
+process_thread_group = 0
+physics_interpolation_mode = 2
+auto_translate_mode = 0
+editor_description = ""
+visible = true
+modulate = Color(1, 1, 1, 1)
+self_modulate = Color(1, 1, 1, 1)
+show_behind_parent = false
+top_level = false
+clip_children = 0
+light_mask = 1
+visibility_layer = 1
+z_index = 0
+z_as_relative = true
+y_sort_enabled = false
+texture_filter = 0
+texture_repeat = 0
+material = null
+use_parent_material = false
+clip_contents = true
+custom_minimum_size = Vector2(16, 16)
+layout_direction = 0
+layout_mode = 0
+anchors_preset = 0
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 40.0
+offset_bottom = 40.0
+grow_horizontal = 1
+grow_vertical = 1
+rotation = 0.0
+scale = Vector2(1, 1)
+pivot_offset = Vector2(0, 0)
+size_flags_horizontal = 1
+size_flags_vertical = 1
+size_flags_stretch_ratio = 1.0
+localize_numeral_system = true
+tooltip_text = ""
+tooltip_auto_translate_mode = 0
+focus_neighbor_left = NodePath("")
+focus_neighbor_top = NodePath("")
+focus_neighbor_right = NodePath("")
+focus_neighbor_bottom = NodePath("")
+focus_next = NodePath("")
+focus_previous = NodePath("")
+focus_mode = 0
+mouse_filter = 0
+mouse_force_pass_scroll_events = true
+mouse_default_cursor_shape = 0
+theme = null
+theme_type_variation = &""
+min_value = 0.0
+max_value = 100.0
+step = 1.0
+value = 0.0
+exp_edit = false
+rounded = false
+allow_greater = false
+allow_lesser = false
+script = ExtResource("13")
+color_progress = Color(1, 1, 1, 1)
+color_background = Color(0, 0, 0, 0)
+metadata/_custom_type_script = "uid://dcoqdsgcqobl6"
+
+[node name="Label" type="Label" parent="bg/popup/progress"]
+layout_mode = 0
+offset_left = -88.0
+offset_top = 49.0
+offset_right = 127.0
+offset_bottom = 72.0
+theme_override_font_sizes/font_size = 20
+text = "GLOADING"
+horizontal_alignment = 1
+
+[node name="event_icon" type="TextureRect" parent="bg/popup"]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 72.0
+offset_right = 197.0
+offset_bottom = 217.0
+texture = ExtResource("14")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="desc" type="Label" parent="bg/popup"]
+layout_mode = 0
+offset_left = 203.5
+offset_top = 134.0
+offset_right = 810.5
+offset_bottom = 182.0
+theme_override_colors/font_color = Color(0.849886, 0, 0.129821, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 15
+text = "Love is everywhere.... literally! Collect Casanova's Roses from Wild & Arena battles then exchange them for different rewards!"
+autowrap_mode = 2
+
+[node name="event" parent="bg/popup" instance=ExtResource("15")]
+unique_name_in_owner = true
+offset_left = 697.0
+offset_top = 71.0
+offset_right = 812.0
+offset_bottom = 100.0
+icon = ExtResource("16")
+store = true
+
+[node name="cap" type="Label" parent="bg/popup/event"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_top = 33.0
+offset_right = 113.0
+offset_bottom = 46.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.27451, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 10
+horizontal_alignment = 1
+
+[node name="time_left" type="Label" parent="bg/popup"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 205.5
+offset_top = 185.0
+offset_right = 410.5
+offset_bottom = 205.0
+theme_override_colors/font_outline_color = Color(0.0804133, 0.0644062, 0.278144, 1)
+
+[node name="timer" type="Timer" parent="bg/popup"]
+unique_name_in_owner = true
+autostart = true
+
+[node name="title" type="TextureRect" parent="bg/popup"]
+layout_mode = 0
+offset_left = 156.0
+offset_top = 66.0
+offset_right = 475.0
+offset_bottom = 121.0
+texture = ExtResource("17")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="info" type="TextureButton" parent="bg/popup"]
+layout_mode = 0
+offset_left = 818.5
+offset_top = 69.0
+offset_right = 850.5
+offset_bottom = 101.0
+texture_normal = ExtResource("18")
+script = ExtResource("19")
+tooltip = "Information"
+no_flip = true
+metadata/_custom_type_script = "uid://boroxfhyoqnkp"
+
+[connection signal="pressed" from="bg/popup/close" to="." method="_on_exit_pressed"]
+[connection signal="timeout" from="bg/popup/timer" to="." method="_on_timer_timeout"]
+[connection signal="pressed" from="bg/popup/info" to="." method="_on_info_pressed"]

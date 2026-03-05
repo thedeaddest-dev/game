@@ -1,0 +1,37 @@
+[gd_scene load_steps=5 format=3 uid="uid://dxys734f3ud1p"]
+
+[ext_resource type="PackedScene" uid="uid://c3lbf0sorwb4s" path="res://scenes/world/base_objects/base_magicite_npc.tscn" id="1"]
+[ext_resource type="Shader" path="res://shaders/distortion.gdshader" id="2"]
+[ext_resource type="Texture2D" uid="uid://ds6qmb1s2on55" path="res://assets/scenes/world/locations/moon/objects/singularitas_boss_object.png" id="3"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_38w21"]
+resource_local_to_scene = true
+shader = ExtResource("2")
+shader_parameter/wave_amplitude = 0.007
+shader_parameter/wave_frequency = 22.247
+shader_parameter/wave_speed = 1.573
+shader_parameter/pulse_amplitude = 0.032
+shader_parameter/pulse_speed = 1.101
+shader_parameter/fps_rate = 12.0
+shader_parameter/modulate_color = Color(1, 1, 1, 1)
+
+[node name="singularitas" instance=ExtResource("1")]
+display_text = "Mysterious Void"
+npc_dialogue_name = "Singularitas"
+
+[node name="Sprite2D" parent="." index="0"]
+material = SubResource("ShaderMaterial_38w21")
+position = Vector2(7, -148)
+texture = ExtResource("3")
+
+[node name="player_detector" parent="." index="1"]
+polygon = PackedVector2Array()
+
+[node name="polygon" parent="." index="2"]
+offset_left = -50.0
+offset_top = -252.0
+offset_right = 52.0
+offset_bottom = -44.0
+
+[node name="target" parent="." index="3"]
+position = Vector2(-27, 27)

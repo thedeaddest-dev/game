@@ -1,0 +1,51 @@
+[gd_scene load_steps=9 format=3 uid="uid://duh4xl4qed5xy"]
+
+[ext_resource type="Script" uid="uid://dpm5jqp5eg3ed" path="res://scenes/common_ui/buttons/light_blue.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://brg1nywngu07c" path="res://assets/scenes/common/ButtonBGLightBlue.png" id="2"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xahh5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fqn8o"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cxc6k"]
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mw404"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_v510c"]
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_t20mh"]
+
+[node name="LightBlue" type="Button"]
+show_behind_parent = true
+custom_minimum_size = Vector2(84, 36)
+offset_right = 84.0
+offset_bottom = 36.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 14
+theme_override_styles/focus = SubResource("StyleBoxEmpty_xahh5")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_fqn8o")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_cxc6k")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_mw404")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_v510c")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_t20mh")
+text = "Button"
+flat = true
+script = ExtResource("1")
+metadata/_edit_group_ = true
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+texture = ExtResource("2")
+patch_margin_left = 5
+patch_margin_top = 5
+patch_margin_right = 5
+patch_margin_bottom = 5

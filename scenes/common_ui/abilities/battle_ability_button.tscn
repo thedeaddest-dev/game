@@ -1,0 +1,125 @@
+[gd_scene load_steps=9 format=3 uid="uid://ch3xe7r37htdh"]
+
+[ext_resource type="Texture2D" uid="uid://ckjvt251cmwek" path="res://assets/scenes/abilities/v2/AbilityButtonV2Default.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bs4e7jrsm8oyy" path="res://assets/scenes/abilities/v2/AbilityButtonV2Pressed.png" id="2"]
+[ext_resource type="Script" uid="uid://cc5ak05inthpm" path="res://scenes/common_ui/abilities/battle_ability_button.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://dmjfsj2s72fko" path="res://assets/scenes/abilities/v2/Shine.png" id="4"]
+[ext_resource type="PackedScene" uid="uid://d4ubgvd68f8g" path="res://scenes/common_ui/abilities/ability_icon_v2.tscn" id="5"]
+[ext_resource type="Script" uid="uid://baffx0iqnp4pl" path="res://singletons/autosizer.gd" id="6"]
+[ext_resource type="Texture2D" uid="uid://bf31gau1deyfl" path="res://assets/scenes/abilities/v2/DefaultRechargingTextContainer.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://r1dbsugignw2" path="res://assets/scenes/abilities/v2/maxuses.png" id="8"]
+
+[node name="BattleAbilityButton" type="TextureButton"]
+offset_right = 177.0
+offset_bottom = 60.0
+texture_normal = ExtResource("1")
+texture_pressed = ExtResource("2")
+texture_hover = ExtResource("2")
+script = ExtResource("3")
+
+[node name="shine" type="TextureRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -68.0
+offset_top = -33.5
+offset_right = 68.0
+offset_bottom = 33.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4")
+
+[node name="icon" parent="." instance=ExtResource("5")]
+unique_name_in_owner = true
+show_behind_parent = false
+layout_mode = 1
+offset_left = 8.0
+offset_top = 12.0
+offset_right = 48.0
+offset_bottom = 52.0
+ability_type = "Physical"
+
+[node name="name" type="Label" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 43)
+layout_mode = 2
+offset_left = 50.0
+offset_top = 7.0
+offset_right = 192.0
+offset_bottom = 64.0
+theme_override_font_sizes/font_size = 14
+text = "OVERWHELM"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+justification_flags = 0
+paragraph_separator = "\\a"
+uppercase = true
+script = ExtResource("6")
+max_width = 140
+max_height = 56
+max_lines = 3
+metadata/_custom_type_script = "uid://baffx0iqnp4pl"
+
+[node name="recharging" type="TextureRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 82.0
+offset_top = 55.0
+offset_right = 199.0
+offset_bottom = 72.0
+texture = ExtResource("7")
+stretch_mode = 2
+
+[node name="count" type="Label" parent="recharging"]
+unique_name_in_owner = true
+layout_direction = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -59.0
+offset_top = -6.5
+offset_right = 59.0
+offset_bottom = 6.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 10
+text = "RECHARGING (5)"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="maxusebg" type="TextureRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_right = 58.0
+offset_bottom = 33.0
+mouse_filter = 0
+texture = ExtResource("8")
+stretch_mode = 2
+
+[node name="maxuses" type="Label" parent="maxusebg"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 5.0
+offset_top = 4.0
+offset_right = 14.0
+offset_bottom = 20.0
+theme_override_font_sizes/font_size = 12
+text = "3"
+
+[connection signal="button_down" from="." to="." method="_on_button_down"]
+[connection signal="button_up" from="." to="." method="_on_button_up"]
+[connection signal="pressed" from="." to="." method="_on_click"]
+[connection signal="mouse_entered" from="maxusebg" to="." method="_on_maxusebg_mouse_entered"]
+[connection signal="mouse_exited" from="maxusebg" to="." method="_on_maxusebg_mouse_exited"]

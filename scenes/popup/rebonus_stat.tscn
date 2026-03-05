@@ -1,0 +1,136 @@
+[gd_scene load_steps=18 format=3 uid="uid://d22xwhjeq5l15"]
+
+[ext_resource type="Script" uid="uid://o0e47uhwi2bq" path="res://scenes/popup/rebonus_stat.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b8cifhqyaq23" path="res://assets/scenes/manage/miscritunselected.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://ffmg3mk046h7" path="res://assets/scenes/manage/CheckboxGreenTrue.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://nbc56nu5r0vs" path="res://assets/scenes/filters/Checkbox.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://hmrh5k2s15br" path="res://assets/scenes/common/stats/large/ed.png" id="5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2obq0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_c7gvb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_f2mtj"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jj8vf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xhjfk"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fj630"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_myygo"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_s02gy"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_um0gl"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_l6val"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_73ebq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yxalq"]
+
+[node name="RebonusStat" type="Control"]
+custom_minimum_size = Vector2(261, 46)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 261.0
+offset_bottom = 46.0
+script = ExtResource("1")
+
+[node name="bg" type="TextureRect" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(260, 0)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2")
+
+[node name="checkbox" type="CheckBox" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 8.0
+offset_top = -14.5
+offset_right = 35.0
+offset_bottom = 14.5
+grow_vertical = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_2obq0")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_c7gvb")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_f2mtj")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_jj8vf")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_xhjfk")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_fj630")
+theme_override_icons/checked = ExtResource("3")
+theme_override_icons/unchecked = ExtResource("4")
+theme_override_icons/checked_disabled = ExtResource("3")
+theme_override_icons/unchecked_disabled = ExtResource("4")
+
+[node name="touch" type="Button" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 3.0
+offset_top = 7.0
+offset_right = 35.0
+offset_bottom = 40.0
+theme_override_styles/focus = SubResource("StyleBoxEmpty_myygo")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_s02gy")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_um0gl")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_l6val")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_73ebq")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_yxalq")
+flat = true
+
+[node name="stat_icon" type="TextureRect" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 32.0
+offset_top = -14.0
+offset_right = 60.0
+offset_bottom = 14.0
+grow_vertical = 2
+texture = ExtResource("5")
+expand_mode = 1
+
+[node name="stat" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 66.0
+offset_top = 2.0
+offset_right = 214.0
+offset_bottom = 44.0
+theme_override_colors/font_color = Color(0.592157, 0.65098, 0.72549, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 14
+text = "Elemental Defense"
+vertical_alignment = 1
+
+[node name="value" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -44.0
+offset_top = -9.0
+offset_right = -11.0
+offset_bottom = 9.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.886275, 0.929412, 1, 1)
+theme_override_font_sizes/font_size = 14
+text = "100"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[connection signal="toggled" from="checkbox" to="." method="_on_checkbox_toggled"]
+[connection signal="pressed" from="touch" to="." method="_on_touch_pressed"]

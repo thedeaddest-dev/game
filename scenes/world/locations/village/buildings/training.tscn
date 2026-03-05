@@ -1,0 +1,48 @@
+[gd_scene load_steps=5 format=3 uid="uid://gtlouo4fj6qk"]
+
+[ext_resource type="PackedScene" uid="uid://c5xreyuepkjrc" path="res://scenes/world/base_objects/base_building.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://da0ogdjw4u0yo" path="res://assets/scenes/world/locations/village/buildings/training.png" id="2"]
+[ext_resource type="SpriteFrames" uid="uid://bihofmrvqnysa" path="res://scenes/world/sprite_frames/default_animations.tres" id="3"]
+[ext_resource type="AudioStream" uid="uid://cr2mqqlaw1nfp" path="res://assets/sounds/world_sfx/fire_loop.mp3" id="4"]
+
+[node name="training" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-6, -34)
+texture = ExtResource("2")
+
+[node name="capture_mouse" parent="." index="2"]
+disabled = true
+
+[node name="fire1" type="AnimatedSprite2D" parent="." index="3"]
+position = Vector2(-255, -230)
+sprite_frames = ExtResource("3")
+animation = &"fire_big"
+autoplay = "fire_big"
+
+[node name="fire2" type="AnimatedSprite2D" parent="." index="4"]
+position = Vector2(-25, -114)
+sprite_frames = ExtResource("3")
+animation = &"fire_big"
+autoplay = "fire_big"
+frame_progress = 0.564306
+
+[node name="fire3" type="AnimatedSprite2D" parent="." index="5"]
+position = Vector2(14, -362)
+sprite_frames = ExtResource("3")
+animation = &"fire_big"
+autoplay = "fire_big"
+frame_progress = 0.564306
+
+[node name="fire4" type="AnimatedSprite2D" parent="." index="6"]
+position = Vector2(245, -249)
+sprite_frames = ExtResource("3")
+animation = &"fire_big"
+autoplay = "fire_big"
+frame_progress = 0.564306
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." index="7"]
+stream = ExtResource("4")
+autoplay = true
+max_distance = 900.0
+bus = &"World"

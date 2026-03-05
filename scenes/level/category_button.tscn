@@ -1,0 +1,54 @@
+[gd_scene load_steps=8 format=3 uid="uid://87q4ahrmhic0"]
+
+[ext_resource type="Script" uid="uid://e0627sccgwl1" path="res://scenes/level/category_button.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://d0pj7a2ldwul3" path="res://assets/scenes/common/ButtonBGDarkGreen.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://c7ywuejo44k8b" path="res://assets/scenes/common/ButtonArrowDownDarkGreen.png" id="3"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3sdvu"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ki5x5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_q2odk"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rrrws"]
+
+[node name="CategoryButton" type="Button"]
+custom_minimum_size = Vector2(85, 35)
+offset_right = 2.0
+offset_bottom = 2.0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_outline_color = Color(0.188235, 0.262745, 0, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_styles/focus = SubResource("StyleBoxEmpty_3sdvu")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_ki5x5")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_q2odk")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_rrrws")
+text = "Outfit"
+flat = true
+script = ExtResource("1")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(42.5, 17.5)
+texture = ExtResource("2")
+patch_margin_left = 6
+patch_margin_top = 7
+patch_margin_right = 6
+patch_margin_bottom = 7
+
+[node name="arrow" type="TextureRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 37.0
+offset_top = 31.0
+offset_right = 49.0
+offset_bottom = 43.0
+texture = ExtResource("3")
+stretch_mode = 2

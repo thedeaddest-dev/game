@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://be6bg3fnqdy57"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://b7e85vnmsf26r" path="res://assets/scenes/world/locations/hidden_forest/objects/alpha_object.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-2, -36)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-16, -88, 22, -81, 49, -38, 5, -14, 19, 0, -2, 8, -25, 2, -10, -18, -47, -28, -50, -60)

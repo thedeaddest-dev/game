@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://d38qbvpioxnht"]
+
+[ext_resource type="Texture2D" uid="uid://bmpj3r67u4yj3" path="res://assets/scenes/world/locations/vi_town/not_searchable/church_statue.png" id="1"]
+
+[node name="not_searchable" type="Sprite2D"]
+texture = ExtResource("1")
+offset = Vector2(0, -85)

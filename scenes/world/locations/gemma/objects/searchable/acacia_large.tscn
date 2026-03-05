@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://cw0fi5shio4ut"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://dydo71n2x0tlr" path="res://assets/scenes/world/locations/gemma/objects/acacia_large.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(1, -64)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-9, -16, -16, -46, -66, -26, -148, -152, -14, -169, 150, -132, 78, -61, 17, -57, 12, -31, 26, 11, -26, 15)

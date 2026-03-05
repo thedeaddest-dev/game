@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://nwudpsku4h37"]
+
+[ext_resource type="Script" uid="uid://dqayobtbcrj2b" path="res://scenes/world/base_objects/base_audio_2d_with_delay.gd" id="1"]
+
+[node name="BaseAudio2dWithDelay" type="AudioStreamPlayer2D"]
+bus = &"World"
+script = ExtResource("1")

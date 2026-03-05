@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://caffjonhjj1fc"]
+
+[ext_resource type="PackedScene" uid="uid://dps7x61q82af6" path="res://scenes/world/base_objects/base_explorer.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://3qosy83vtvp8" path="res://assets/scenes/world/npc/collector.png" id="2"]
+
+[node name="mansion_explorer" instance=ExtResource("1")]
+display_text = "Miscrit Collector"
+npc_dialogue_name = "Miscrit Collector"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-14, -73)
+texture = ExtResource("2")
+
+[node name="polygon" parent="." index="1"]
+offset_left = -36.0
+offset_top = -149.0
+offset_right = 31.0
+offset_bottom = 16.0
+
+[node name="target" parent="." index="2"]
+position = Vector2(-37, -32)

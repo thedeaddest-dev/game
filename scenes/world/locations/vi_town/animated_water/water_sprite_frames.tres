@@ -1,0 +1,197 @@
+[gd_resource type="SpriteFrames" load_steps=29 format=3 uid="uid://bdbrtmmk81the"]
+
+[ext_resource type="Texture2D" uid="uid://d2k5q52xax8mt" path="res://assets/scenes/world/locations/vi_town/water/battle_arena_pillar_animation.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://jfu1eehp0y8g" path="res://assets/scenes/world/locations/vi_town/water/church_statue_water_animation.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://75d2kntph1kg" path="res://assets/scenes/world/locations/vi_town/water/element-court-animation.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://cwby65j6tr7fm" path="res://assets/scenes/world/locations/vi_town/water/element-post-water1.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://d4ac1c0llrxy8" path="res://assets/scenes/world/locations/vi_town/water/element-post-water2.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://dhia6lf5j3wlv" path="res://assets/scenes/world/locations/vi_town/water/light_house_base_water_animation.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://ci8et54d68xyb" path="res://assets/scenes/world/locations/vi_town/water/training_arena_water_animation.png" id="7"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yk83b"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 166, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_utb04"]
+atlas = ExtResource("1")
+region = Rect2(0, 57, 166, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g6sor"]
+atlas = ExtResource("1")
+region = Rect2(0, 114, 166, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s6fai"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 118, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kq62g"]
+atlas = ExtResource("2")
+region = Rect2(0, 56, 118, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jayaj"]
+atlas = ExtResource("2")
+region = Rect2(0, 112, 118, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6do8e"]
+atlas = ExtResource("3")
+region = Rect2(0, 0, 357, 83)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4ri7x"]
+atlas = ExtResource("3")
+region = Rect2(0, 83, 357, 83)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8r0k8"]
+atlas = ExtResource("3")
+region = Rect2(0, 166, 357, 83)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hu8hp"]
+atlas = ExtResource("4")
+region = Rect2(0, 0, 123, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j4yhx"]
+atlas = ExtResource("4")
+region = Rect2(0, 48, 123, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6t1t6"]
+atlas = ExtResource("4")
+region = Rect2(0, 96, 123, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v66bd"]
+atlas = ExtResource("5")
+region = Rect2(0, 0, 124, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_67gax"]
+atlas = ExtResource("5")
+region = Rect2(0, 50, 124, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e0sy2"]
+atlas = ExtResource("5")
+region = Rect2(0, 100, 124, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cpwyn"]
+atlas = ExtResource("6")
+region = Rect2(0, 0, 475, 235)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pkb6f"]
+atlas = ExtResource("6")
+region = Rect2(0, 235, 475, 235)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fi4wr"]
+atlas = ExtResource("6")
+region = Rect2(0, 470, 475, 235)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_utuv2"]
+atlas = ExtResource("7")
+region = Rect2(0, 0, 473, 268)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ym5ii"]
+atlas = ExtResource("7")
+region = Rect2(0, 268, 473, 268)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pgta8"]
+atlas = ExtResource("7")
+region = Rect2(0, 536, 473, 268)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yk83b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_utb04")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g6sor")
+}],
+"loop": true,
+"name": &"battle_arena_pillar_animation",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s6fai")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kq62g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jayaj")
+}],
+"loop": true,
+"name": &"church_statue_water_animation",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6do8e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4ri7x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8r0k8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4ri7x")
+}],
+"loop": true,
+"name": &"element-court-animation",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hu8hp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j4yhx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6t1t6")
+}],
+"loop": true,
+"name": &"element-post-water1",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v66bd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_67gax")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e0sy2")
+}],
+"loop": true,
+"name": &"element-post-water2",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cpwyn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pkb6f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fi4wr")
+}],
+"loop": true,
+"name": &"light_house_base_water_animation",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_utuv2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ym5ii")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pgta8")
+}],
+"loop": true,
+"name": &"training_arena_water_animation",
+"speed": 7.0
+}]

@@ -1,0 +1,63 @@
+[gd_scene load_steps=7 format=3 uid="uid://dlv5mf2lt5cb5"]
+
+[ext_resource type="PackedScene" uid="uid://d0wqjhej335v5" path="res://scenes/world/base_objects/base_object_searchable_animated.tscn" id="1"]
+[ext_resource type="Script" uid="uid://dwxocj2x0bp40" path="res://scenes/world/base_objects/animation_player_randomizer.gd" id="2"]
+[ext_resource type="SpriteFrames" uid="uid://b5m4jdpt2ple1" path="res://scenes/world/locations/shack/sprite_frames.tres" id="3"]
+
+[sub_resource type="Animation" id="Animation_mqah3"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(6, -70)]
+}
+
+[sub_resource type="Animation" id="Animation_dcnwg"]
+resource_name = "idle"
+length = 6.0
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2.5),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 0,
+"values": [Vector2(2, -48), Vector2(6, -77)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6y4lc"]
+_data = {
+&"RESET": SubResource("Animation_mqah3"),
+&"idle": SubResource("Animation_dcnwg")
+}
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." index="0"]
+libraries = {
+&"": SubResource("AnimationLibrary_6y4lc")
+}
+script = ExtResource("2")
+anim_name = "idle"
+
+[node name="Sprite2D" parent="." index="1"]
+position = Vector2(6, -70)
+sprite_frames = ExtResource("3")
+animation = &"magicbroom"
+autoplay = "magicbroom"
+frame_progress = 0.832478
+
+[node name="CollisionPolygon2D" parent="." index="2"]
+polygon = PackedVector2Array(-4, -149, 22, -146, 27, 24, -28, 22)

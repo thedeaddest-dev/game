@@ -1,0 +1,308 @@
+[gd_scene load_steps=20 format=3 uid="uid://c4dyl1634de7"]
+
+[ext_resource type="Script" uid="uid://dgnn1l1vsv4m8" path="res://scenes/common_ui/settings/user_settings.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b0pbusw3hjdt2" path="res://assets/scenes/common/ButtonBGDarkLightBlue3Corner.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://d0pj7a2ldwul3" path="res://assets/scenes/common/ButtonBGDarkGreen.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://drhjoj51kpeqe" path="res://scenes/common_ui/buttons/close_button.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://cqs7lls7xdaab" path="res://scenes/common_ui/settings/settings_tab.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://fmvmg5a87t7g" path="res://scenes/common_ui/settings/profile_settings.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://cg2kc2xj7bicc" path="res://scenes/common_ui/settings/account_settings.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://dtvpeehrrt25y" path="res://scenes/common_ui/settings/display_settings.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://cn7danqjjn1s3" path="res://scenes/common_ui/settings/sound_settings.tscn" id="9"]
+[ext_resource type="Texture2D" uid="uid://b3jn4drrul52j" path="res://assets/scenes/common/globe.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://dqdjbmgdvutbj" path="res://assets/scenes/common/yt.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://c5g4q316gdk0u" path="res://assets/scenes/common/discord.png" id="12"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ojw8n"]
+bg_color = Color(0.360784, 0.478431, 0.572549, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vmso6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_s5kmq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_eccbi"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_672rn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2167l"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_u5kuv"]
+
+[node name="Settings" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.333333)
+
+[node name="popup" type="NinePatchRect" parent="bg"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -357.5
+offset_top = -253.5
+offset_right = 357.5
+offset_bottom = 253.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+patch_margin_left = 22
+patch_margin_top = 21
+patch_margin_right = 9
+patch_margin_bottom = 12
+
+[node name="title" type="NinePatchRect" parent="bg/popup"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 6.0
+offset_top = -34.0
+offset_right = 195.0
+offset_bottom = 26.0
+texture = ExtResource("3")
+patch_margin_left = 6
+patch_margin_top = 7
+patch_margin_right = 6
+patch_margin_bottom = 7
+
+[node name="title_text" type="Label" parent="bg/popup/title"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 186.0
+offset_bottom = 42.0
+theme_override_colors/font_outline_color = Color(0.188235, 0.262745, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 18
+text = "USETTINGS_HEADER"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="close" parent="bg/popup" instance=ExtResource("4")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 686.0
+offset_top = -18.0
+offset_right = 733.0
+offset_bottom = 33.0
+
+[node name="Panel" type="Panel" parent="bg/popup"]
+layout_mode = 0
+offset_left = 200.0
+offset_top = 56.5
+offset_right = 202.0
+offset_bottom = 477.5
+theme_override_styles/panel = SubResource("StyleBoxFlat_ojw8n")
+
+[node name="tabs" type="VBoxContainer" parent="bg/popup"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 21.0
+offset_top = 1.5
+offset_right = 247.0
+offset_bottom = 502.5
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="profile" parent="bg/popup/tabs" instance=ExtResource("5")]
+layout_mode = 2
+setting = "USETTINGS_PROFILE"
+selected = true
+
+[node name="account" parent="bg/popup/tabs" instance=ExtResource("5")]
+layout_mode = 2
+setting = "USETTINGS_ACCOUNT"
+
+[node name="sound" parent="bg/popup/tabs" instance=ExtResource("5")]
+layout_mode = 2
+setting = "USETTINGS_SOUND"
+
+[node name="display" parent="bg/popup/tabs" instance=ExtResource("5")]
+layout_mode = 2
+setting = "USETTINGS_DISPLAY"
+
+[node name="community" parent="bg/popup/tabs" instance=ExtResource("5")]
+layout_mode = 2
+setting = "USETTINGS_ABOUT"
+
+[node name="logout" parent="bg/popup/tabs" instance=ExtResource("5")]
+layout_mode = 2
+setting = "USETTINGS_LOGOUT"
+
+[node name="panes" type="Control" parent="bg/popup"]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ProfileSettings" parent="bg/popup/panes" instance=ExtResource("6")]
+unique_name_in_owner = true
+offset_left = 219.0
+offset_top = 106.0
+offset_right = 704.0
+offset_bottom = 458.0
+
+[node name="AccountSettings" parent="bg/popup/panes" instance=ExtResource("7")]
+unique_name_in_owner = true
+visible = false
+offset_left = 220.5
+offset_top = 107.5
+offset_right = 705.5
+offset_bottom = 502.5
+
+[node name="DisplaySettings" parent="bg/popup/panes" instance=ExtResource("8")]
+unique_name_in_owner = true
+visible = false
+offset_left = 219.0
+offset_top = 106.0
+offset_right = 704.0
+offset_bottom = 501.0
+
+[node name="SoundSettings" parent="bg/popup/panes" instance=ExtResource("9")]
+unique_name_in_owner = true
+visible = false
+offset_left = 219.0
+offset_top = 106.0
+offset_right = 704.0
+offset_bottom = 501.0
+
+[node name="Community" type="Control" parent="bg/popup/panes"]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 0
+offset_left = 218.0
+offset_top = 106.0
+offset_right = 684.0
+offset_bottom = 455.0
+
+[node name="Website" type="HBoxContainer" parent="bg/popup/panes/Community"]
+layout_mode = 0
+offset_left = 0.5
+offset_top = 158.5
+offset_right = 356.5
+offset_bottom = 198.5
+
+[node name="TextureRect" type="TextureRect" parent="bg/popup/panes/Community/Website"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+texture = ExtResource("10")
+expand_mode = 1
+
+[node name="wom" type="Button" parent="bg/popup/panes/Community/Website"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_styles/focus = SubResource("StyleBoxEmpty_vmso6")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_s5kmq")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_eccbi")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_672rn")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_2167l")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_u5kuv")
+text = "UABOUT_WEBSITE"
+flat = true
+
+[node name="Youtube" type="HBoxContainer" parent="bg/popup/panes/Community"]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 223.0
+offset_right = 363.0
+offset_bottom = 263.0
+
+[node name="MarginContainer" type="MarginContainer" parent="bg/popup/panes/Community/Youtube"]
+layout_mode = 2
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_right = 6
+
+[node name="TextureRect" type="TextureRect" parent="bg/popup/panes/Community/Youtube/MarginContainer"]
+custom_minimum_size = Vector2(28, 30)
+layout_mode = 2
+texture = ExtResource("11")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="yt" type="Button" parent="bg/popup/panes/Community/Youtube"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_styles/focus = SubResource("StyleBoxEmpty_vmso6")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_s5kmq")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_eccbi")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_672rn")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_2167l")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_u5kuv")
+text = "UABOUT_YOUTUBE"
+flat = true
+
+[node name="Discord" type="HBoxContainer" parent="bg/popup/panes/Community"]
+layout_mode = 0
+offset_left = 1.5
+offset_top = 288.5
+offset_right = 357.5
+offset_bottom = 328.5
+
+[node name="TextureRect" type="TextureRect" parent="bg/popup/panes/Community/Discord"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+texture = ExtResource("12")
+expand_mode = 1
+
+[node name="discord" type="Button" parent="bg/popup/panes/Community/Discord"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_styles/focus = SubResource("StyleBoxEmpty_vmso6")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_s5kmq")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_eccbi")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_672rn")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_2167l")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_u5kuv")
+text = "UABOUT_DISCORD"
+flat = true
+
+[node name="info" type="Label" parent="bg/popup/panes/Community"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 4.5
+offset_top = -20.0
+offset_right = 249.5
+offset_bottom = 83.0
+text = "no info"
+
+[node name="time" type="Label" parent="bg/popup/panes/Community"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 5.0
+offset_top = 115.0
+offset_right = 250.0
+offset_bottom = 135.0
+text = "Server Time: "
+
+[connection signal="pressed" from="bg/popup/close" to="." method="_on_close_pressed"]
+[connection signal="pressed" from="bg/popup/panes/Community/Website/wom" to="." method="_on_wom_pressed"]
+[connection signal="pressed" from="bg/popup/panes/Community/Youtube/yt" to="." method="_on_yt_pressed"]
+[connection signal="pressed" from="bg/popup/panes/Community/Discord/discord" to="." method="_on_discord_pressed"]

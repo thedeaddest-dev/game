@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://27jm4m8f5ijr"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://8v5roqlrxasv" path="res://assets/scenes/world/locations/mansion/objects/coveredbookshelf.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(9, -85)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(67, -39, 86, -19, 107, -9, 91, -1, 84, 17, 30, 23, 39, 33, -3, 39, -23, 52, -33, 68, -86, 62, -66, 46, -70, 20, -87, 13, -86, -177, 25, -238, 71, -215)

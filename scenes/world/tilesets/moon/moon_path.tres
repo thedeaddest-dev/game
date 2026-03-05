@@ -1,0 +1,94 @@
+[gd_resource type="TileSet" load_steps=23 format=3 uid="uid://ctol8yhdsnrug"]
+
+[ext_resource type="Texture2D" uid="uid://bahnmd0ug6wp3" path="res://assets/scenes/world/tiles/moon_tiles/moon_path1.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bhhhwhiowx2l" path="res://assets/scenes/world/tiles/moon_tiles/moon_path2.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://ccyvxpvkch1w8" path="res://assets/scenes/world/tiles/moon_tiles/moon_path12.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://c757q2sdsw65a" path="res://assets/scenes/world/tiles/moon_tiles/moon_path3.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://duj4fr3g46n3m" path="res://assets/scenes/world/tiles/moon_tiles/moon_path4.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://w5ltope6w67x" path="res://assets/scenes/world/tiles/moon_tiles/moon_path5.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://dw5n8khinb1ld" path="res://assets/scenes/world/tiles/moon_tiles/moon_path6.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://bd1rabfgxbps8" path="res://assets/scenes/world/tiles/moon_tiles/moon_path7.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://hg8asc3s0vww" path="res://assets/scenes/world/tiles/moon_tiles/moon_path8.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://dh7obuh7hiqtb" path="res://assets/scenes/world/tiles/moon_tiles/moon_path9.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://uy0xe7kybgpj" path="res://assets/scenes/world/tiles/moon_tiles/moon_path11.png" id="11"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_74hb0"]
+texture = ExtResource("1")
+texture_region_size = Vector2i(111, 59)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4nnd3"]
+texture = ExtResource("2")
+texture_region_size = Vector2i(112, 57)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lfu4r"]
+texture = ExtResource("3")
+texture_region_size = Vector2i(220, 98)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_v00md"]
+texture = ExtResource("4")
+texture_region_size = Vector2i(90, 48)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dwg5p"]
+texture = ExtResource("5")
+texture_region_size = Vector2i(203, 99)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tvevn"]
+texture = ExtResource("6")
+texture_region_size = Vector2i(195, 92)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3afti"]
+texture = ExtResource("7")
+texture_region_size = Vector2i(176, 100)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ss48v"]
+texture = ExtResource("8")
+texture_region_size = Vector2i(185, 102)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vqfut"]
+texture = ExtResource("9")
+texture_region_size = Vector2i(196, 101)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_n1xmv"]
+texture = ExtResource("10")
+texture_region_size = Vector2i(190, 103)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_18lu1"]
+texture = ExtResource("11")
+texture_region_size = Vector2i(213, 106)
+0:0/0 = 0
+0:0/0/script = null
+
+[resource]
+tile_shape = 1
+tile_size = Vector2i(64, 32)
+sources/0 = SubResource("TileSetAtlasSource_74hb0")
+sources/1 = SubResource("TileSetAtlasSource_4nnd3")
+sources/2 = SubResource("TileSetAtlasSource_v00md")
+sources/3 = SubResource("TileSetAtlasSource_dwg5p")
+sources/4 = SubResource("TileSetAtlasSource_tvevn")
+sources/5 = SubResource("TileSetAtlasSource_3afti")
+sources/6 = SubResource("TileSetAtlasSource_ss48v")
+sources/7 = SubResource("TileSetAtlasSource_vqfut")
+sources/8 = SubResource("TileSetAtlasSource_n1xmv")
+sources/9 = SubResource("TileSetAtlasSource_18lu1")
+sources/10 = SubResource("TileSetAtlasSource_lfu4r")

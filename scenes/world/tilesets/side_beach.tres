@@ -1,0 +1,54 @@
+[gd_resource type="TileSet" load_steps=24 format=3 uid="uid://b8hho1l5v4kmc"]
+
+[ext_resource type="PackedScene" uid="uid://bv47kbacwiw0t" path="res://scenes/world/locations/common/tile_scenes/side/beach-boulder-1.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://cs1f8sfunaxnm" path="res://scenes/world/locations/common/tile_scenes/side/beach-boulder-2.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://3g07c0ocrsov" path="res://scenes/world/locations/common/tile_scenes/side/beach-boulder-3.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://2dhgga6rh7mk" path="res://scenes/world/locations/common/tile_scenes/side/beach-boulder-4.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://bepeklrr78kil" path="res://scenes/world/locations/common/tile_scenes/side/beach-fence1.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://iia5lajic7np" path="res://scenes/world/locations/common/tile_scenes/side/beach-fence2.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://bg854vm72nvkn" path="res://scenes/world/locations/common/tile_scenes/side/beach-fence3.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://ch8u6lhvi0ccs" path="res://scenes/world/locations/common/tile_scenes/side/beach-fence4.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://cdsm7vpysr1kj" path="res://scenes/world/locations/beach/objects/searchable/beach-palms01.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://bgub8b5ehaguk" path="res://scenes/world/locations/beach/objects/searchable/coconut_tree_large_b.tscn" id="10"]
+[ext_resource type="PackedScene" uid="uid://cefj1fs0bi3y8" path="res://scenes/world/locations/beach/objects/searchable/coconut_tree_large_c.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://hpf2qmbjqm2d" path="res://scenes/world/locations/beach/objects/searchable/coconut_tree_large_d.tscn" id="12"]
+[ext_resource type="PackedScene" uid="uid://dr1o6op7gjqil" path="res://scenes/world/locations/forest/objects/searchable/tree5.tscn" id="13"]
+[ext_resource type="PackedScene" uid="uid://cu2bxlqfvtm1o" path="res://scenes/world/locations/beach/objects/searchable/beach-palms02.tscn" id="14"]
+[ext_resource type="PackedScene" uid="uid://1gygw1hoho7v" path="res://scenes/world/locations/beach/objects/searchable/dunes-small01.tscn" id="15"]
+[ext_resource type="PackedScene" uid="uid://d2lk8nbcjrajr" path="res://scenes/world/locations/beach/objects/searchable/dunes-small03.tscn" id="16"]
+[ext_resource type="PackedScene" uid="uid://b5jga652d8dap" path="res://scenes/world/locations/beach/objects/searchable/shell01.tscn" id="17"]
+[ext_resource type="PackedScene" uid="uid://c3irko01kisyx" path="res://scenes/world/locations/beach/objects/searchable/shell02.tscn" id="18"]
+[ext_resource type="PackedScene" uid="uid://d1buveh54ay8f" path="res://scenes/world/locations/beach/objects/searchable/coconut_sprout_a.tscn" id="19"]
+[ext_resource type="PackedScene" uid="uid://dnw5gpyp4fmrl" path="res://scenes/world/locations/beach/objects/searchable/coconut_sprout_b.tscn" id="20"]
+[ext_resource type="PackedScene" uid="uid://05ky4fwm2fvm" path="res://scenes/world/locations/beach/objects/searchable/coconut_tree_large_a.tscn" id="21"]
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_c5hlv"]
+resource_name = "Side_Beach"
+scenes/1/scene = ExtResource("1")
+scenes/2/scene = ExtResource("2")
+scenes/3/scene = ExtResource("3")
+scenes/4/scene = ExtResource("4")
+scenes/5/scene = ExtResource("5")
+scenes/6/scene = ExtResource("6")
+scenes/7/scene = ExtResource("7")
+scenes/8/scene = ExtResource("8")
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_nqnqx"]
+resource_name = "Beach"
+scenes/1/scene = ExtResource("9")
+scenes/2/scene = ExtResource("14")
+scenes/3/scene = ExtResource("15")
+scenes/4/scene = ExtResource("16")
+scenes/5/scene = ExtResource("17")
+scenes/6/scene = ExtResource("18")
+scenes/7/scene = ExtResource("19")
+scenes/8/scene = ExtResource("20")
+scenes/9/scene = ExtResource("21")
+scenes/10/scene = ExtResource("10")
+scenes/11/scene = ExtResource("11")
+scenes/12/scene = ExtResource("12")
+scenes/13/scene = ExtResource("13")
+
+[resource]
+sources/0 = SubResource("TileSetScenesCollectionSource_c5hlv")
+sources/1 = SubResource("TileSetScenesCollectionSource_nqnqx")

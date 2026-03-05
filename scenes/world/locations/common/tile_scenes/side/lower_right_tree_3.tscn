@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://hsmfovc103pq"]
+
+[ext_resource type="Texture2D" uid="uid://bjeug8pc3av5k" path="res://assets/scenes/world/tiles/common/borders/lower_right_tree_3.png" id="1"]
+
+[node name="object" type="Node2D"]
+
+[node name="sprite" type="Sprite2D" parent="."]
+position = Vector2(-40, -163)
+texture = ExtResource("1")

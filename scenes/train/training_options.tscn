@@ -1,0 +1,64 @@
+[gd_scene load_steps=5 format=3 uid="uid://dwcmkt362c1qe"]
+
+[ext_resource type="Texture2D" uid="uid://dropv5iyls3kg" path="res://assets/scenes/common/ButtonBGDarkLightBlue.png" id="1"]
+[ext_resource type="Script" uid="uid://5gc7e6qryftj" path="res://scenes/train/training_options.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://bdb8miovv0d4r" path="res://assets/scenes/common/ButtonArrowUpDarkLightBlue.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://cx1x6pj5okoag" path="res://scenes/common_ui/buttons/content_bg_dark.tscn" id="4"]
+
+[node name="TrainingOptions" type="NinePatchRect"]
+offset_right = 122.0
+offset_bottom = 177.0
+texture = ExtResource("1")
+patch_margin_left = 6
+patch_margin_top = 6
+patch_margin_right = 6
+patch_margin_bottom = 6
+script = ExtResource("2")
+
+[node name="arrow" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 90.0
+offset_top = -9.0
+offset_right = 102.0
+offset_bottom = 4.0
+texture = ExtResource("3")
+stretch_mode = 2
+
+[node name="buttons" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 6.0
+offset_right = 116.0
+offset_bottom = 138.0
+
+[node name="rename" parent="buttons" instance=ExtResource("4")]
+layout_mode = 2
+mouse_filter = 1
+text = "UTRAIN_RENAME_MISCRIT"
+text_overrun_behavior = 1
+
+[node name="release" parent="buttons" instance=ExtResource("4")]
+layout_mode = 2
+text = "UTRAIN_RELEASE_INTO_WILD"
+text_overrun_behavior = 1
+
+[node name="retrain" parent="buttons" instance=ExtResource("4")]
+layout_mode = 2
+text = "UTRAIN_RETRAIN_MISCRIT"
+text_overrun_behavior = 1
+
+[node name="rebonus" parent="buttons" instance=ExtResource("4")]
+layout_mode = 2
+text = "UTRAIN_REBONUS_MISCRIT"
+text_overrun_behavior = 1
+
+[node name="swap" parent="buttons" instance=ExtResource("4")]
+layout_mode = 2
+text = "UTRAIN_SWAP_BONUSES"
+text_overrun_behavior = 1
+
+[connection signal="pressed" from="buttons/rename" to="." method="_on_rename_pressed"]
+[connection signal="pressed" from="buttons/release" to="." method="_on_release_pressed"]
+[connection signal="pressed" from="buttons/retrain" to="." method="_on_retrain_pressed"]
+[connection signal="pressed" from="buttons/rebonus" to="." method="_on_rebonus_pressed"]
+[connection signal="pressed" from="buttons/swap" to="." method="_on_swap_pressed"]

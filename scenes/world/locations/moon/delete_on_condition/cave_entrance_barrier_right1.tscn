@@ -1,0 +1,27 @@
+[gd_scene load_steps=5 format=3 uid="uid://btbao1ntn5fcl"]
+
+[ext_resource type="PackedScene" uid="uid://1k75ewtxhal6" path="res://scenes/world/base_objects/base_delete_on_condition.tscn" id="1"]
+[ext_resource type="Shader" uid="uid://d1tm4svyl11ui" path="res://shaders/distortion.gdshader" id="2"]
+[ext_resource type="Texture2D" uid="uid://dl1pepa7wgyat" path="res://assets/scenes/world/locations/moon/objects/cave_entrance_barrier_right1.png" id="3"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ccq0k"]
+shader = ExtResource("2")
+shader_parameter/wave_amplitude = 0.01
+shader_parameter/wave_frequency = 20.0
+shader_parameter/wave_speed = 1.0
+shader_parameter/pulse_amplitude = 0.02
+shader_parameter/pulse_speed = 1.0
+shader_parameter/fps_rate = 24.0
+shader_parameter/modulate_color = Color(1, 1, 1, 1)
+
+[node name="base_delete_on_condition" instance=ExtResource("1")]
+display_text = "The path is blocked, something here must be causing it"
+requirement = "singularitas"
+
+[node name="Sprite2D" parent="." index="0"]
+material = SubResource("ShaderMaterial_ccq0k")
+position = Vector2(0, -72)
+texture = ExtResource("3")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(0, -10, -41, -63, 0, -131, 41, -78)

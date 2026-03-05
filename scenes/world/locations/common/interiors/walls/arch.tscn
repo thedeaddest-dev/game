@@ -1,0 +1,21 @@
+[gd_scene load_steps=5 format=3 uid="uid://dy1evl8srgb60"]
+
+[ext_resource type="PackedScene" uid="uid://ctbhi48oij744" path="res://scenes/world/base_objects/base_object_not_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://b1fy77gamhoa8" path="res://assets/scenes/world/locations/common/interiors/walls/arch_left.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bxq81cff4qrjc" path="res://assets/scenes/world/locations/common/interiors/walls/arch_right.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://duq8uyl2qmt4i" path="res://assets/scenes/world/locations/common/interiors/walls/arch_bottom.png" id="4"]
+
+[node name="object" instance=ExtResource("1")]
+
+[node name="sprite" parent="." index="0"]
+position = Vector2(-42, -86)
+texture = ExtResource("2")
+
+[node name="sprite2" type="Sprite2D" parent="." index="1"]
+position = Vector2(35, -99)
+texture = ExtResource("3")
+
+[node name="sprite3" type="Sprite2D" parent="." index="2"]
+z_index = -1
+position = Vector2(-2, -5)
+texture = ExtResource("4")

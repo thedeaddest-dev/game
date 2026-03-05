@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://bo6toja2vse4b"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://c3ykp4axrwu6x" path="res://assets/scenes/world/locations/rainforest/objects/tree_1_a_shadow.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://jcoqwdegnpau" path="res://assets/scenes/world/locations/rainforest/objects/tree_1_a.png" id="3"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="shadow" type="Sprite2D" parent="." index="0"]
+z_index = -1
+position = Vector2(16, 3)
+texture = ExtResource("2")
+
+[node name="Sprite2D" parent="." index="1"]
+position = Vector2(10, -190)
+texture = ExtResource("3")
+
+[node name="CollisionPolygon2D" parent="." index="2"]
+polygon = PackedVector2Array(45, -442, -108, -243, 6, -72, -67, 12, 3, 29, 90, -60, 49, -173, 142, -250)

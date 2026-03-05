@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://bgr1v0yplhaxj"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://doc6top3iy24i" path="res://assets/scenes/world/locations/beach/objects/barrel_one.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(0, -26)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-21, -64, 3, -75, 26, -64, 33, -24, 21, 9, -21, 6, -33, -32)

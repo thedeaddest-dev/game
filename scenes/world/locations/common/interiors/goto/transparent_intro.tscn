@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://dy8iy7mhmn7qd"]
+
+[ext_resource type="PackedScene" uid="uid://brbtcnk4dk6dj" path="res://scenes/world/base_objects/base_goto_location.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://dvtlxgo1ecwo6" path="res://assets/scenes/world/locations/common/interiors/goto/transparent_intro.png" id="2"]
+
+[node name="BaseGoTo" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-10, -75, -41, -21, -47, 26, 57, 24, 129, -9)
+
+[node name="Marker2D" parent="." index="2"]
+position = Vector2(31, -20)

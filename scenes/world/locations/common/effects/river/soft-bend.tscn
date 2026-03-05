@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://c2ne668hlj2ov"]
+
+[ext_resource type="PackedScene" uid="uid://i3rak7nbdu2i" path="res://scenes/world/base_objects/base_animated_object_with_delay.tscn" id="1"]
+[ext_resource type="SpriteFrames" uid="uid://bj3ge41rlkqwe" path="res://scenes/world/sprite_frames/river.tres" id="2"]
+
+[node name="BaseAnimatedObjectWithDelay" instance=ExtResource("1")]
+
+[node name="sprite" parent="." index="0"]
+sprite_frames = ExtResource("2")
+animation = &"soft-bend"
+frame_progress = 0.378299

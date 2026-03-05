@@ -1,0 +1,42 @@
+[gd_scene load_steps=5 format=3 uid="uid://pd7cs13e5bhm"]
+
+[ext_resource type="Texture2D" uid="uid://cdlohq4gbshfd" path="res://assets/scenes/miscripedia/MiscritUnknown.png" id="1"]
+[ext_resource type="Script" uid="uid://kwby7dpvink4" path="res://scenes/miscripedia/miscripedia_avatar.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://fjmxrjtr7hu2" path="res://assets/scenes/common/rarity/Epic.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://d7mvkhaybc0n" path="res://assets/scenes/level/CheckmarkGreenLarge.png" id="4"]
+
+[node name="MiscripediaAvatar" type="TextureButton"]
+offset_right = 50.0
+offset_bottom = 50.0
+texture_normal = ExtResource("1")
+script = ExtResource("2")
+
+[node name="rarity" type="TextureRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -24.0
+offset_top = -24.0
+offset_right = 23.0
+offset_bottom = 23.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3")
+expand_mode = 1
+stretch_mode = 2
+
+[node name="check" type="TextureRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 35.0
+offset_top = -3.0
+offset_right = 55.0
+offset_bottom = 17.0
+texture = ExtResource("4")
+expand_mode = 1

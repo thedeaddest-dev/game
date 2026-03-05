@@ -1,0 +1,27 @@
+[gd_scene load_steps=4 format=3 uid="uid://nonpvn5cxks5"]
+
+[ext_resource type="PackedScene" uid="uid://c5xreyuepkjrc" path="res://scenes/world/base_objects/base_building.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://bj1oeqeguq3g" path="res://assets/scenes/world/locations/vi_town/buildings/church.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bpu4vd61min3x" path="res://assets/scenes/world/locations/vi_town/not_searchable/healing_chapel_sign.png" id="3"]
+
+[node name="church" instance=ExtResource("1")]
+display_text = "Volcano Island Healing Chapel"
+location = "vi_town"
+area = 3
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(46, -214)
+texture = ExtResource("2")
+
+[node name="HealingChapelSign" type="Sprite2D" parent="Sprite2D" index="0"]
+position = Vector2(-130, 55)
+texture = ExtResource("3")
+
+[node name="Marker2D" parent="." index="1"]
+position = Vector2(-153, 77)
+
+[node name="capture_mouse" parent="." index="2"]
+offset_left = -177.0
+offset_top = -318.0
+offset_right = 176.0
+offset_bottom = 23.0

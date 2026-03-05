@@ -1,0 +1,94 @@
+[gd_resource type="TileSet" load_steps=23 format=3 uid="uid://xi3frvgusk2s"]
+
+[ext_resource type="Texture2D" uid="uid://dimf2vuc3dqiv" path="res://assets/scenes/world/tiles/moon_tiles/moss1.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://cd3rnqqq2odbv" path="res://assets/scenes/world/tiles/moon_tiles/moss2.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bsaw07n4pat2x" path="res://assets/scenes/world/tiles/moon_tiles/moss11.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://ng6neb4ex5mh" path="res://assets/scenes/world/tiles/moon_tiles/moss3.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://3rb0wxp0xwad" path="res://assets/scenes/world/tiles/moon_tiles/moss4.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://chspteowtuupp" path="res://assets/scenes/world/tiles/moon_tiles/moss5.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://bevvykxgf8hv" path="res://assets/scenes/world/tiles/moon_tiles/moss6.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://btkqh3lqnfp5v" path="res://assets/scenes/world/tiles/moon_tiles/moss7.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://cq7ry88t54i8h" path="res://assets/scenes/world/tiles/moon_tiles/moss8.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://5lvhw76w3voy" path="res://assets/scenes/world/tiles/moon_tiles/moss9.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://ksx1063e5stq" path="res://assets/scenes/world/tiles/moon_tiles/moss10.png" id="11"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tor8c"]
+texture = ExtResource("1")
+texture_region_size = Vector2i(241, 73)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_y50kv"]
+texture = ExtResource("2")
+texture_region_size = Vector2i(308, 84)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_w4qry"]
+texture = ExtResource("3")
+texture_region_size = Vector2i(251, 106)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_u2ak1"]
+texture = ExtResource("4")
+texture_region_size = Vector2i(207, 96)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ixi4w"]
+texture = ExtResource("5")
+texture_region_size = Vector2i(168, 81)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_owy7d"]
+texture = ExtResource("6")
+texture_region_size = Vector2i(271, 61)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pu3bn"]
+texture = ExtResource("7")
+texture_region_size = Vector2i(238, 81)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_it3dt"]
+texture = ExtResource("8")
+texture_region_size = Vector2i(203, 92)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ovvff"]
+texture = ExtResource("9")
+texture_region_size = Vector2i(225, 73)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_djpm7"]
+texture = ExtResource("10")
+texture_region_size = Vector2i(195, 76)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cghqc"]
+texture = ExtResource("11")
+texture_region_size = Vector2i(225, 74)
+0:0/0 = 0
+0:0/0/script = null
+
+[resource]
+tile_shape = 1
+tile_size = Vector2i(76, 38)
+sources/0 = SubResource("TileSetAtlasSource_tor8c")
+sources/1 = SubResource("TileSetAtlasSource_y50kv")
+sources/2 = SubResource("TileSetAtlasSource_u2ak1")
+sources/3 = SubResource("TileSetAtlasSource_ixi4w")
+sources/4 = SubResource("TileSetAtlasSource_owy7d")
+sources/5 = SubResource("TileSetAtlasSource_pu3bn")
+sources/6 = SubResource("TileSetAtlasSource_it3dt")
+sources/7 = SubResource("TileSetAtlasSource_ovvff")
+sources/8 = SubResource("TileSetAtlasSource_djpm7")
+sources/9 = SubResource("TileSetAtlasSource_cghqc")
+sources/10 = SubResource("TileSetAtlasSource_w4qry")

@@ -1,0 +1,185 @@
+[gd_scene load_steps=5 format=3 uid="uid://cg2kc2xj7bicc"]
+
+[ext_resource type="Script" uid="uid://c0ohedo1e1ksr" path="res://scenes/common_ui/settings/account_settings.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://d2b8mnyltji7h" path="res://scenes/common_ui/buttons/dark_light_blue.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://bl7x5ucgnsjqr" path="res://scenes/common_ui/buttons/red.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://biwfupci7ogut" path="res://scenes/common_ui/buttons/light_green.tscn" id="4"]
+
+[node name="AccountSettings" type="Control"]
+custom_minimum_size = Vector2(412, 0)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 485.0
+offset_bottom = 395.0
+script = ExtResource("1")
+
+[node name="user_name" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_top = 1.0
+offset_right = 495.0
+offset_bottom = 35.0
+theme_override_constants/separation = 40
+
+[node name="Label" type="Label" parent="user_name"]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "USETTINGS_USERNAME"
+
+[node name="username" type="Label" parent="user_name"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.254902, 0.309804, 0.384314, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 18
+text = "minatotw"
+
+[node name="steam" type="HBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_top = 45.0
+offset_right = 495.0
+offset_bottom = 79.0
+theme_override_constants/separation = 40
+
+[node name="Label" type="Label" parent="steam"]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Steam ID"
+
+[node name="steam_id" type="Label" parent="steam"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.254902, 0.309804, 0.384314, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 18
+text = "minatotw"
+vertical_alignment = 1
+
+[node name="steam_link" parent="steam" instance=ExtResource("2")]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(110, 36)
+layout_mode = 2
+text = "Link Profile"
+
+[node name="apple" type="HBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_top = 90.0
+offset_right = 495.0
+offset_bottom = 124.0
+theme_override_constants/separation = 40
+
+[node name="Label" type="Label" parent="apple"]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Apple ID"
+
+[node name="apple_id" type="Label" parent="apple"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.254902, 0.309804, 0.384314, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 18
+text = "minatotw"
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="apple_link" parent="apple" instance=ExtResource("2")]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(110, 36)
+layout_mode = 2
+text = "Link Profile"
+
+[node name="google" type="HBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_top = 135.0
+offset_right = 495.0
+offset_bottom = 169.0
+theme_override_constants/separation = 40
+
+[node name="Label" type="Label" parent="google"]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Google ID"
+
+[node name="google_id" type="Label" parent="google"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.254902, 0.309804, 0.384314, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 18
+text = "minatotw"
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="google_link" parent="google" instance=ExtResource("2")]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(110, 36)
+layout_mode = 2
+text = "Link Profile"
+
+[node name="email" type="HBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_top = 180.0
+offset_right = 495.0
+offset_bottom = 214.0
+theme_override_constants/separation = 40
+
+[node name="Label" type="Label" parent="email"]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Email ID"
+
+[node name="email_id" type="Label" parent="email"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.254902, 0.309804, 0.384314, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 18
+vertical_alignment = 1
+text_overrun_behavior = 3
+
+[node name="email_link" parent="email" instance=ExtResource("2")]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(110, 36)
+layout_mode = 2
+text = "Link Email"
+
+[node name="delete" parent="." instance=ExtResource("3")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 0.0
+offset_top = 230.0
+offset_right = 190.0
+offset_bottom = 265.0
+text = "Delete Account"
+
+[node name="save" parent="." instance=ExtResource("4")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 90.0
+offset_top = 310.0
+offset_right = 323.0
+offset_bottom = 346.0
+text = "USETTINGS_SAVE_PROFILE"
+
+[connection signal="pressed" from="steam/steam_link" to="." method="_on_steam_link_pressed"]
+[connection signal="pressed" from="apple/apple_link" to="." method="_on_apple_link_pressed"]
+[connection signal="pressed" from="google/google_link" to="." method="_on_google_link_pressed"]
+[connection signal="pressed" from="email/email_link" to="." method="_on_email_link_pressed"]
+[connection signal="pressed" from="delete" to="." method="_on_delete_pressed"]
+[connection signal="pressed" from="save" to="." method="_on_save_pressed"]

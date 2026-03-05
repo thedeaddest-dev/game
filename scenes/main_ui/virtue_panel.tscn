@@ -1,0 +1,357 @@
+[gd_scene load_steps=18 format=3 uid="uid://mk7x0swifbvj"]
+
+[ext_resource type="Texture2D" uid="uid://cad0b113bx0b4" path="res://assets/scenes/main_ui/WorldVirtueBarFrame.png" id="1"]
+[ext_resource type="Script" uid="uid://c5anccpwv0480" path="res://scenes/main_ui/virtue_panel.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://sl02qd1yradw" path="res://assets/scenes/common/ButtonBGYellow.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dwjkvoyp64edn" path="res://assets/scenes/common/currency_virtue.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://cgj6kh1luhesu" path="res://assets/scenes/main_ui/WorldVirtueBarBG.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://c5t8ky28rkaun" path="res://assets/scenes/main_ui/WorldVirtueBarFill.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://sjq8bvh83mis" path="res://assets/scenes/main_ui/bar.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://wudandxisvik" path="res://assets/scenes/common/WorldPlusGreenUp.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://bkdfwpkrkciu2" path="res://assets/scenes/common/WorldPlusGreenDown.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://lf0ctqkjeii" path="res://assets/scenes/main_ui/WorldVirtueTimerBG.png" id="10"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jrwvt"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dua3f"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_18xjh"]
+
+[sub_resource type="GDScript" id="GDScript_jrwvt"]
+script/source = "extends DefaultButton
+"
+
+[sub_resource type="Animation" id="Animation_dua3f"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("heal_now:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(116, 24)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("more_virtue/label:self_modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_jrwvt"]
+resource_name = "heal_now_enter"
+length = 0.5
+step = 0.025
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("heal_now:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.2, 0.5),
+"transitions": PackedFloat32Array(1, -0.5),
+"update": 0,
+"values": [Vector2(116, 2), Vector2(116, 24)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("heal_now:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.3, 0.4, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1.3, 1.3, 1.3, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_18xjh"]
+_data = {
+&"RESET": SubResource("Animation_dua3f"),
+&"heal_now_enter": SubResource("Animation_jrwvt")
+}
+
+[node name="virtue_panel" type="TextureRect"]
+z_index = -1
+offset_right = 190.0
+offset_bottom = 29.0
+mouse_filter = 0
+texture = ExtResource("1")
+stretch_mode = 2
+script = ExtResource("2")
+
+[node name="heal_now" type="Button" parent="."]
+visible = false
+modulate = Color(1.3, 1.3, 1.3, 1)
+show_behind_parent = true
+layout_mode = 1
+offset_left = 116.0
+offset_top = 24.0
+offset_right = 185.0
+offset_bottom = 51.0
+theme_override_font_sizes/font_size = 9
+theme_override_styles/focus = SubResource("StyleBoxEmpty_jrwvt")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_dua3f")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_18xjh")
+flat = true
+script = SubResource("GDScript_jrwvt")
+tooltip = "UMAINUI_HEALNOW_TOOLTIP"
+metadata/_edit_group_ = true
+
+[node name="NinePatchRect" type="NinePatchRect" parent="heal_now"]
+show_behind_parent = true
+custom_minimum_size = Vector2(69, 27)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3")
+patch_margin_left = 5
+patch_margin_top = 8
+patch_margin_right = 5
+patch_margin_bottom = 8
+
+[node name="Label" type="Label" parent="heal_now"]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 7.0
+offset_right = 68.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(0.4, 0.286275, 0.0235294, 1)
+theme_override_colors/font_outline_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_constants/outline_size = 1
+theme_override_font_sizes/font_size = 8
+text = "UMAINUI_HEAL_NOW"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="icon" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 6.0
+offset_top = -4.0
+offset_right = 33.0
+offset_bottom = 32.0
+texture = ExtResource("4")
+
+[node name="bg" type="TextureRect" parent="."]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = -1
+anchor_top = -0.0344828
+anchor_right = 0.00526316
+offset_left = 41.0
+offset_top = 7.0
+offset_right = 161.0
+offset_bottom = 22.0
+texture = ExtResource("5")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="progress" type="TextureProgressBar" parent="."]
+unique_name_in_owner = true
+show_behind_parent = true
+layout_mode = 0
+offset_left = 41.0
+offset_top = 7.0
+offset_right = 161.0
+offset_bottom = 21.0
+value = 50.0
+nine_patch_stretch = true
+texture_progress = ExtResource("6")
+metadata/_edit_group_ = true
+
+[node name="value" type="Label" parent="progress"]
+z_as_relative = false
+custom_minimum_size = Vector2(120, 20.7)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -60.0
+offset_top = -10.0
+offset_right = 60.0
+offset_bottom = 10.7
+grow_horizontal = 2
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 14
+text = "100/100"
+horizontal_alignment = 1
+
+[node name="bars" type="Control" parent="."]
+show_behind_parent = true
+texture_filter = 3
+anchors_preset = 0
+offset_left = 40.0
+offset_top = 7.0
+offset_right = 148.0
+offset_bottom = 22.0
+
+[node name="bar" type="TextureRect" parent="bars"]
+texture_filter = 5
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+offset_left = 12.0
+offset_right = 13.0
+offset_bottom = 15.0
+texture = ExtResource("7")
+stretch_mode = 2
+
+[node name="bar2" type="TextureRect" parent="bars"]
+texture_filter = 5
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+offset_left = 24.0
+offset_right = 25.0
+offset_bottom = 15.0
+texture = ExtResource("7")
+stretch_mode = 2
+
+[node name="bar3" type="TextureRect" parent="bars"]
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+offset_left = 36.0
+offset_right = 37.0
+offset_bottom = 15.0
+texture = ExtResource("7")
+stretch_mode = 2
+
+[node name="bar4" type="TextureRect" parent="bars"]
+texture_filter = 5
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+offset_left = 48.0
+offset_right = 49.0
+offset_bottom = 15.0
+texture = ExtResource("7")
+stretch_mode = 2
+
+[node name="bar5" type="TextureRect" parent="bars"]
+texture_filter = 5
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+offset_left = 60.0
+offset_right = 61.0
+offset_bottom = 15.0
+texture = ExtResource("7")
+stretch_mode = 2
+
+[node name="bar6" type="TextureRect" parent="bars"]
+texture_filter = 5
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+offset_left = 72.0
+offset_right = 73.0
+offset_bottom = 15.0
+texture = ExtResource("7")
+stretch_mode = 2
+
+[node name="bar7" type="TextureRect" parent="bars"]
+texture_filter = 5
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+offset_left = 84.0
+offset_right = 85.0
+offset_bottom = 15.0
+texture = ExtResource("7")
+stretch_mode = 2
+
+[node name="bar8" type="TextureRect" parent="bars"]
+texture_filter = 5
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+offset_left = 96.0
+offset_right = 97.0
+offset_bottom = 15.0
+texture = ExtResource("7")
+stretch_mode = 2
+
+[node name="bar9" type="TextureRect" parent="bars"]
+texture_filter = 5
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+offset_left = 108.0
+offset_right = 109.0
+offset_bottom = 15.0
+texture = ExtResource("7")
+stretch_mode = 2
+
+[node name="buy_more" type="TextureButton" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 168.0
+offset_top = 5.5
+offset_right = 184.0
+offset_bottom = 22.5
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("8")
+texture_pressed = ExtResource("9")
+
+[node name="countdown" type="Timer" parent="."]
+unique_name_in_owner = true
+
+[node name="more_virtue" type="TextureRect" parent="."]
+unique_name_in_owner = true
+visible = false
+show_behind_parent = true
+z_index = -3
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -90.0
+offset_top = -4.0
+offset_right = 19.0
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("10")
+
+[node name="label" type="Label" parent="more_virtue"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -51.0
+offset_top = -6.0
+offset_right = 51.0
+offset_bottom = 6.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 9
+text = "More Virtue in       "
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="animation" type="AnimationPlayer" parent="."]
+unique_name_in_owner = true
+libraries = {
+&"": SubResource("AnimationLibrary_18xjh")
+}
+
+[connection signal="pressed" from="heal_now" to="." method="_on_heal_now_pressed"]
+[connection signal="mouse_entered" from="buy_more" to="." method="_on_buy_more_mouse_entered"]
+[connection signal="mouse_exited" from="buy_more" to="." method="_on_buy_more_mouse_exited"]
+[connection signal="pressed" from="buy_more" to="." method="_on_buy_more_pressed"]
+[connection signal="timeout" from="countdown" to="." method="_on_countdown_timeout"]

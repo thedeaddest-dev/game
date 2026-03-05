@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://nqw36y7evesp"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://dpyq73djmkqa3" path="res://assets/scenes/world/locations/rainforest/objects/fan_plant02.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(5, -70)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-44, -143, -49, -95, -23, -76, -45, -54, -20, -35, -14, 8, 15, 9, 24, -34, 50, -41, 58, -95, 27, -118, 23, -147)

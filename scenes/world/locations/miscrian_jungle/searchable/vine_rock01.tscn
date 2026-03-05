@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://2vt5iwtl7cq5"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://cclwaogfa562q" path="res://assets/scenes/world/locations/rainforest/objects/vine_rock01.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(2, -49)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-130, -14, -10, 37, 121, 26, 56, -134, -9, -139)

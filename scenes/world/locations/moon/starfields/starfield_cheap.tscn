@@ -1,0 +1,18 @@
+[gd_scene load_steps=2 format=3 uid="uid://cggcjledbrwp1"]
+
+[ext_resource type="Texture2D" uid="uid://px4ntg5sh6rl" path="res://assets/scenes/world/tiles/common/misc/starfield1.png" id="1"]
+
+[node name="starfield_cheap" type="ParallaxLayer"]
+motion_scale = Vector2(0.105, 0.105)
+motion_mirroring = Vector2(2050, 1200)
+
+[node name="starfield" type="TextureRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 2050.0
+offset_bottom = 1200.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1")
+stretch_mode = 1

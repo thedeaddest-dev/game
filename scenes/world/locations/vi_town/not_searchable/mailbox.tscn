@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://350o48txxg46"]
+
+[ext_resource type="Texture2D" uid="uid://dcqjyv08ag5jm" path="res://assets/scenes/world/locations/vi_town/not_searchable/mailbox.png" id="1"]
+
+[node name="not_searchable" type="Sprite2D"]
+texture = ExtResource("1")
+offset = Vector2(15, -53)

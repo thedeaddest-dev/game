@@ -1,0 +1,24 @@
+[gd_scene load_steps=5 format=3 uid="uid://1gmk445jmpjg"]
+
+[ext_resource type="PackedScene" uid="uid://ctbhi48oij744" path="res://scenes/world/base_objects/base_object_not_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://bf4tfnbp4d4cp" path="res://assets/scenes/world/locations/common/exteriors/entry_gemma.png" id="2"]
+[ext_resource type="SpriteFrames" uid="uid://bihofmrvqnysa" path="res://scenes/world/sprite_frames/default_animations.tres" id="3"]
+[ext_resource type="AudioStream" uid="uid://cr2mqqlaw1nfp" path="res://assets/sounds/world_sfx/fire_loop.mp3" id="4"]
+
+[node name="object" instance=ExtResource("1")]
+
+[node name="sprite" parent="." index="0"]
+position = Vector2(1, -27)
+texture = ExtResource("2")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="sprite" index="0"]
+position = Vector2(0, -74)
+sprite_frames = ExtResource("3")
+animation = &"fire_small"
+autoplay = "fire_small"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="sprite" index="1"]
+stream = ExtResource("4")
+autoplay = true
+max_distance = 900.0
+bus = &"World"

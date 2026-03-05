@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://cnq65emutjbkn"]
+
+[ext_resource type="PackedScene" uid="uid://bx4taj8uus2ov" path="res://scenes/world/base_objects/base_npc.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://ddsmp0m701x25" path="res://assets/scenes/world/npc/beach_boat_guide.png" id="2"]
+
+[node name="base_npc" instance=ExtResource("1")]
+display_text = "Boat Captain"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-1, -62)
+texture = ExtResource("2")
+
+[node name="target" parent="." index="2"]
+position = Vector2(29, 19)

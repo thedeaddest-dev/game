@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://cwyo3exxgqtag"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://c2s0fg874i7me" path="res://assets/scenes/world/locations/shack/objects/cobweb_diningset.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-22, -46)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(0, -119, 40, -138, 134, -92, 137, 12, 68, 10, 66, -45, 24, -27, 23, 72, -63, 77, -157, 30, -161, -37, -152, -104, -110, -124, -105, -66, -55, -91, -47, -164, -6, -184)

@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3 uid="uid://bylwittrrpu3i"]
+
+[ext_resource type="PackedScene" uid="uid://c5xreyuepkjrc" path="res://scenes/world/base_objects/base_building.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://bam20xjsrgvck" path="res://assets/scenes/world/locations/common/buildings/house_stairs.png" id="2"]
+
+[node name="BaseBuilding" instance=ExtResource("1")]
+display_text = "Go Up!"
+location = "vi_town"
+area = 8
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-36, -185)
+texture = ExtResource("2")
+
+[node name="Marker2D" parent="." index="1"]
+position = Vector2(-243, 104)
+
+[node name="capture_mouse" parent="." index="2"]
+offset_left = 46.0
+offset_top = -422.0
+offset_right = 251.0
+offset_bottom = 113.0
+rotation = 0.734784

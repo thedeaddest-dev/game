@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://bn6j6gavm1pao"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://civ5tolv00xv8" path="res://assets/scenes/world/locations/gemma/objects/boulder3.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-1, -3)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-118, -3, -69, -78, -24, -49, 32, -75, 122, -20, 93, 16, 1, 43)

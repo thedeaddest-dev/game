@@ -1,0 +1,34 @@
+[gd_scene load_steps=5 format=3 uid="uid://c5205cs4ohyor"]
+
+[ext_resource type="Texture2D" uid="uid://bnoom8fns2xy5" path="res://assets/scenes/common/stats/hp.png" id="1"]
+[ext_resource type="Script" uid="uid://c5nwgluogxtpr" path="res://scenes/common_ui/stat_bar.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://bp6fjs1plf7dq" path="res://assets/scenes/miscripedia/chunks/hp_chunktainer.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dfywt6klathq8" path="res://assets/scenes/miscripedia/chunks/hp_chunk.png" id="4"]
+
+[node name="stat_bar" type="TextureRect"]
+offset_right = 25.0
+offset_bottom = 24.0
+texture = ExtResource("1")
+stretch_mode = 2
+script = ExtResource("2")
+
+[node name="over" type="TextureRect" parent="."]
+unique_name_in_owner = true
+show_behind_parent = true
+layout_mode = 0
+offset_left = 23.0
+offset_top = 5.0
+offset_right = 90.0
+offset_bottom = 21.0
+texture = ExtResource("3")
+
+[node name="stat" type="TextureRect" parent="over"]
+unique_name_in_owner = true
+show_behind_parent = true
+layout_mode = 2
+offset_left = 1.0
+offset_right = 76.0
+offset_bottom = 16.0
+scale = Vector2(0.865, 1)
+texture = ExtResource("4")
+stretch_mode = 1

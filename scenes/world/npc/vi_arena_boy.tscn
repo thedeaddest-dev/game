@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://dtt86gdqnb5m6"]
+
+[ext_resource type="PackedScene" uid="uid://bx4taj8uus2ov" path="res://scenes/world/base_objects/base_npc.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://gpe0ryeb6gs2" path="res://assets/scenes/world/npc/vi_arena_boy.png" id="2"]
+
+[node name="base_npc" instance=ExtResource("1")]
+display_text = "Platinum Arena Master"
+npc_dialogue_name = "VI Platinum Arena Master"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-1, -62)
+texture = ExtResource("2")
+
+[node name="polygon" parent="." index="1"]
+offset_left = -25.0
+offset_top = -135.0
+offset_right = 27.0
+offset_bottom = 14.0
+
+[node name="target" parent="." index="2"]
+position = Vector2(33, 21)

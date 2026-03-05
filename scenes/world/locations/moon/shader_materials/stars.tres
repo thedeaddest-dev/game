@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://dxpiht2vqoed2"]
+
+[ext_resource type="Shader" path="res://shaders/stars.gdshader" id="1"]
+
+[resource]
+shader = ExtResource("1")
+shader_parameter/anim_speed = 0.0
+shader_parameter/star_brightness = 0.028
+shader_parameter/dust = 0.195
+shader_parameter/dist_fade = 0.35
+shader_parameter/pixelation = 500.0
+shader_parameter/quantization_levels = 60
+shader_parameter/dust_color = Color(0.0164819, 0.182665, 0.375143, 1)
+shader_parameter/saturation = 0.404
+shader_parameter/layers = 3.0
+shader_parameter/iterations = 8

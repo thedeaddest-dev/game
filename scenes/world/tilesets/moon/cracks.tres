@@ -1,0 +1,142 @@
+[gd_resource type="TileSet" load_steps=35 format=3 uid="uid://dg1hr1ywbqn6t"]
+
+[ext_resource type="Texture2D" uid="uid://bayoldg0mg8yt" path="res://assets/scenes/world/tiles/moon_tiles/tunnel_gorge1.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://cod3cqj6c46lj" path="res://assets/scenes/world/tiles/moon_tiles/tunnel_gorge2.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://doc3peg1yru51" path="res://assets/scenes/world/tiles/moon_tiles/tunnel_gorge11.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://bgta280txq1c8" path="res://assets/scenes/world/tiles/moon_tiles/tunnel_gorge12.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://dwq65y2aansx3" path="res://assets/scenes/world/tiles/moon_tiles/tunnel_gorge13.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://c3qt3kglcu402" path="res://assets/scenes/world/tiles/moon_tiles/tunnel_gorge14.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://c1h7odcy21lae" path="res://assets/scenes/world/tiles/moon_tiles/tunnel_gorge15.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://do2me5wkyoh7s" path="res://assets/scenes/world/tiles/moon_tiles/tunnel_gorge17.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://dbf3b5x41eppk" path="res://assets/scenes/world/tiles/moon_tiles/tunnel_gorge18.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://cla3hyy8eftjl" path="res://assets/scenes/world/tiles/moon_tiles/tunnel_gorge3.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://dlm0uro80ew4i" path="res://assets/scenes/world/tiles/moon_tiles/tunnel_gorge4.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://d33ymd73epjsv" path="res://assets/scenes/world/tiles/moon_tiles/tunnel_gorge5.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://dy1qyfxcaekk7" path="res://assets/scenes/world/tiles/moon_tiles/tunnel_gorge6.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://cms440aakr0ps" path="res://assets/scenes/world/tiles/moon_tiles/tunnel_gorge7.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://sf8koru8dk8v" path="res://assets/scenes/world/tiles/moon_tiles/tunnel_gorge8.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://bwtkxgg0h7r8b" path="res://assets/scenes/world/tiles/moon_tiles/tunnel_gorge9.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://w81xurxtx1au" path="res://assets/scenes/world/tiles/moon_tiles/tunnel_gorge10.png" id="17"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dc082"]
+texture = ExtResource("1")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0jao4"]
+texture = ExtResource("2")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_edsmo"]
+texture = ExtResource("3")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mb3mp"]
+texture = ExtResource("4")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_uohqe"]
+texture = ExtResource("5")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mwu3n"]
+texture = ExtResource("6")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tb7vc"]
+texture = ExtResource("7")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_q1ywa"]
+texture = ExtResource("8")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_u1nr1"]
+texture = ExtResource("9")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_85sel"]
+texture = ExtResource("10")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0scck"]
+texture = ExtResource("11")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fffvs"]
+texture = ExtResource("12")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_whipp"]
+texture = ExtResource("13")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_evekq"]
+texture = ExtResource("14")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_l8oki"]
+texture = ExtResource("15")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yy860"]
+texture = ExtResource("16")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jwisl"]
+texture = ExtResource("17")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[resource]
+tile_shape = 1
+tile_size = Vector2i(302, 150)
+sources/0 = SubResource("TileSetAtlasSource_dc082")
+sources/1 = SubResource("TileSetAtlasSource_0jao4")
+sources/2 = SubResource("TileSetAtlasSource_85sel")
+sources/3 = SubResource("TileSetAtlasSource_0scck")
+sources/4 = SubResource("TileSetAtlasSource_fffvs")
+sources/5 = SubResource("TileSetAtlasSource_whipp")
+sources/6 = SubResource("TileSetAtlasSource_evekq")
+sources/7 = SubResource("TileSetAtlasSource_l8oki")
+sources/8 = SubResource("TileSetAtlasSource_yy860")
+sources/9 = SubResource("TileSetAtlasSource_jwisl")
+sources/10 = SubResource("TileSetAtlasSource_edsmo")
+sources/11 = SubResource("TileSetAtlasSource_mb3mp")
+sources/12 = SubResource("TileSetAtlasSource_uohqe")
+sources/13 = SubResource("TileSetAtlasSource_mwu3n")
+sources/14 = SubResource("TileSetAtlasSource_tb7vc")
+sources/15 = SubResource("TileSetAtlasSource_q1ywa")
+sources/16 = SubResource("TileSetAtlasSource_u1nr1")

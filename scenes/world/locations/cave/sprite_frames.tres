@@ -1,0 +1,113 @@
+[gd_resource type="SpriteFrames" load_steps=14 format=3 uid="uid://ionn5nksj7gq"]
+
+[ext_resource type="Texture2D" uid="uid://gjcq5uawa1od" path="res://assets/scenes/world/locations/cave/objects/cave_puddle_anim.png" id="1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b2uh3"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 90, 340)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j0gb8"]
+atlas = ExtResource("1")
+region = Rect2(0, 340, 90, 340)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_memcc"]
+atlas = ExtResource("1")
+region = Rect2(0, 680, 90, 340)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dhkyh"]
+atlas = ExtResource("1")
+region = Rect2(0, 1020, 90, 340)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bkox7"]
+atlas = ExtResource("1")
+region = Rect2(0, 1360, 90, 340)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vaq30"]
+atlas = ExtResource("1")
+region = Rect2(0, 1700, 90, 340)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5ojeq"]
+atlas = ExtResource("1")
+region = Rect2(0, 2040, 90, 340)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_678mw"]
+atlas = ExtResource("1")
+region = Rect2(0, 2380, 90, 340)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uw54d"]
+atlas = ExtResource("1")
+region = Rect2(0, 2720, 90, 340)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6uq45"]
+atlas = ExtResource("1")
+region = Rect2(0, 3060, 90, 340)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2kj7w"]
+atlas = ExtResource("1")
+region = Rect2(0, 3400, 90, 340)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8wvld"]
+atlas = ExtResource("1")
+region = Rect2(0, 3740, 90, 340)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b2uh3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j0gb8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_memcc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dhkyh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bkox7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vaq30")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5ojeq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_678mw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uw54d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6uq45")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2kj7w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8wvld")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b2uh3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b2uh3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b2uh3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b2uh3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b2uh3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b2uh3")
+}],
+"loop": true,
+"name": &"cave_puddle_anim",
+"speed": 10.0
+}]

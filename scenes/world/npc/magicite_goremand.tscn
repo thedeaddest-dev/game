@@ -1,0 +1,45 @@
+[gd_scene load_steps=7 format=3 uid="uid://y5c5hslu88xo"]
+
+[ext_resource type="PackedScene" uid="uid://c3lbf0sorwb4s" path="res://scenes/world/base_objects/base_magicite_npc.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://bua167f1ijvlb" path="res://assets/scenes/world/locations/rainforest/not_searchable/area4_gate_right.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://b715ld16725uj" path="res://assets/scenes/world/locations/rainforest/not_searchable/area4_gate_mid_right.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://bigjqqhckbki5" path="res://assets/scenes/world/npc/magicite_goremand.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://cdelvnqtplfbq" path="res://assets/scenes/world/locations/rainforest/not_searchable/area4_gate_mid_left.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://dlluy8w7mrvd4" path="res://assets/scenes/world/locations/rainforest/not_searchable/area4_gate_left.png" id="6"]
+
+[node name="magicite_goremand" instance=ExtResource("1")]
+display_text = "Magicite Goremand"
+npc_dialogue_name = "Magicite Goremand"
+
+[node name="gate0" type="Sprite2D" parent="." index="0"]
+position = Vector2(131, -114)
+texture = ExtResource("2")
+
+[node name="gate1" type="Sprite2D" parent="." index="1"]
+position = Vector2(74, -132)
+texture = ExtResource("3")
+
+[node name="Sprite2D" parent="." index="2"]
+position = Vector2(8, -54)
+texture = ExtResource("4")
+
+[node name="player_detector" parent="." index="3"]
+position = Vector2(-40, -12)
+polygon = PackedVector2Array(-109, 91, -75, 117, 230, -38, 204, -70)
+
+[node name="polygon" parent="." index="4"]
+offset_left = -56.0
+offset_top = -148.0
+offset_right = 63.0
+offset_bottom = 23.0
+
+[node name="target" parent="." index="5"]
+position = Vector2(80, 71)
+
+[node name="gate2" type="Sprite2D" parent="." index="6"]
+position = Vector2(-75, -52)
+texture = ExtResource("5")
+
+[node name="gate3" type="Sprite2D" parent="." index="7"]
+position = Vector2(-131, 14)
+texture = ExtResource("6")

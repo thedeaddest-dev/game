@@ -1,0 +1,25 @@
+[gd_scene load_steps=3 format=3 uid="uid://c38hve1d2ar2"]
+
+[ext_resource type="PackedScene" uid="uid://c3lbf0sorwb4s" path="res://scenes/world/base_objects/base_magicite_npc.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://cbrxp5yg02vp1" path="res://assets/scenes/world/npc/magicite_apprentice.png" id="2"]
+
+[node name="magicite_apprentice" instance=ExtResource("1")]
+display_text = "Magicite Apprentice"
+npc_dialogue_name = "Magicite Apprentice"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(0, -47)
+texture = ExtResource("2")
+
+[node name="player_detector" parent="." index="1"]
+position = Vector2(69, -66)
+polygon = PackedVector2Array(-155, 69, -34, 118, -13, 99, -141, 48)
+
+[node name="polygon" parent="." index="2"]
+offset_left = -36.0
+offset_top = -111.0
+offset_right = 42.0
+offset_bottom = 18.0
+
+[node name="target" parent="." index="3"]
+position = Vector2(-63, 53)

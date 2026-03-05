@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://p02bbenrfc6s"]
+
+[ext_resource type="PackedScene" uid="uid://c8ce1xx60e7eh" path="res://scenes/world/base_objects/animated_sprite_randomized.tscn" id="1"]
+[ext_resource type="SpriteFrames" uid="uid://tf6e0ddpclmp" path="res://scenes/world/locations/miscrian_jungle/effects/effects_sprite_frames.tres" id="2"]
+
+[node name="AnimatedSpriteRandomized" instance=ExtResource("1")]
+sprite_frames = ExtResource("2")
+animation = &"river_waves_small_b"
+autoplay = "river_waves_small_b"
+flip_h = true

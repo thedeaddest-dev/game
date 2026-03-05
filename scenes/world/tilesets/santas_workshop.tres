@@ -1,0 +1,14 @@
+[gd_resource type="TileSet" load_steps=3 format=3 uid="uid://cho1acumawu1q"]
+
+[ext_resource type="Texture2D" uid="uid://5md1gncqc5xm" path="res://assets/scenes/world/tiles/santas_workshop_tiles/santas-floor-tile.png" id="1"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_j41qn"]
+texture = ExtResource("1")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[resource]
+tile_shape = 1
+tile_size = Vector2i(302, 150)
+sources/0 = SubResource("TileSetAtlasSource_j41qn")

@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://d121winmhwvim"]
+
+[ext_resource type="PackedScene" uid="uid://ctbhi48oij744" path="res://scenes/world/base_objects/base_object_not_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://ciade0ay43ut6" path="res://assets/scenes/world/locations/vi_common/not_searchable/vi_mnt_10_dark.png" id="2"]
+
+[node name="object" instance=ExtResource("1")]
+
+[node name="sprite" parent="." index="0"]
+position = Vector2(3, -32)
+texture = ExtResource("2")

@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://835g47ophajq"]
+
+[ext_resource type="PackedScene" uid="uid://ctbhi48oij744" path="res://scenes/world/base_objects/base_object_not_searchable.tscn" id="1"]
+[ext_resource type="Script" uid="uid://rhbm58yqn5fc" path="res://scenes/world/locations/gemma/objects/not_searchable/mudd_detector.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://nf04juoy6p3p" path="res://assets/scenes/world/locations/gemma/not_searchable/mudd.png" id="3"]
+
+[node name="object" instance=ExtResource("1")]
+
+[node name="mudd_detector" type="Area2D" parent="." index="0"]
+script = ExtResource("2")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="mudd_detector" index="0"]
+polygon = PackedVector2Array(-101, -330, 515, -7, 574, -55, 43, -308)
+
+[node name="sprite" parent="." index="1"]
+texture = ExtResource("3")
+
+[connection signal="body_entered" from="mudd_detector" to="mudd_detector" method="_on_body_entered"]

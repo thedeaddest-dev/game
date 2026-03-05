@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://w34q1igxiilx"]
+
+[ext_resource type="PackedScene" uid="uid://ctbhi48oij744" path="res://scenes/world/base_objects/base_object_not_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://ceh7ls7ih3lrn" path="res://assets/scenes/world/locations/shack/not_searchable/walls/wood_wall4.png" id="2"]
+
+[node name="object" instance=ExtResource("1")]
+
+[node name="sprite" parent="." index="0"]
+position = Vector2(-11, -121)
+texture = ExtResource("2")

@@ -1,0 +1,29 @@
+[gd_scene load_steps=4 format=3 uid="uid://dcxrhg566fdmk"]
+
+[ext_resource type="PackedScene" uid="uid://c5xreyuepkjrc" path="res://scenes/world/base_objects/base_building.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://3ayw3ittq7mb" path="res://assets/scenes/world/locations/mansion/buildings/stair-view.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://c8btf4krnasyo" path="res://assets/scenes/world/locations/mansion/buildings/spiral-stair-top.png" id="3"]
+
+[node name="attic-stair" instance=ExtResource("1")]
+display_text = "Go Down!"
+location = "mansion"
+area = "floor2"
+
+[node name="Sprite2D2" type="Sprite2D" parent="." index="0"]
+z_index = -1
+position = Vector2(-1.5, -11)
+texture = ExtResource("2")
+
+[node name="Sprite2D" parent="." index="1"]
+position = Vector2(-2, -24)
+texture = ExtResource("3")
+flip_h = true
+
+[node name="Marker2D" parent="." index="2"]
+position = Vector2(109, -64)
+
+[node name="capture_mouse" parent="." index="3"]
+offset_left = -80.0
+offset_top = -138.0
+offset_right = 80.0
+offset_bottom = 52.0

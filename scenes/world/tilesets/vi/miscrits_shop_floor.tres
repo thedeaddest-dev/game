@@ -1,0 +1,14 @@
+[gd_resource type="TileSet" load_steps=3 format=3 uid="uid://du4rsn7abinfb"]
+
+[ext_resource type="Texture2D" uid="uid://b5cqjktbynryb" path="res://assets/scenes/world/tiles/vi_tiles/miscrits_shop_floor/floor_tile.png" id="1"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_io257"]
+texture = ExtResource("1")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[resource]
+tile_shape = 1
+tile_size = Vector2i(302, 150)
+sources/0 = SubResource("TileSetAtlasSource_io257")

@@ -1,0 +1,152 @@
+[gd_scene load_steps=9 format=3 uid="uid://bd6i2sh1lgewl"]
+
+[ext_resource type="Script" uid="uid://ddg051ir4e0ba" path="res://scenes/common_ui/buttons/default_button.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dlytqxibh5o7d" path="res://assets/scenes/filters/relic_button.png" id="2"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_41jjk"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5ciel"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gjgsm"]
+content_margin_top = 3.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fja4j"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_lotir"]
+content_margin_top = 3.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_c68jh"]
+
+[node name="RelicFilter" type="HBoxContainer"]
+theme_override_constants/separation = 8
+
+[node name="0" type="Button" parent="."]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_constants/outline_size = 11
+theme_override_font_sizes/font_size = 14
+theme_override_styles/focus = SubResource("StyleBoxEmpty_41jjk")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_5ciel")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_gjgsm")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_fja4j")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_lotir")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_c68jh")
+text = "0"
+flat = true
+script = ExtResource("1")
+metadata/_custom_type_script = "uid://ddg051ir4e0ba"
+
+[node name="NinePatchRect" type="NinePatchRect" parent="0"]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+
+[node name="1" type="Button" parent="."]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_constants/outline_size = 11
+theme_override_font_sizes/font_size = 14
+theme_override_styles/focus = SubResource("StyleBoxEmpty_41jjk")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_5ciel")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_gjgsm")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_fja4j")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_lotir")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_c68jh")
+text = "1"
+flat = true
+script = ExtResource("1")
+metadata/_custom_type_script = "uid://ddg051ir4e0ba"
+
+[node name="NinePatchRect" type="NinePatchRect" parent="1"]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+
+[node name="2" type="Button" parent="."]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_constants/outline_size = 11
+theme_override_font_sizes/font_size = 14
+theme_override_styles/focus = SubResource("StyleBoxEmpty_41jjk")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_5ciel")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_gjgsm")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_fja4j")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_lotir")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_c68jh")
+text = "2"
+flat = true
+script = ExtResource("1")
+metadata/_custom_type_script = "uid://ddg051ir4e0ba"
+
+[node name="NinePatchRect" type="NinePatchRect" parent="2"]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+
+[node name="3" type="Button" parent="."]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_constants/outline_size = 11
+theme_override_font_sizes/font_size = 14
+theme_override_styles/focus = SubResource("StyleBoxEmpty_41jjk")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_5ciel")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_gjgsm")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_fja4j")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_lotir")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_c68jh")
+text = "3"
+flat = true
+script = ExtResource("1")
+metadata/_custom_type_script = "uid://ddg051ir4e0ba"
+
+[node name="NinePatchRect" type="NinePatchRect" parent="3"]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+
+[node name="4" type="Button" parent="."]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_constants/outline_size = 11
+theme_override_font_sizes/font_size = 14
+theme_override_styles/focus = SubResource("StyleBoxEmpty_41jjk")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_5ciel")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_gjgsm")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_fja4j")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_lotir")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_c68jh")
+text = "4
+"
+flat = true
+script = ExtResource("1")
+metadata/_custom_type_script = "uid://ddg051ir4e0ba"
+
+[node name="NinePatchRect" type="NinePatchRect" parent="4"]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")

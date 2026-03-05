@@ -1,0 +1,190 @@
+[gd_scene load_steps=11 format=3 uid="uid://blwrwic57of2s"]
+
+[ext_resource type="Script" uid="uid://dns8pqfnhjhkp" path="res://scenes/popup/enchant.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dhhfbkol8h4gh" path="res://assets/scenes/abilities/TrainingEnchantMainBG.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://ojorernx2j1b" path="res://assets/scenes/abilities/TitleBGGold.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dvbhesru7mmg" path="res://assets/scenes/abilities/TrainingEnchantContentBG.png" id="4"]
+[ext_resource type="Script" uid="uid://baffx0iqnp4pl" path="res://singletons/autosizer.gd" id="5"]
+[ext_resource type="PackedScene" uid="uid://d2b8mnyltji7h" path="res://scenes/common_ui/buttons/dark_light_blue.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://oafpmiwfu5o3" path="res://assets/scenes/common/currency_gold.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://byuxvb8k8mwrq" path="res://assets/scenes/common/currency_platinum.png" id="8"]
+[ext_resource type="PackedScene" uid="uid://drhjoj51kpeqe" path="res://scenes/common_ui/buttons/close_button.tscn" id="9"]
+[ext_resource type="Texture2D" uid="uid://mug3ojfpurx" path="res://assets/scenes/common/closebuttonlargeyellow.png" id="10"]
+
+[node name="Enchant" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.333333)
+
+[node name="popup" type="TextureRect" parent="bg"]
+unique_name_in_owner = true
+top_level = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -141.0
+offset_top = -44.5
+offset_right = 141.0
+offset_bottom = 44.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+stretch_mode = 2
+metadata/_edit_group_ = true
+
+[node name="title" type="NinePatchRect" parent="bg/popup"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 4.0
+offset_top = -34.0
+offset_right = 200.0
+offset_bottom = 36.0
+texture = ExtResource("3")
+patch_margin_left = 6
+patch_margin_top = 7
+patch_margin_right = 6
+patch_margin_bottom = 7
+
+[node name="value" type="Label" parent="bg/popup/title"]
+layout_mode = 0
+offset_right = 193.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.494118, 0.352941, 0.0980392, 1)
+theme_override_colors/font_outline_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 22
+text = "UENCHANT_HEADER"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="text" type="Label" parent="bg/popup"]
+layout_mode = 0
+offset_left = 21.0
+offset_top = 8.0
+offset_right = 273.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0.494118, 0.352941, 0.0980392, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 12
+text = "UENCHANT_BOX_HEADER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="content" type="TextureRect" parent="bg/popup"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -275.0
+offset_top = 31.0
+offset_right = -7.0
+offset_bottom = 81.0
+grow_horizontal = 0
+texture = ExtResource("4")
+stretch_mode = 2
+
+[node name="desc" type="Label" parent="bg/popup/content"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 8.0
+offset_top = 3.0
+offset_right = 260.0
+offset_bottom = 47.0
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 16
+text = "+1 Round"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("5")
+max_font_size = 16
+max_width = 250
+max_height = 44
+max_lines = 1
+metadata/_custom_type_script = ExtResource("5")
+
+[node name="buttons" type="HBoxContainer" parent="bg/popup"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 2.0
+offset_top = 80.5
+offset_right = 280.0
+offset_bottom = 130.5
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="gold" parent="bg/popup/buttons" instance=ExtResource("6")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(120, 50)
+layout_mode = 2
+text = ""
+currency = "gold"
+
+[node name="price" type="HBoxContainer" parent="bg/popup/buttons/gold"]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 12.0
+offset_right = 117.0
+offset_bottom = 43.0
+alignment = 1
+
+[node name="icon" type="TextureRect" parent="bg/popup/buttons/gold/price"]
+layout_mode = 2
+texture = ExtResource("7")
+
+[node name="gold_value" type="Label" parent="bg/popup/buttons/gold/price"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "7,000"
+
+[node name="plats" parent="bg/popup/buttons" instance=ExtResource("6")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(120, 50)
+layout_mode = 2
+text = ""
+currency = "platinum"
+
+[node name="price" type="HBoxContainer" parent="bg/popup/buttons/plats"]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 12.0
+offset_right = 117.0
+offset_bottom = 43.0
+alignment = 1
+
+[node name="icon" type="TextureRect" parent="bg/popup/buttons/plats/price"]
+layout_mode = 2
+texture = ExtResource("8")
+
+[node name="plat_value" type="Label" parent="bg/popup/buttons/plats/price"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "7"
+
+[node name="close" parent="bg/popup" instance=ExtResource("9")]
+layout_mode = 0
+offset_left = 257.0
+offset_top = -19.5
+offset_right = 304.0
+offset_bottom = 31.5
+texture_normal = ExtResource("10")
+
+[connection signal="pressed" from="bg/popup/close" to="." method="_on_exit_pressed"]

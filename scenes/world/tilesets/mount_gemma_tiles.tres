@@ -1,0 +1,854 @@
+[gd_resource type="TileSet" load_steps=213 format=3 uid="uid://c4wf428v2htbt"]
+
+[ext_resource type="Texture2D" uid="uid://dtq8m44c42khr" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_bal1.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://2ni35sd6fyno" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_bal2.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cy7aqwshmf7ke" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_bc3.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://bi8lcrtd64hbo" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_btla1.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://dql28mgrm0lu8" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_btla2.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://dpk7rxo6q35lr" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_btra1.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://dkm18epphxugn" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_btra2.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://dlbp5q5er78xq" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_tal5.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://cqqemk7hm5ais" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_tc_special.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://tbwu8ls1ec5q" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_bc4.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://b7l0mm4jnoufc" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_bc5.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://c0ik1sq6mbj48" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_bl1.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://cfs7urykiqfgu" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_bl2.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://bb8uur0wfst3g" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_bl3.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://crmtt3782x4ni" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_bl4.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://ds1mw888nf27e" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_bl5.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://djy63asl5rmwn" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_bl6.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://rg0g88iiewbn" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_br1.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://c62j7pbhax3r3" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_bal3.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://c7qrp1nvt3bo0" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_br2.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://belk6k4dani2l" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_br3.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://dq8w6bjr1nox3" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_br4.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://ctd0gr602eemq" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_br5.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://ba58t8ldgqgk0" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_br6.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://c8v174eu2h4xe" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_br7.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://c2tj7svrelsao" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_btc2.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://dxxwcy4c1vnq3" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_btc.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://c4uox3twkwgps" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_btl1.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://bfv6o2a7vtaql" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_btl2.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://bekf71xgaofsr" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_bal4.png" id="30"]
+[ext_resource type="Texture2D" uid="uid://b60euoafo7iaq" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_btr1.png" id="31"]
+[ext_resource type="Texture2D" uid="uid://ivue3xkrw3rr" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_btr2.png" id="32"]
+[ext_resource type="Texture2D" uid="uid://pnyg8oxx8k0d" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_bwl1.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://debxa2jjn6gi3" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_bwr1.png" id="34"]
+[ext_resource type="Texture2D" uid="uid://hdibnfk47me2" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_bwr2.png" id="35"]
+[ext_resource type="Texture2D" uid="uid://bdtorkl0dfxn1" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mal1.png" id="36"]
+[ext_resource type="Texture2D" uid="uid://cv42qrat3r7o8" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mal2.png" id="37"]
+[ext_resource type="Texture2D" uid="uid://kbe5f8cnxcvh" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mal3.png" id="38"]
+[ext_resource type="Texture2D" uid="uid://xlorayr4yrph" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mal4.png" id="39"]
+[ext_resource type="Texture2D" uid="uid://bh4j48nggpap" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mal5.png" id="40"]
+[ext_resource type="Texture2D" uid="uid://dnkwqldmd5nt5" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_bar1.png" id="41"]
+[ext_resource type="Texture2D" uid="uid://dc6i45nyxxf2o" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mal6.png" id="42"]
+[ext_resource type="Texture2D" uid="uid://djvo7d382la2w" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mar1.png" id="43"]
+[ext_resource type="Texture2D" uid="uid://ei3o546j12gl" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mar2.png" id="44"]
+[ext_resource type="Texture2D" uid="uid://cvf8vr7h84hou" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mar3.png" id="45"]
+[ext_resource type="Texture2D" uid="uid://b4vvquk02b7vy" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mar4.png" id="46"]
+[ext_resource type="Texture2D" uid="uid://b7fmqnwrxqvbb" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mar5.png" id="47"]
+[ext_resource type="Texture2D" uid="uid://de4a1s0yns6e8" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mar6.png" id="48"]
+[ext_resource type="Texture2D" uid="uid://bgeprwc3tsqel" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mc2.png" id="49"]
+[ext_resource type="Texture2D" uid="uid://djhny033bafvb" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mc.png" id="50"]
+[ext_resource type="Texture2D" uid="uid://d3p5cub4o2s1j" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_ml1.png" id="51"]
+[ext_resource type="Texture2D" uid="uid://dquuf2wowk8j4" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_bar2.png" id="52"]
+[ext_resource type="Texture2D" uid="uid://c1ej4ml51oad" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_ml2.png" id="53"]
+[ext_resource type="Texture2D" uid="uid://vwj85rtu33sn" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mr1.png" id="54"]
+[ext_resource type="Texture2D" uid="uid://b7kx8dt62e4fs" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mr2.png" id="55"]
+[ext_resource type="Texture2D" uid="uid://cd5wxrflghn64" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mwl1.png" id="56"]
+[ext_resource type="Texture2D" uid="uid://cikwpvshym0xi" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mwl2.png" id="57"]
+[ext_resource type="Texture2D" uid="uid://qpx45lm01rva" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mwl3.png" id="58"]
+[ext_resource type="Texture2D" uid="uid://cifr0hbo5piv3" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mwr1.png" id="59"]
+[ext_resource type="Texture2D" uid="uid://c15noyb8vaxmr" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mwr2.png" id="60"]
+[ext_resource type="Texture2D" uid="uid://civ2uedmessw" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mwr3.png" id="61"]
+[ext_resource type="Texture2D" uid="uid://dchye61efubv3" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_mwr4.png" id="62"]
+[ext_resource type="Texture2D" uid="uid://ckpyyhfh1gx8x" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_bar3.png" id="63"]
+[ext_resource type="Texture2D" uid="uid://dgk36gurmv2ki" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_oddity1.png" id="64"]
+[ext_resource type="Texture2D" uid="uid://0klil6srwlor" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_oddity2.png" id="65"]
+[ext_resource type="Texture2D" uid="uid://crdrxi5by7i4m" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_oddity3.png" id="66"]
+[ext_resource type="Texture2D" uid="uid://c5ny4drjwcgtk" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_tal1.png" id="67"]
+[ext_resource type="Texture2D" uid="uid://b2bdcqo87x401" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_tal2.png" id="68"]
+[ext_resource type="Texture2D" uid="uid://cfapivu88jnrp" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_tal3.png" id="69"]
+[ext_resource type="Texture2D" uid="uid://bu6idg76aupje" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_tal4.png" id="70"]
+[ext_resource type="Texture2D" uid="uid://bsvc1idwca5b7" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_tar1.png" id="71"]
+[ext_resource type="Texture2D" uid="uid://fv6uyj2w7pm1" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_tar2.png" id="72"]
+[ext_resource type="Texture2D" uid="uid://bxtuqn4vbd08o" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_tar3.png" id="73"]
+[ext_resource type="Texture2D" uid="uid://bab13cu103qyb" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_bar4.png" id="74"]
+[ext_resource type="Texture2D" uid="uid://bq3wkdosdqadt" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_tar4.png" id="75"]
+[ext_resource type="Texture2D" uid="uid://bfxyehfh8bon4" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_tc2.png" id="76"]
+[ext_resource type="Texture2D" uid="uid://bvruri5thsppy" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_tc3.png" id="77"]
+[ext_resource type="Texture2D" uid="uid://3k5x2aijfjp0" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_tc4.png" id="78"]
+[ext_resource type="Texture2D" uid="uid://di6rlt44fmjpv" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_tc.png" id="79"]
+[ext_resource type="Texture2D" uid="uid://eyq4obshspc1" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_tl1.png" id="80"]
+[ext_resource type="Texture2D" uid="uid://k4ddiordptgf" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_tl2.png" id="81"]
+[ext_resource type="Texture2D" uid="uid://bah6077xnhlgx" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_tl3.png" id="82"]
+[ext_resource type="Texture2D" uid="uid://baw5oywx3yd7a" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_tl4.png" id="83"]
+[ext_resource type="Texture2D" uid="uid://pwhdnep03t5c" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_tr1.png" id="84"]
+[ext_resource type="Texture2D" uid="uid://b7os71fuitxk" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_bc1.png" id="85"]
+[ext_resource type="Texture2D" uid="uid://cp1lpjeurnq45" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_tr2.png" id="86"]
+[ext_resource type="Texture2D" uid="uid://b2748twuqiftb" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_tr3.png" id="87"]
+[ext_resource type="Texture2D" uid="uid://bvw3gauitxg2d" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_tr4.png" id="88"]
+[ext_resource type="Texture2D" uid="uid://d2dd0py7veywh" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_twl1.png" id="89"]
+[ext_resource type="Texture2D" uid="uid://cqsedpvw5h5g2" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_twr1.png" id="90"]
+[ext_resource type="Texture2D" uid="uid://bheofrk4jxadj" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_twr2.png" id="91"]
+[ext_resource type="Texture2D" uid="uid://cg35roq1ssvh7" path="res://assets/scenes/world/tiles/gemma_tiles/ground/dirt1a.png" id="92"]
+[ext_resource type="Texture2D" uid="uid://nijedb0kktjb" path="res://assets/scenes/world/tiles/gemma_tiles/ground/dirt1b.png" id="93"]
+[ext_resource type="Texture2D" uid="uid://3nulcl3k7ont" path="res://assets/scenes/world/tiles/gemma_tiles/ground/dirt1c.png" id="94"]
+[ext_resource type="Texture2D" uid="uid://n3lsgyno61jq" path="res://assets/scenes/world/tiles/gemma_tiles/ground/dirt1d.png" id="95"]
+[ext_resource type="Texture2D" uid="uid://do7ua4dj0el8w" path="res://assets/scenes/world/tiles/gemma_tiles/gemma_bc2.png" id="96"]
+[ext_resource type="Texture2D" uid="uid://cxntkklk7ap6s" path="res://assets/scenes/world/tiles/gemma_tiles/ground/dirt1e.png" id="97"]
+[ext_resource type="Texture2D" uid="uid://e4lcsbnm1703" path="res://assets/scenes/world/tiles/gemma_tiles/ground/dirt2.png" id="98"]
+[ext_resource type="Texture2D" uid="uid://i2pk4y5lune3" path="res://assets/scenes/world/tiles/gemma_tiles/ground/dirt2_b.png" id="99"]
+[ext_resource type="Texture2D" uid="uid://cbwfqwlxm40ud" path="res://assets/scenes/world/tiles/gemma_tiles/ground/dirt2_bl.png" id="100"]
+[ext_resource type="Texture2D" uid="uid://2dvly4lr0y1s" path="res://assets/scenes/world/tiles/gemma_tiles/ground/dirt2_br.png" id="101"]
+[ext_resource type="Texture2D" uid="uid://572k5x2nx51m" path="res://assets/scenes/world/tiles/gemma_tiles/ground/dirt2_l.png" id="102"]
+[ext_resource type="Texture2D" uid="uid://c2c80w3qwy53q" path="res://assets/scenes/world/tiles/gemma_tiles/ground/dirt2_r.png" id="103"]
+[ext_resource type="Texture2D" uid="uid://wj412cmhboeb" path="res://assets/scenes/world/tiles/gemma_tiles/ground/dirt2_t.png" id="104"]
+[ext_resource type="Texture2D" uid="uid://cpkyb5ydeg0c5" path="res://assets/scenes/world/tiles/gemma_tiles/ground/dirt2_tl.png" id="105"]
+[ext_resource type="Texture2D" uid="uid://df80oe5yvfaxa" path="res://assets/scenes/world/tiles/gemma_tiles/ground/dirt2_tr.png" id="106"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yu4h0"]
+texture = ExtResource("1")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_u4nlg"]
+texture = ExtResource("2")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1piis"]
+texture = ExtResource("3")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_j1tmn"]
+texture = ExtResource("4")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ims0e"]
+texture = ExtResource("5")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pmcty"]
+texture = ExtResource("6")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hsua7"]
+texture = ExtResource("7")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sd7rq"]
+texture = ExtResource("8")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6refp"]
+texture = ExtResource("9")
+texture_region_size = Vector2i(302, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_s34ae"]
+texture = ExtResource("10")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gw4r0"]
+texture = ExtResource("11")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_47ne2"]
+texture = ExtResource("12")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0lgjj"]
+texture = ExtResource("13")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ak3fu"]
+texture = ExtResource("14")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kq2rf"]
+texture = ExtResource("15")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0vd6s"]
+texture = ExtResource("16")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cestq"]
+texture = ExtResource("17")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0apw5"]
+texture = ExtResource("18")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_eg2tv"]
+texture = ExtResource("19")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_l1bfe"]
+texture = ExtResource("20")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1qkl1"]
+texture = ExtResource("21")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_c2e8h"]
+texture = ExtResource("22")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_j16wo"]
+texture = ExtResource("23")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2u8b4"]
+texture = ExtResource("24")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_y6jhn"]
+texture = ExtResource("25")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sek1n"]
+texture = ExtResource("26")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bdgsh"]
+texture = ExtResource("27")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0yukf"]
+texture = ExtResource("28")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6upa7"]
+texture = ExtResource("29")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gjxg0"]
+texture = ExtResource("30")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4nxyp"]
+texture = ExtResource("31")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_22x6x"]
+texture = ExtResource("32")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3myaj"]
+texture = ExtResource("33")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mtxvf"]
+texture = ExtResource("34")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_le6v1"]
+texture = ExtResource("35")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_b3sp1"]
+texture = ExtResource("36")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ywcqd"]
+texture = ExtResource("37")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_s3oce"]
+texture = ExtResource("38")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qg52j"]
+texture = ExtResource("39")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7dd0o"]
+texture = ExtResource("40")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_j5knp"]
+texture = ExtResource("41")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cdsmx"]
+texture = ExtResource("42")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_byg4w"]
+texture = ExtResource("43")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ojqny"]
+texture = ExtResource("44")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_570r4"]
+texture = ExtResource("45")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_36exa"]
+texture = ExtResource("46")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_l63a4"]
+texture = ExtResource("47")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fx5pv"]
+texture = ExtResource("48")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2p88y"]
+texture = ExtResource("49")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nuh5o"]
+texture = ExtResource("50")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_c5hq4"]
+texture = ExtResource("51")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7f5kt"]
+texture = ExtResource("52")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ylfhv"]
+texture = ExtResource("53")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qjl21"]
+texture = ExtResource("54")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_oimcs"]
+texture = ExtResource("55")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_odyqg"]
+texture = ExtResource("56")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_w357u"]
+texture = ExtResource("57")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mv0o5"]
+texture = ExtResource("58")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_p63w2"]
+texture = ExtResource("59")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mwinb"]
+texture = ExtResource("60")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_38tdf"]
+texture = ExtResource("61")
+texture_region_size = Vector2i(304, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bei6s"]
+texture = ExtResource("62")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ee7jf"]
+texture = ExtResource("63")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ngqy6"]
+texture = ExtResource("64")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yo5ij"]
+texture = ExtResource("65")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7q0b2"]
+texture = ExtResource("66")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ql201"]
+texture = ExtResource("67")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wfug0"]
+texture = ExtResource("68")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_iewda"]
+texture = ExtResource("69")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2et5m"]
+texture = ExtResource("70")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_i2o15"]
+texture = ExtResource("71")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jlvol"]
+texture = ExtResource("72")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8f3eu"]
+texture = ExtResource("73")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_axu5e"]
+texture = ExtResource("74")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gxgqx"]
+texture = ExtResource("75")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_abvax"]
+texture = ExtResource("76")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kgvu7"]
+texture = ExtResource("77")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1mkxf"]
+texture = ExtResource("78")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3t5g2"]
+texture = ExtResource("79")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_x2n16"]
+texture = ExtResource("80")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6ogvk"]
+texture = ExtResource("81")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_v3wwi"]
+texture = ExtResource("82")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_k1547"]
+texture = ExtResource("83")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sgobq"]
+texture = ExtResource("84")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_n8wck"]
+texture = ExtResource("85")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_flbl6"]
+texture = ExtResource("86")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_r3cv3"]
+texture = ExtResource("87")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_anecp"]
+texture = ExtResource("88")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yn8tl"]
+texture = ExtResource("89")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3nmej"]
+texture = ExtResource("90")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_70lwo"]
+texture = ExtResource("91")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_llhp2"]
+texture = ExtResource("92")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_l5rvg"]
+texture = ExtResource("93")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rhb52"]
+texture = ExtResource("94")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_shuko"]
+texture = ExtResource("95")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_j85bh"]
+texture = ExtResource("96")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tbqes"]
+texture = ExtResource("97")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_a6qpx"]
+texture = ExtResource("98")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xt351"]
+texture = ExtResource("99")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dujwn"]
+texture = ExtResource("100")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kpw8j"]
+texture = ExtResource("101")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ysaq7"]
+texture = ExtResource("102")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sw3jy"]
+texture = ExtResource("103")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ow65o"]
+texture = ExtResource("104")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_odfhj"]
+texture = ExtResource("105")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5uetq"]
+texture = ExtResource("106")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[resource]
+tile_shape = 1
+tile_size = Vector2i(302, 152)
+sources/0 = SubResource("TileSetAtlasSource_yu4h0")
+sources/1 = SubResource("TileSetAtlasSource_u4nlg")
+sources/2 = SubResource("TileSetAtlasSource_eg2tv")
+sources/3 = SubResource("TileSetAtlasSource_gjxg0")
+sources/4 = SubResource("TileSetAtlasSource_j5knp")
+sources/5 = SubResource("TileSetAtlasSource_7f5kt")
+sources/6 = SubResource("TileSetAtlasSource_ee7jf")
+sources/7 = SubResource("TileSetAtlasSource_axu5e")
+sources/8 = SubResource("TileSetAtlasSource_n8wck")
+sources/9 = SubResource("TileSetAtlasSource_j85bh")
+sources/10 = SubResource("TileSetAtlasSource_1piis")
+sources/11 = SubResource("TileSetAtlasSource_s34ae")
+sources/12 = SubResource("TileSetAtlasSource_gw4r0")
+sources/13 = SubResource("TileSetAtlasSource_47ne2")
+sources/14 = SubResource("TileSetAtlasSource_0lgjj")
+sources/15 = SubResource("TileSetAtlasSource_ak3fu")
+sources/16 = SubResource("TileSetAtlasSource_kq2rf")
+sources/17 = SubResource("TileSetAtlasSource_0vd6s")
+sources/18 = SubResource("TileSetAtlasSource_cestq")
+sources/19 = SubResource("TileSetAtlasSource_0apw5")
+sources/20 = SubResource("TileSetAtlasSource_l1bfe")
+sources/21 = SubResource("TileSetAtlasSource_1qkl1")
+sources/22 = SubResource("TileSetAtlasSource_c2e8h")
+sources/23 = SubResource("TileSetAtlasSource_j16wo")
+sources/24 = SubResource("TileSetAtlasSource_2u8b4")
+sources/25 = SubResource("TileSetAtlasSource_y6jhn")
+sources/26 = SubResource("TileSetAtlasSource_sek1n")
+sources/27 = SubResource("TileSetAtlasSource_bdgsh")
+sources/28 = SubResource("TileSetAtlasSource_0yukf")
+sources/29 = SubResource("TileSetAtlasSource_6upa7")
+sources/30 = SubResource("TileSetAtlasSource_4nxyp")
+sources/31 = SubResource("TileSetAtlasSource_22x6x")
+sources/32 = SubResource("TileSetAtlasSource_3myaj")
+sources/33 = SubResource("TileSetAtlasSource_mtxvf")
+sources/34 = SubResource("TileSetAtlasSource_le6v1")
+sources/35 = SubResource("TileSetAtlasSource_b3sp1")
+sources/36 = SubResource("TileSetAtlasSource_ywcqd")
+sources/37 = SubResource("TileSetAtlasSource_s3oce")
+sources/38 = SubResource("TileSetAtlasSource_qg52j")
+sources/39 = SubResource("TileSetAtlasSource_7dd0o")
+sources/40 = SubResource("TileSetAtlasSource_cdsmx")
+sources/41 = SubResource("TileSetAtlasSource_byg4w")
+sources/42 = SubResource("TileSetAtlasSource_ojqny")
+sources/43 = SubResource("TileSetAtlasSource_570r4")
+sources/44 = SubResource("TileSetAtlasSource_36exa")
+sources/45 = SubResource("TileSetAtlasSource_l63a4")
+sources/46 = SubResource("TileSetAtlasSource_fx5pv")
+sources/47 = SubResource("TileSetAtlasSource_2p88y")
+sources/48 = SubResource("TileSetAtlasSource_nuh5o")
+sources/49 = SubResource("TileSetAtlasSource_c5hq4")
+sources/50 = SubResource("TileSetAtlasSource_ylfhv")
+sources/51 = SubResource("TileSetAtlasSource_qjl21")
+sources/52 = SubResource("TileSetAtlasSource_oimcs")
+sources/53 = SubResource("TileSetAtlasSource_odyqg")
+sources/54 = SubResource("TileSetAtlasSource_w357u")
+sources/55 = SubResource("TileSetAtlasSource_mv0o5")
+sources/56 = SubResource("TileSetAtlasSource_p63w2")
+sources/57 = SubResource("TileSetAtlasSource_mwinb")
+sources/58 = SubResource("TileSetAtlasSource_38tdf")
+sources/59 = SubResource("TileSetAtlasSource_bei6s")
+sources/60 = SubResource("TileSetAtlasSource_ngqy6")
+sources/61 = SubResource("TileSetAtlasSource_yo5ij")
+sources/62 = SubResource("TileSetAtlasSource_7q0b2")
+sources/63 = SubResource("TileSetAtlasSource_ql201")
+sources/64 = SubResource("TileSetAtlasSource_wfug0")
+sources/65 = SubResource("TileSetAtlasSource_iewda")
+sources/66 = SubResource("TileSetAtlasSource_2et5m")
+sources/67 = SubResource("TileSetAtlasSource_i2o15")
+sources/68 = SubResource("TileSetAtlasSource_jlvol")
+sources/69 = SubResource("TileSetAtlasSource_8f3eu")
+sources/70 = SubResource("TileSetAtlasSource_gxgqx")
+sources/71 = SubResource("TileSetAtlasSource_abvax")
+sources/72 = SubResource("TileSetAtlasSource_kgvu7")
+sources/73 = SubResource("TileSetAtlasSource_1mkxf")
+sources/74 = SubResource("TileSetAtlasSource_3t5g2")
+sources/75 = SubResource("TileSetAtlasSource_x2n16")
+sources/76 = SubResource("TileSetAtlasSource_6ogvk")
+sources/77 = SubResource("TileSetAtlasSource_v3wwi")
+sources/78 = SubResource("TileSetAtlasSource_k1547")
+sources/79 = SubResource("TileSetAtlasSource_sgobq")
+sources/80 = SubResource("TileSetAtlasSource_flbl6")
+sources/81 = SubResource("TileSetAtlasSource_r3cv3")
+sources/82 = SubResource("TileSetAtlasSource_anecp")
+sources/83 = SubResource("TileSetAtlasSource_yn8tl")
+sources/84 = SubResource("TileSetAtlasSource_3nmej")
+sources/85 = SubResource("TileSetAtlasSource_70lwo")
+sources/86 = SubResource("TileSetAtlasSource_llhp2")
+sources/87 = SubResource("TileSetAtlasSource_l5rvg")
+sources/88 = SubResource("TileSetAtlasSource_rhb52")
+sources/89 = SubResource("TileSetAtlasSource_shuko")
+sources/90 = SubResource("TileSetAtlasSource_tbqes")
+sources/91 = SubResource("TileSetAtlasSource_a6qpx")
+sources/92 = SubResource("TileSetAtlasSource_xt351")
+sources/93 = SubResource("TileSetAtlasSource_dujwn")
+sources/94 = SubResource("TileSetAtlasSource_kpw8j")
+sources/95 = SubResource("TileSetAtlasSource_ysaq7")
+sources/96 = SubResource("TileSetAtlasSource_sw3jy")
+sources/97 = SubResource("TileSetAtlasSource_ow65o")
+sources/98 = SubResource("TileSetAtlasSource_odfhj")
+sources/99 = SubResource("TileSetAtlasSource_5uetq")
+sources/100 = SubResource("TileSetAtlasSource_j1tmn")
+sources/101 = SubResource("TileSetAtlasSource_ims0e")
+sources/102 = SubResource("TileSetAtlasSource_pmcty")
+sources/103 = SubResource("TileSetAtlasSource_hsua7")
+sources/104 = SubResource("TileSetAtlasSource_sd7rq")
+sources/105 = SubResource("TileSetAtlasSource_6refp")

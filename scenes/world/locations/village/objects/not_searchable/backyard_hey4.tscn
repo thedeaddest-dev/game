@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://cf1x0hfu1l5dw"]
+
+[ext_resource type="PackedScene" uid="uid://ctbhi48oij744" path="res://scenes/world/base_objects/base_object_not_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://cnfba5whewd3a" path="res://assets/scenes/world/locations/village/interiors/backyard_hey4.png" id="2"]
+
+[node name="object" instance=ExtResource("1")]
+
+[node name="sprite" parent="." index="0"]
+position = Vector2(-7, 9)
+texture = ExtResource("2")

@@ -1,0 +1,27 @@
+[gd_scene load_steps=4 format=3 uid="uid://cvjm2mtxc3riq"]
+
+[ext_resource type="PackedScene" uid="uid://c5xreyuepkjrc" path="res://scenes/world/base_objects/base_building.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://ch6to06qabxgy" path="res://assets/scenes/world/locations/village/buildings/church.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://v0b2lcxwsrn5" path="res://assets/scenes/world/locations/common/exteriors/chapel_sign_sunfall.png" id="3"]
+
+[node name="church" instance=ExtResource("1")]
+display_text = "Sunfall Kingdom Miscrit Healing"
+location = "village"
+area = 3
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(48, -184)
+texture = ExtResource("2")
+
+[node name="ChapelSignSunfall" type="Sprite2D" parent="." index="1"]
+position = Vector2(-144, -117)
+texture = ExtResource("3")
+
+[node name="Marker2D" parent="." index="2"]
+position = Vector2(-187, 109)
+
+[node name="capture_mouse" parent="." index="3"]
+offset_left = -261.0
+offset_top = -375.0
+offset_right = 246.0
+offset_bottom = 21.0

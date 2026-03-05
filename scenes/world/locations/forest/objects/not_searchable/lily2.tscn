@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://iql3jmu6086v"]
+
+[ext_resource type="Texture2D" uid="uid://bdxvisd4r2v7x" path="res://assets/scenes/world/locations/forest/objects/lily2.png" id="1"]
+
+[node name="object" type="Node2D"]
+
+[node name="sprite" type="Sprite2D" parent="."]
+position = Vector2(0, 1)
+texture = ExtResource("1")

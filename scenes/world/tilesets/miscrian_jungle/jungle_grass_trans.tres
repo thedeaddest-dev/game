@@ -1,0 +1,86 @@
+[gd_resource type="TileSet" load_steps=21 format=3 uid="uid://cq7qw56ndhn51"]
+
+[ext_resource type="Texture2D" uid="uid://dww18awtkgfy7" path="res://assets/scenes/world/tiles/vi_tiles/grass_trans1.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://c6pgd5j1rlj0w" path="res://assets/scenes/world/tiles/vi_tiles/grass_trans2.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://c5m7ny6tkgqq8" path="res://assets/scenes/world/tiles/vi_tiles/grass_trans3.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dd6i6aquexx0i" path="res://assets/scenes/world/tiles/vi_tiles/grass_trans4.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://bubt5rifrha11" path="res://assets/scenes/world/tiles/vi_tiles/grass_trans5.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://cjme7uddaknhm" path="res://assets/scenes/world/tiles/vi_tiles/grass_trans6.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://cuta5s8wudkgy" path="res://assets/scenes/world/tiles/vi_tiles/grass_trans7.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://bh8e8ghyqlq5n" path="res://assets/scenes/world/tiles/vi_tiles/grass_trans8.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://8logo1seugfj" path="res://assets/scenes/world/tiles/vi_tiles/grass_trans9.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://cpd6k3ya5w0n7" path="res://assets/scenes/world/tiles/vi_tiles/grass_trans10.png" id="10"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ncgq2"]
+texture = ExtResource("1")
+texture_region_size = Vector2i(304, 304)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8oc81"]
+texture = ExtResource("2")
+texture_region_size = Vector2i(304, 304)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_07mm4"]
+texture = ExtResource("3")
+texture_region_size = Vector2i(304, 304)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_clsat"]
+texture = ExtResource("4")
+texture_region_size = Vector2i(304, 304)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_oo0es"]
+texture = ExtResource("5")
+texture_region_size = Vector2i(304, 304)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dcr8t"]
+texture = ExtResource("6")
+texture_region_size = Vector2i(304, 304)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1it2o"]
+texture = ExtResource("7")
+texture_region_size = Vector2i(304, 304)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ftwgi"]
+texture = ExtResource("8")
+texture_region_size = Vector2i(304, 304)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tafk5"]
+texture = ExtResource("9")
+texture_region_size = Vector2i(304, 304)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ip1h7"]
+texture = ExtResource("10")
+texture_region_size = Vector2i(304, 304)
+0:0/0 = 0
+0:0/0/script = null
+
+[resource]
+tile_shape = 1
+tile_size = Vector2i(302, 150)
+sources/0 = SubResource("TileSetAtlasSource_ncgq2")
+sources/1 = SubResource("TileSetAtlasSource_8oc81")
+sources/2 = SubResource("TileSetAtlasSource_07mm4")
+sources/3 = SubResource("TileSetAtlasSource_clsat")
+sources/4 = SubResource("TileSetAtlasSource_oo0es")
+sources/5 = SubResource("TileSetAtlasSource_dcr8t")
+sources/6 = SubResource("TileSetAtlasSource_1it2o")
+sources/7 = SubResource("TileSetAtlasSource_ftwgi")
+sources/8 = SubResource("TileSetAtlasSource_tafk5")
+sources/9 = SubResource("TileSetAtlasSource_ip1h7")

@@ -1,0 +1,110 @@
+[gd_scene load_steps=17 format=4 uid="uid://mesqgk1xbt6l"]
+
+[ext_resource type="PackedScene" uid="uid://brfhtmdf8spfv" path="res://scenes/world/base_objects/base_location.tscn" id="1"]
+[ext_resource type="TileSet" uid="uid://l4erk3ipwxdd" path="res://scenes/world/tilesets/village_tiles.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://dy8iy7mhmn7qd" path="res://scenes/world/locations/common/interiors/goto/transparent_intro.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://bbfbx0twxphqx" path="res://scenes/world/locations/village/objects/not_searchable/candle-abra.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://b0sfitjir0juv" path="res://scenes/world/locations/village/objects/not_searchable/church-statue-inside.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://4prnap7m7vbm" path="res://scenes/world/locations/village/objects/not_searchable/altar.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://bnhnjenor8xke" path="res://scenes/world/locations/village/objects/not_searchable/church-pew.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://b7pfffsd20ifg" path="res://scenes/world/locations/village/objects/not_searchable/church-wall-banner-close.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://wqr7am7mojqo" path="res://scenes/world/locations/village/objects/not_searchable/church-wall-banner-mid.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://eiq238jpfs2" path="res://scenes/world/locations/village/objects/not_searchable/church-wall-banner-far.tscn" id="10"]
+[ext_resource type="PackedScene" uid="uid://chx8gr27yyfdq" path="res://scenes/world/locations/village/objects/not_searchable/church-wall-corner.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://bxy0cffqk0t7i" path="res://scenes/world/locations/village/objects/not_searchable/church-wall-window-far.tscn" id="12"]
+[ext_resource type="PackedScene" uid="uid://bhaw84g7d5q1s" path="res://scenes/world/locations/village/objects/not_searchable/church-wall-round-window.tscn" id="13"]
+[ext_resource type="PackedScene" uid="uid://bshkebifl21cv" path="res://scenes/world/npc/healer.tscn" id="14"]
+[ext_resource type="PackedScene" uid="uid://beinof572xacq" path="res://scenes/world/base_objects/base_footstep_updater.tscn" id="15"]
+[ext_resource type="NavigationPolygon" uid="uid://bxvsetc3kyurv" path="res://scenes/world/locations/navigation_polygons/final_nav/village_church.tres" id="16"]
+
+[node name="world" instance=ExtResource("1")]
+
+[node name="village_tiles" type="TileMapLayer" parent="." index="0"]
+z_index = -2
+tile_map_data = PackedByteArray("AAD//wEACQAAAAAAAAAAAAAACQAAAAAAAAAAAP//CQAAAAAAAAACAP7/BAAAAAAAAAABAP//BQAAAAAAAAABAAAABQAAAAAAAAAAAAEABQAAAAAAAAAAAAIABQAAAAAAAAAAAAMACQAAAAAAAAABAAIACQAAAAAAAAABAAEACQAAAAAAAAA=")
+tile_set = ExtResource("2")
+rendering_quadrant_size = 17
+metadata/_edit_lock_ = true
+
+[node name="BaseGoTo" parent="objects/not_searchable" index="0" instance=ExtResource("3")]
+position = Vector2(71, 261)
+location = "village"
+spawn_point = "church"
+
+[node name="interior" type="Node2D" parent="objects/not_searchable" index="1"]
+y_sort_enabled = true
+
+[node name="object10" parent="objects/not_searchable/interior" index="0" instance=ExtResource("4")]
+position = Vector2(379, -1)
+
+[node name="object11" parent="objects/not_searchable/interior" index="1" instance=ExtResource("4")]
+position = Vector2(684, 143)
+
+[node name="object12" parent="objects/not_searchable/interior" index="2" instance=ExtResource("5")]
+position = Vector2(305, -42)
+
+[node name="object9" parent="objects/not_searchable/interior" index="3" instance=ExtResource("6")]
+position = Vector2(599, -12)
+
+[node name="object" parent="objects/not_searchable/interior" index="4" instance=ExtResource("7")]
+position = Vector2(314, 291)
+
+[node name="object2" parent="objects/not_searchable/interior" index="5" instance=ExtResource("7")]
+position = Vector2(388, 253)
+
+[node name="object3" parent="objects/not_searchable/interior" index="6" instance=ExtResource("7")]
+position = Vector2(460, 215)
+
+[node name="object4" parent="objects/not_searchable/interior" index="7" instance=ExtResource("7")]
+position = Vector2(536, 179)
+
+[node name="object5" parent="objects/not_searchable/interior" index="8" instance=ExtResource("7")]
+position = Vector2(13, 139)
+
+[node name="object6" parent="objects/not_searchable/interior" index="9" instance=ExtResource("7")]
+position = Vector2(87, 101)
+
+[node name="object7" parent="objects/not_searchable/interior" index="10" instance=ExtResource("7")]
+position = Vector2(159, 63)
+
+[node name="object8" parent="objects/not_searchable/interior" index="11" instance=ExtResource("7")]
+position = Vector2(235, 27)
+
+[node name="walls" type="Node2D" parent="objects/not_searchable" index="2"]
+y_sort_enabled = true
+
+[node name="object16" parent="objects/not_searchable/walls" index="0" instance=ExtResource("8")]
+position = Vector2(-78, 105)
+
+[node name="object14" parent="objects/not_searchable/walls" index="1" instance=ExtResource("9")]
+position = Vector2(74, 29)
+
+[node name="object15" parent="objects/not_searchable/walls" index="2" instance=ExtResource("10")]
+position = Vector2(225, -46)
+
+[node name="object13" parent="objects/not_searchable/walls" index="3" instance=ExtResource("11")]
+position = Vector2(455, -82)
+
+[node name="object17" parent="objects/not_searchable/walls" index="4" instance=ExtResource("12")]
+position = Vector2(684, -122)
+
+[node name="object" parent="objects/not_searchable/walls" index="5" instance=ExtResource("13")]
+position = Vector2(836, -121)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="base_npc" parent="npc" index="0" instance=ExtResource("14")]
+position = Vector2(668, -43)
+
+[node name="BaseFootstepUpdater" parent="footstep_updaters" index="0" instance=ExtResource("15")]
+footstep_name = "rug"
+footstep_name_exit = "concrete_grit"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="footstep_updaters/BaseFootstepUpdater" index="0"]
+polygon = PackedVector2Array(13, 229, 554, -42, 682, 25, 141, 297)
+
+[node name="player" parent="." index="9"]
+position = Vector2(120, 239)
+
+[node name="NavigationRegion2D" parent="." index="10"]
+navigation_polygon = ExtResource("16")

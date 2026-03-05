@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://bpbe5mqn6f3qu"]
+
+[ext_resource type="PackedScene" uid="uid://c8ce1xx60e7eh" path="res://scenes/world/base_objects/animated_sprite_randomized.tscn" id="1"]
+[ext_resource type="SpriteFrames" uid="uid://b7fb5d0bw81lo" path="res://scenes/world/locations/vi_town/animated_signs/signs_sprite_frames.tres" id="2"]
+
+[node name="AnimatedSpriteRandomized" instance=ExtResource("1")]
+sprite_frames = ExtResource("2")
+animation = &"collector_sign_animation"
+autoplay = "collector_sign_animation"
+offset = Vector2(0, -45)

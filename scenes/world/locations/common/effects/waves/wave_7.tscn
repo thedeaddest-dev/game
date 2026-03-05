@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://c1syvo174d441"]
+
+[ext_resource type="PackedScene" uid="uid://i3rak7nbdu2i" path="res://scenes/world/base_objects/base_animated_object_with_delay.tscn" id="1"]
+[ext_resource type="SpriteFrames" uid="uid://kuwmlae0dsgh" path="res://scenes/world/sprite_frames/waves.tres" id="2"]
+
+[node name="BaseAnimatedObjectWithDelay" instance=ExtResource("1")]
+
+[node name="sprite" parent="." index="0"]
+sprite_frames = ExtResource("2")
+animation = &"wave_7"
+frame = 4
+frame_progress = 0.510894

@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://wlja6x26uuhj"]
+
+[ext_resource type="Texture2D" uid="uid://xedb5u4dlp5u" path="res://assets/scenes/common/neutral_stat.png" id="1"]
+[ext_resource type="Script" uid="uid://cs1xxhjgt3voh" path="res://scenes/common_ui/stat_rating.gd" id="2"]
+
+[node name="StarRating" type="TextureRect"]
+offset_right = 6.0
+offset_bottom = 5.0
+texture = ExtResource("1")
+stretch_mode = 2
+script = ExtResource("2")
+
+[connection signal="mouse_entered" from="." to="." method="show_tooltip"]
+[connection signal="mouse_exited" from="." to="." method="hide_tooltip"]

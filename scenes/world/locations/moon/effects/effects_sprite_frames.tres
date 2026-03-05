@@ -1,0 +1,39 @@
+[gd_resource type="SpriteFrames" load_steps=6 format=3 uid="uid://cxkwmovq46geo"]
+
+[ext_resource type="Texture2D" uid="uid://wweml3jhj365" path="res://assets/scenes/world/locations/moon/effects/torch_glow.png" id="1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f6jci"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 86, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x8n1f"]
+atlas = ExtResource("1")
+region = Rect2(0, 87, 86, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d3jym"]
+atlas = ExtResource("1")
+region = Rect2(0, 174, 86, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q8y63"]
+atlas = ExtResource("1")
+region = Rect2(0, 261, 86, 87)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f6jci")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x8n1f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d3jym")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q8y63")
+}],
+"loop": true,
+"name": &"torch_glow",
+"speed": 8.0
+}]

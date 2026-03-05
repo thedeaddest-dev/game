@@ -1,0 +1,79 @@
+[gd_scene load_steps=4 format=3 uid="uid://dqp5v8h1vccmp"]
+
+[ext_resource type="Texture2D" uid="uid://b6ofotccqdrsm" path="res://assets/scenes/main_ui/daily_quests.png" id="1"]
+[ext_resource type="Script" uid="uid://dli06gekdg2j6" path="res://scenes/main_ui/side_button.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://d7mvkhaybc0n" path="res://assets/scenes/level/CheckmarkGreenLarge.png" id="3"]
+
+[node name="SideButton" type="TextureButton"]
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("1")
+stretch_mode = 5
+script = ExtResource("2")
+metadata/_custom_type_script = "uid://boroxfhyoqnkp"
+
+[node name="text" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -21.0
+offset_bottom = -9.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 10
+text = "Daily Quests"
+horizontal_alignment = 1
+
+[node name="progress" type="Label" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -8.0
+offset_bottom = 4.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 10
+text = "1/7 Completed"
+horizontal_alignment = 1
+
+[node name="completed" type="TextureRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 41.0
+offset_top = 7.0
+offset_right = 70.0
+offset_bottom = 37.0
+texture = ExtResource("3")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="live" type="Label" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -1.0
+offset_bottom = 19.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.768172, 0.0432682, 0, 1)
+theme_override_colors/font_outline_color = Color(0.0936985, 0.000710607, 3.00817e-09, 1)
+theme_override_font_sizes/font_size = 14
+text = "LIVE!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="timer" type="Timer" parent="."]
+unique_name_in_owner = true
+wait_time = 60.0
+
+[connection signal="timeout" from="timer" to="." method="_on_timer_timeout"]

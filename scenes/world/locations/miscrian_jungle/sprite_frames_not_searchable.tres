@@ -1,0 +1,356 @@
+[gd_resource type="SpriteFrames" load_steps=53 format=3 uid="uid://c237drdtlvof1"]
+
+[ext_resource type="Texture2D" uid="uid://d0pxvpxvwg2je" path="res://assets/scenes/world/locations/rainforest/not_searchable/big_waterfall01.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://drvjxbs02qkcu" path="res://assets/scenes/world/locations/rainforest/not_searchable/big_waterfall02.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://4yhpdxaxd77m" path="res://assets/scenes/world/locations/rainforest/not_searchable/big_waterfall03.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://b3lxleglstbfe" path="res://assets/scenes/world/locations/rainforest/not_searchable/big_waterfall04.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://dv18mxinmdyb3" path="res://assets/scenes/world/locations/rainforest/not_searchable/waterfall01.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://567akpk1f22h" path="res://assets/scenes/world/locations/rainforest/not_searchable/waterfall02.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://cw6c1p67pxrbo" path="res://assets/scenes/world/locations/rainforest/not_searchable/waterfall03.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://b58g5notlr7f6" path="res://assets/scenes/world/locations/rainforest/not_searchable/waterfall_edge.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://bnh5if8rtr463" path="res://assets/scenes/world/locations/rainforest/not_searchable/waterfall_top_rocks01.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://bk2p6rxwopw6j" path="res://assets/scenes/world/locations/rainforest/not_searchable/waterfall_top_rocks02.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://xv4aqcd57jfr" path="res://assets/scenes/world/locations/rainforest/not_searchable/waterfall_top_rocks03.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://cydvpuvm7a21w" path="res://assets/scenes/world/locations/rainforest/not_searchable/waterfall_top_rocks04.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://clk57r81msusn" path="res://assets/scenes/world/locations/rainforest/not_searchable/waterfall_top_rocks05.png" id="13"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ae4wh"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 657, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6cb0o"]
+atlas = ExtResource("1")
+region = Rect2(0, 1024, 657, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_81ppc"]
+atlas = ExtResource("1")
+region = Rect2(0, 2048, 657, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_msvxg"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 545, 1025)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l1vhm"]
+atlas = ExtResource("2")
+region = Rect2(0, 1025, 545, 1025)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_77ah7"]
+atlas = ExtResource("2")
+region = Rect2(0, 2050, 545, 1025)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g2gs4"]
+atlas = ExtResource("3")
+region = Rect2(0, 0, 480, 976)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pwn0r"]
+atlas = ExtResource("3")
+region = Rect2(0, 976, 480, 976)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_21sup"]
+atlas = ExtResource("3")
+region = Rect2(0, 1952, 480, 976)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xguss"]
+atlas = ExtResource("4")
+region = Rect2(0, 0, 476, 943)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6aipe"]
+atlas = ExtResource("4")
+region = Rect2(0, 943, 476, 943)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lnd3q"]
+atlas = ExtResource("4")
+region = Rect2(0, 1886, 476, 943)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bf1cu"]
+atlas = ExtResource("5")
+region = Rect2(0, 0, 679, 739)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kt4kk"]
+atlas = ExtResource("5")
+region = Rect2(0, 739, 679, 739)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vglsk"]
+atlas = ExtResource("5")
+region = Rect2(0, 1478, 679, 739)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dpe00"]
+atlas = ExtResource("6")
+region = Rect2(0, 0, 457, 691)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_prhud"]
+atlas = ExtResource("6")
+region = Rect2(0, 691, 457, 691)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlapl"]
+atlas = ExtResource("6")
+region = Rect2(0, 1382, 457, 691)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3iuhn"]
+atlas = ExtResource("7")
+region = Rect2(0, 0, 659, 881)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iqxc5"]
+atlas = ExtResource("7")
+region = Rect2(0, 881, 659, 881)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ggctj"]
+atlas = ExtResource("7")
+region = Rect2(0, 1762, 659, 881)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_551ut"]
+atlas = ExtResource("8")
+region = Rect2(0, 0, 294, 170)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g8d57"]
+atlas = ExtResource("8")
+region = Rect2(0, 170, 294, 170)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2njhh"]
+atlas = ExtResource("8")
+region = Rect2(0, 340, 294, 170)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8rhd0"]
+atlas = ExtResource("9")
+region = Rect2(0, 0, 151, 134)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aotjh"]
+atlas = ExtResource("9")
+region = Rect2(0, 134, 151, 134)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2lbnh"]
+atlas = ExtResource("9")
+region = Rect2(0, 268, 151, 134)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_syycu"]
+atlas = ExtResource("10")
+region = Rect2(0, 0, 218, 182)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mopao"]
+atlas = ExtResource("10")
+region = Rect2(0, 182, 218, 182)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8fnyj"]
+atlas = ExtResource("10")
+region = Rect2(0, 364, 218, 182)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bh8rn"]
+atlas = ExtResource("11")
+region = Rect2(0, 0, 147, 146)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d6h5m"]
+atlas = ExtResource("11")
+region = Rect2(0, 146, 147, 146)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xnttn"]
+atlas = ExtResource("11")
+region = Rect2(0, 292, 147, 146)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_klx5v"]
+atlas = ExtResource("12")
+region = Rect2(0, 0, 199, 191)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lqjae"]
+atlas = ExtResource("12")
+region = Rect2(0, 191, 199, 191)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qvdoh"]
+atlas = ExtResource("12")
+region = Rect2(0, 382, 199, 191)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_878vw"]
+atlas = ExtResource("13")
+region = Rect2(0, 0, 151, 138)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c3re8"]
+atlas = ExtResource("13")
+region = Rect2(0, 138, 151, 138)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7lp24"]
+atlas = ExtResource("13")
+region = Rect2(0, 276, 151, 138)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ae4wh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6cb0o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_81ppc")
+}],
+"loop": true,
+"name": &"big_waterfall01",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_msvxg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l1vhm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_77ah7")
+}],
+"loop": true,
+"name": &"big_waterfall02",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g2gs4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pwn0r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_21sup")
+}],
+"loop": true,
+"name": &"big_waterfall03",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xguss")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6aipe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lnd3q")
+}],
+"loop": true,
+"name": &"big_waterfall04",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bf1cu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kt4kk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vglsk")
+}],
+"loop": true,
+"name": &"waterfall01",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dpe00")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_prhud")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlapl")
+}],
+"loop": true,
+"name": &"waterfall02",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3iuhn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iqxc5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ggctj")
+}],
+"loop": true,
+"name": &"waterfall03",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_551ut")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g8d57")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2njhh")
+}],
+"loop": true,
+"name": &"waterfall_edge",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8rhd0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aotjh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2lbnh")
+}],
+"loop": true,
+"name": &"waterfall_top_rocks01",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_syycu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mopao")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8fnyj")
+}],
+"loop": true,
+"name": &"waterfall_top_rocks02",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bh8rn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d6h5m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xnttn")
+}],
+"loop": true,
+"name": &"waterfall_top_rocks03",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_klx5v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lqjae")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qvdoh")
+}],
+"loop": true,
+"name": &"waterfall_top_rocks04",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_878vw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c3re8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7lp24")
+}],
+"loop": true,
+"name": &"waterfall_top_rocks05",
+"speed": 7.0
+}]

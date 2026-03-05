@@ -1,0 +1,25 @@
+[gd_scene load_steps=3 format=3 uid="uid://cdvxf4q1uhher"]
+
+[ext_resource type="PackedScene" uid="uid://c3lbf0sorwb4s" path="res://scenes/world/base_objects/base_magicite_npc.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://ba1b78yac7r6x" path="res://assets/scenes/world/npc/elena.png" id="2"]
+
+[node name="elena" instance=ExtResource("1")]
+display_text = "Elena"
+npc_dialogue_name = "Elena"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-6, -58)
+texture = ExtResource("2")
+
+[node name="player_detector" parent="." index="1"]
+position = Vector2(69, -66)
+polygon = PackedVector2Array(-167, 72, -122, 65, -54, 34, 19, 36, 57, 27, -55, 22)
+
+[node name="polygon" parent="." index="2"]
+offset_left = -41.0
+offset_top = -128.0
+offset_right = 37.0
+offset_bottom = 11.0
+
+[node name="target" parent="." index="3"]
+position = Vector2(-46, -60)

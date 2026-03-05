@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://csgwhlxa0iskb"]
+
+[ext_resource type="PackedScene" uid="uid://bfuxbu0p3cju1" path="res://scenes/world/base_objects/base_text_display_object.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://c3lrxed050frh" path="res://assets/scenes/world/locations/common/exteriors/post_mount.png" id="2"]
+
+[node name="BaseTextDisplayObject" instance=ExtResource("1")]
+display_text = "Mount Gemma"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-3, -64)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-12, -110, -13, 1, 3, 15, 14, 0, 12, -101, 32, -94, 40, -111, 10, -127, 8, -161, -2, -166, -10, -158, -13, -135, -28, -147, -56, -142, -30, -110, -23, -116)

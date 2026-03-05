@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://b837nx8anira2"]
+
+[ext_resource type="PackedScene" uid="uid://c5xreyuepkjrc" path="res://scenes/world/base_objects/base_building.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://b0r0nktf7yb8c" path="res://assets/scenes/world/locations/santas_workshop/buildings/xmas_tree_exit.png" id="2"]
+
+[node name="xmas_tree_exit" instance=ExtResource("1")]
+display_text = "Go Out!"
+location = "village"
+spawn_point = "christmas"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(55, -186)
+texture = ExtResource("2")
+
+[node name="Marker2D" parent="." index="1"]
+position = Vector2(9, 119)
+
+[node name="capture_mouse" parent="." index="2"]
+offset_left = -84.0
+offset_top = -269.0
+offset_right = 82.0
+offset_bottom = 52.0

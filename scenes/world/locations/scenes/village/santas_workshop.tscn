@@ -1,0 +1,394 @@
+[gd_scene load_steps=19 format=4 uid="uid://cuaooeg3ijrq7"]
+
+[ext_resource type="PackedScene" uid="uid://brfhtmdf8spfv" path="res://scenes/world/base_objects/base_location.tscn" id="1"]
+[ext_resource type="TileSet" uid="uid://cho1acumawu1q" path="res://scenes/world/tilesets/santas_workshop.tres" id="2"]
+[ext_resource type="TileSet" uid="uid://bj0u8qaqda0kx" path="res://scenes/world/tilesets/snow.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://c4hoplq0v4bxj" path="res://assets/scenes/world/locations/santas_workshop/not_searchable/santa_wall_middle.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://q2obbqyvakv3" path="res://assets/scenes/world/locations/santas_workshop/not_searchable/santa_wall_left.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://nsb4ipgduw0u" path="res://assets/scenes/world/locations/santas_workshop/not_searchable/santa_window.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://dp2wri7tbgs1f" path="res://assets/scenes/world/locations/common/interiors/candle-abra.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://bo4dyw3fxdwrm" path="res://assets/scenes/world/locations/santas_workshop/not_searchable/rudy.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://b2ryfuqcc47tq" path="res://assets/scenes/world/locations/santas_workshop/not_searchable/gift_table2a.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://be2hrqncl2cmw" path="res://assets/scenes/world/locations/santas_workshop/not_searchable/gift_table1b.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://ib2h31af2777" path="res://assets/scenes/world/locations/santas_workshop/not_searchable/gift_table1c.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://jjdgi2ymldfb" path="res://assets/scenes/world/locations/santas_workshop/not_searchable/gift_table1a.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://5fyb5bf2cr57" path="res://assets/scenes/world/locations/santas_workshop/not_searchable/gift_table2d.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://dj4ccrxinsfso" path="res://assets/scenes/world/locations/santas_workshop/not_searchable/gift_table2c.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://c5uirltt08811" path="res://assets/scenes/world/locations/santas_workshop/not_searchable/gift_table2b.png" id="15"]
+[ext_resource type="PackedScene" uid="uid://bx23jymdon5ew" path="res://scenes/world/locations/santas_workshop/npc/giant_clawsickle.tscn" id="16"]
+[ext_resource type="PackedScene" uid="uid://b837nx8anira2" path="res://scenes/world/locations/santas_workshop/buildings/xmas_tree_exit.tscn" id="17"]
+[ext_resource type="NavigationPolygon" uid="uid://dd7wjxedqaew6" path="res://scenes/world/locations/navigation_polygons/final_nav/santas_workshop.tres" id="18"]
+
+[node name="house" instance=ExtResource("1")]
+
+[node name="map" type="Node2D" parent="." index="0"]
+
+[node name="floor" type="TileMapLayer" parent="map" index="0"]
+z_index = -3
+tile_map_data = PackedByteArray("AAD+/wIAAAAAAAAAAAD+/wEAAAAAAAAAAAD//wAAAAAAAAAAAAD/////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAABAAIAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAAQAAAAAAAAAAAD//wUAAAAAAAAAAAD//wQAAAAAAAAAAAD+/wMAAAAAAAAAAAD//wIAAAAAAAAAAAD//wEAAAAAAAAAAAD//wMAAAAAAAAAAAAAAAIAAAAAAAAAAAA=")
+tile_set = ExtResource("2")
+
+[node name="snow" type="TileMapLayer" parent="map" index="1"]
+z_index = -3
+tile_map_data = PackedByteArray("AAD/////AAAAAAAAAAAAAAAAAgAAAAAAAAAAAAEABgAAAAAAAAD+/wEABgAAAAAAAAD//wEABgAAAAAAAAD//wAAAQAAAAAAAAA=")
+tile_set = ExtResource("3")
+metadata/_edit_lock_ = true
+
+[node name="walls" type="Node2D" parent="map" index="2"]
+z_index = -3
+
+[node name="walls" type="Node2D" parent="map/walls" index="0"]
+
+[node name="SantaWallMiddle3" type="Sprite2D" parent="map/walls/walls" index="0"]
+position = Vector2(-81, -169)
+texture = ExtResource("4")
+
+[node name="SantaWallMiddle2" type="Sprite2D" parent="map/walls/walls" index="1"]
+position = Vector2(-232.5, -93)
+texture = ExtResource("4")
+
+[node name="SantaWallMiddle" type="Sprite2D" parent="map/walls/walls" index="2"]
+position = Vector2(-384.5, -17)
+texture = ExtResource("4")
+
+[node name="SantaWallLeft" type="Sprite2D" parent="map/walls/walls" index="3"]
+position = Vector2(-536.5, 59)
+texture = ExtResource("5")
+
+[node name="SantaWallMiddle6" type="Sprite2D" parent="map/walls/walls" index="4"]
+position = Vector2(81.5, -170)
+texture = ExtResource("4")
+flip_h = true
+
+[node name="SantaWallMiddle5" type="Sprite2D" parent="map/walls/walls" index="5"]
+position = Vector2(233.5, -94)
+texture = ExtResource("4")
+flip_h = true
+
+[node name="SantaWallMiddle4" type="Sprite2D" parent="map/walls/walls" index="6"]
+position = Vector2(385.5, -18)
+texture = ExtResource("4")
+flip_h = true
+
+[node name="SantaWallLeft2" type="Sprite2D" parent="map/walls/walls" index="7"]
+position = Vector2(537.5, 58)
+texture = ExtResource("5")
+flip_h = true
+
+[node name="windows" type="Node2D" parent="map/walls" index="1"]
+
+[node name="SantaWindow" type="Sprite2D" parent="map/walls/windows" index="0"]
+position = Vector2(-444.5, 20)
+texture = ExtResource("6")
+
+[node name="SantaWindow3" type="Sprite2D" parent="map/walls/windows" index="1"]
+position = Vector2(-296.5, -52)
+texture = ExtResource("6")
+
+[node name="SantaWindow4" type="Sprite2D" parent="map/walls/windows" index="2"]
+position = Vector2(-147, -125.5)
+texture = ExtResource("6")
+
+[node name="SantaWindow2" type="Sprite2D" parent="map/walls/windows" index="3"]
+position = Vector2(447, 23)
+texture = ExtResource("6")
+flip_h = true
+
+[node name="SantaWindow5" type="Sprite2D" parent="map/walls/windows" index="4"]
+position = Vector2(300, -49)
+texture = ExtResource("6")
+flip_h = true
+
+[node name="SantaWindow6" type="Sprite2D" parent="map/walls/windows" index="5"]
+position = Vector2(150, -124)
+texture = ExtResource("6")
+flip_h = true
+
+[node name="candles" type="Node2D" parent="map" index="3"]
+z_index = -3
+
+[node name="Candle-abra" type="Sprite2D" parent="map/candles" index="0"]
+position = Vector2(204, -24)
+texture = ExtResource("7")
+
+[node name="Candle-abra2" type="Sprite2D" parent="map/candles" index="1"]
+position = Vector2(350, 44)
+texture = ExtResource("7")
+
+[node name="Candle-abra3" type="Sprite2D" parent="map/candles" index="2"]
+position = Vector2(501, 122)
+texture = ExtResource("7")
+
+[node name="Candle-abra4" type="Sprite2D" parent="map/candles" index="3"]
+position = Vector2(-197, -29)
+texture = ExtResource("7")
+flip_h = true
+
+[node name="Candle-abra5" type="Sprite2D" parent="map/candles" index="4"]
+position = Vector2(-346, 46)
+texture = ExtResource("7")
+flip_h = true
+
+[node name="Candle-abra6" type="Sprite2D" parent="map/candles" index="5"]
+position = Vector2(-497, 122)
+texture = ExtResource("7")
+flip_h = true
+
+[node name="rudy" type="Node2D" parent="map" index="4"]
+
+[node name="Rudy2" type="Sprite2D" parent="map/rudy" index="0"]
+position = Vector2(-71, 77)
+texture = ExtResource("8")
+
+[node name="Rudy3" type="Sprite2D" parent="map/rudy" index="1"]
+position = Vector2(-134, 27)
+texture = ExtResource("8")
+flip_h = true
+
+[node name="Rudy" type="Sprite2D" parent="map/rudy" index="2"]
+position = Vector2(-194, 88)
+texture = ExtResource("8")
+
+[node name="Rudy6" type="Sprite2D" parent="map/rudy" index="3"]
+position = Vector2(134, 29)
+texture = ExtResource("8")
+
+[node name="Rudy4" type="Sprite2D" parent="map/rudy" index="4"]
+position = Vector2(78, 87)
+texture = ExtResource("8")
+flip_h = true
+
+[node name="Rudy5" type="Sprite2D" parent="map/rudy" index="5"]
+position = Vector2(187, 100)
+texture = ExtResource("8")
+
+[node name="Rudy7" type="Sprite2D" parent="map/rudy" index="6"]
+position = Vector2(270, 95)
+texture = ExtResource("8")
+flip_h = true
+
+[node name="front" type="Node2D" parent="objects/not_searchable" index="0"]
+z_index = 1
+
+[node name="GiftTable2a8" type="Sprite2D" parent="objects/not_searchable/front" index="0"]
+position = Vector2(468, 199)
+texture = ExtResource("9")
+
+[node name="GiftTable1b8" type="Sprite2D" parent="objects/not_searchable/front" index="1"]
+position = Vector2(429, 219)
+texture = ExtResource("10")
+
+[node name="GiftTable1c10" type="Sprite2D" parent="objects/not_searchable/front" index="2"]
+position = Vector2(507, 218)
+texture = ExtResource("11")
+
+[node name="GiftTable1a10" type="Sprite2D" parent="objects/not_searchable/front" index="3"]
+position = Vector2(468, 238)
+texture = ExtResource("12")
+
+[node name="GiftTable1c11" type="Sprite2D" parent="objects/not_searchable/front" index="4"]
+position = Vector2(390, 238)
+texture = ExtResource("11")
+
+[node name="GiftTable1a11" type="Sprite2D" parent="objects/not_searchable/front" index="5"]
+position = Vector2(351, 258)
+texture = ExtResource("12")
+
+[node name="GiftTable2d5" type="Sprite2D" parent="objects/not_searchable/front" index="6"]
+position = Vector2(430, 258)
+texture = ExtResource("13")
+
+[node name="GiftTable2c7" type="Sprite2D" parent="objects/not_searchable/front" index="7"]
+position = Vector2(390, 277)
+texture = ExtResource("14")
+
+[node name="GiftTable2a7" type="Sprite2D" parent="objects/not_searchable/front" index="8"]
+position = Vector2(312, 277)
+texture = ExtResource("9")
+
+[node name="GiftTable1b7" type="Sprite2D" parent="objects/not_searchable/front" index="9"]
+position = Vector2(273, 297)
+texture = ExtResource("10")
+
+[node name="GiftTable1c8" type="Sprite2D" parent="objects/not_searchable/front" index="10"]
+position = Vector2(351, 296)
+texture = ExtResource("11")
+
+[node name="GiftTable1a8" type="Sprite2D" parent="objects/not_searchable/front" index="11"]
+position = Vector2(312, 316)
+texture = ExtResource("12")
+
+[node name="GiftTable1c9" type="Sprite2D" parent="objects/not_searchable/front" index="12"]
+position = Vector2(234, 316)
+texture = ExtResource("11")
+
+[node name="GiftTable1a9" type="Sprite2D" parent="objects/not_searchable/front" index="13"]
+position = Vector2(195, 336)
+texture = ExtResource("12")
+
+[node name="GiftTable2d4" type="Sprite2D" parent="objects/not_searchable/front" index="14"]
+position = Vector2(274, 336)
+texture = ExtResource("13")
+
+[node name="GiftTable2c6" type="Sprite2D" parent="objects/not_searchable/front" index="15"]
+position = Vector2(234, 355)
+texture = ExtResource("14")
+
+[node name="GiftTable2a6" type="Sprite2D" parent="objects/not_searchable/front" index="16"]
+position = Vector2(156, 355)
+texture = ExtResource("9")
+
+[node name="GiftTable1b6" type="Sprite2D" parent="objects/not_searchable/front" index="17"]
+position = Vector2(117, 375)
+texture = ExtResource("10")
+
+[node name="GiftTable1c7" type="Sprite2D" parent="objects/not_searchable/front" index="18"]
+position = Vector2(195, 374)
+texture = ExtResource("11")
+
+[node name="GiftTable1a7" type="Sprite2D" parent="objects/not_searchable/front" index="19"]
+position = Vector2(156, 394)
+texture = ExtResource("12")
+
+[node name="GiftTable1c6" type="Sprite2D" parent="objects/not_searchable/front" index="20"]
+position = Vector2(78, 394)
+texture = ExtResource("11")
+
+[node name="GiftTable1a6" type="Sprite2D" parent="objects/not_searchable/front" index="21"]
+position = Vector2(39, 414)
+texture = ExtResource("12")
+
+[node name="GiftTable2d3" type="Sprite2D" parent="objects/not_searchable/front" index="22"]
+position = Vector2(118, 414)
+texture = ExtResource("13")
+
+[node name="GiftTable2c5" type="Sprite2D" parent="objects/not_searchable/front" index="23"]
+position = Vector2(78, 433)
+texture = ExtResource("14")
+
+[node name="GiftTable2b" type="Sprite2D" parent="objects/not_searchable/front" index="24"]
+position = Vector2(-467, 205)
+texture = ExtResource("15")
+
+[node name="GiftTable2c" type="Sprite2D" parent="objects/not_searchable/front" index="25"]
+position = Vector2(-506, 225)
+texture = ExtResource("14")
+
+[node name="GiftTable2a" type="Sprite2D" parent="objects/not_searchable/front" index="26"]
+position = Vector2(-428, 224)
+texture = ExtResource("9")
+
+[node name="GiftTable1b" type="Sprite2D" parent="objects/not_searchable/front" index="27"]
+position = Vector2(-467, 244)
+texture = ExtResource("10")
+
+[node name="GiftTable1c" type="Sprite2D" parent="objects/not_searchable/front" index="28"]
+position = Vector2(-389, 243)
+texture = ExtResource("11")
+
+[node name="GiftTable1a" type="Sprite2D" parent="objects/not_searchable/front" index="29"]
+position = Vector2(-428, 263)
+texture = ExtResource("12")
+
+[node name="GiftTable2d" type="Sprite2D" parent="objects/not_searchable/front" index="30"]
+position = Vector2(-349, 263)
+texture = ExtResource("13")
+
+[node name="GiftTable2c2" type="Sprite2D" parent="objects/not_searchable/front" index="31"]
+position = Vector2(-389, 282)
+texture = ExtResource("14")
+
+[node name="GiftTable2a2" type="Sprite2D" parent="objects/not_searchable/front" index="32"]
+position = Vector2(-311, 281)
+texture = ExtResource("9")
+
+[node name="GiftTable1b2" type="Sprite2D" parent="objects/not_searchable/front" index="33"]
+position = Vector2(-350, 301)
+texture = ExtResource("10")
+
+[node name="GiftTable1c2" type="Sprite2D" parent="objects/not_searchable/front" index="34"]
+position = Vector2(-272, 300)
+texture = ExtResource("11")
+
+[node name="GiftTable1a2" type="Sprite2D" parent="objects/not_searchable/front" index="35"]
+position = Vector2(-311, 320)
+texture = ExtResource("12")
+
+[node name="GiftTable2b2" type="Sprite2D" parent="objects/not_searchable/front" index="36"]
+position = Vector2(-233, 320)
+texture = ExtResource("15")
+
+[node name="GiftTable2c3" type="Sprite2D" parent="objects/not_searchable/front" index="37"]
+position = Vector2(-272, 340)
+texture = ExtResource("14")
+
+[node name="GiftTable2a3" type="Sprite2D" parent="objects/not_searchable/front" index="38"]
+position = Vector2(-194, 339)
+texture = ExtResource("9")
+
+[node name="GiftTable1b3" type="Sprite2D" parent="objects/not_searchable/front" index="39"]
+position = Vector2(-233, 359)
+texture = ExtResource("10")
+
+[node name="GiftTable1c3" type="Sprite2D" parent="objects/not_searchable/front" index="40"]
+position = Vector2(-155, 358)
+texture = ExtResource("11")
+
+[node name="GiftTable1a3" type="Sprite2D" parent="objects/not_searchable/front" index="41"]
+position = Vector2(-194, 378)
+texture = ExtResource("12")
+
+[node name="GiftTable2d2" type="Sprite2D" parent="objects/not_searchable/front" index="42"]
+position = Vector2(-115, 378)
+texture = ExtResource("13")
+
+[node name="GiftTable2c4" type="Sprite2D" parent="objects/not_searchable/front" index="43"]
+position = Vector2(-155, 397)
+texture = ExtResource("14")
+
+[node name="GiftTable2a4" type="Sprite2D" parent="objects/not_searchable/front" index="44"]
+position = Vector2(-77, 396)
+texture = ExtResource("9")
+
+[node name="GiftTable1b4" type="Sprite2D" parent="objects/not_searchable/front" index="45"]
+position = Vector2(-116, 416)
+texture = ExtResource("10")
+
+[node name="GiftTable1c4" type="Sprite2D" parent="objects/not_searchable/front" index="46"]
+position = Vector2(-38, 415)
+texture = ExtResource("11")
+
+[node name="GiftTable1a4" type="Sprite2D" parent="objects/not_searchable/front" index="47"]
+position = Vector2(-77, 435)
+texture = ExtResource("12")
+
+[node name="GiftTable2a5" type="Sprite2D" parent="objects/not_searchable/front" index="48"]
+position = Vector2(0, 434)
+texture = ExtResource("9")
+
+[node name="GiftTable1b5" type="Sprite2D" parent="objects/not_searchable/front" index="49"]
+position = Vector2(-39, 454)
+texture = ExtResource("10")
+
+[node name="GiftTable1c5" type="Sprite2D" parent="objects/not_searchable/front" index="50"]
+position = Vector2(39, 453)
+texture = ExtResource("11")
+
+[node name="GiftTable1a5" type="Sprite2D" parent="objects/not_searchable/front" index="51"]
+position = Vector2(0, 473)
+texture = ExtResource("12")
+
+[node name="base_npc" parent="npc" index="0" instance=ExtResource("16")]
+position = Vector2(-369, 175)
+scale = Vector2(-1, 1)
+
+[node name="xmas_tree_exit" parent="buildings" index="0" instance=ExtResource("17")]
+z_index = -2
+position = Vector2(-5, 10)
+metadata/_edit_lock_ = true
+
+[node name="player" parent="." index="9"]
+position = Vector2(-3, 370)
+
+[node name="NavigationRegion2D" parent="." index="10"]
+navigation_polygon = ExtResource("18")

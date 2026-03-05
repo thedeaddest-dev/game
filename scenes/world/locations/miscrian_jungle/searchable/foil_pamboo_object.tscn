@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://byax4ukt1twn3"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://cgx52ytahpk0g" path="res://assets/scenes/world/locations/rainforest/objects/bamboo_2_shadow.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cgfuj3igguydw" path="res://assets/scenes/world/locations/rainforest/objects/foil_pamboo_object.png" id="3"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="shadow" type="Sprite2D" parent="." index="0"]
+z_index = -1
+texture = ExtResource("2")
+
+[node name="Sprite2D" parent="." index="1"]
+position = Vector2(-2, -112)
+texture = ExtResource("3")
+
+[node name="CollisionPolygon2D" parent="." index="2"]
+polygon = PackedVector2Array(-44, 21, -87, -90, -70, -230, 12, -236, 86, -136, 47, 22)

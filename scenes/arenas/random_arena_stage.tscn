@@ -1,0 +1,619 @@
+[gd_scene load_steps=19 format=3 uid="uid://cukmetm38xr5p"]
+
+[ext_resource type="Script" uid="uid://dv2xylachbsbm" path="res://scenes/arenas/random_arena_stage.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b0pbusw3hjdt2" path="res://assets/scenes/common/ButtonBGDarkLightBlue3Corner.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://d0pj7a2ldwul3" path="res://assets/scenes/common/ButtonBGDarkGreen.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://pd7cs13e5bhm" path="res://scenes/miscripedia/miscripedia_avatar.tscn" id="4"]
+[ext_resource type="Script" uid="uid://dcoqdsgcqobl6" path="res://addons/tattomoosa.spinner/spinner.gd" id="5"]
+[ext_resource type="Texture2D" uid="uid://mfjmrg6fspq4" path="res://assets/scenes/common/ContentBGDarker.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://bdlcbinpnodvt" path="res://assets/scenes/common/ContentBGDark.png" id="7"]
+[ext_resource type="PackedScene" uid="uid://bvog3lx1ykndv" path="res://scenes/arenas/random_arena_miscrit.tscn" id="8"]
+[ext_resource type="Script" uid="uid://ddg051ir4e0ba" path="res://scenes/common_ui/buttons/default_button.gd" id="9"]
+[ext_resource type="Texture2D" uid="uid://dbce41igkl5w2" path="res://assets/scenes/common/ButtonBGLightGreen.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://c4c31s2xqrtia" path="res://assets/scenes/common/ButtonBGRed.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://biuce4efup0m6" path="res://assets/scenes/common/ButtonBGLightBlue2.png" id="12"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4ad8l"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sf0q4"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w42ex"]
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7s7e3"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wt8cg"]
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_23jgf"]
+
+[node name="RandomArenaStage" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.333333)
+
+[node name="popup" type="NinePatchRect" parent="bg"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -318.0
+offset_top = -223.0
+offset_right = 319.0
+offset_bottom = 250.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+patch_margin_left = 22
+patch_margin_top = 21
+patch_margin_right = 9
+patch_margin_bottom = 12
+
+[node name="title" type="NinePatchRect" parent="bg/popup"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 6.0
+offset_top = -34.0
+offset_right = 352.0
+offset_bottom = 26.0
+texture = ExtResource("3")
+patch_margin_left = 6
+patch_margin_top = 7
+patch_margin_right = 6
+patch_margin_bottom = 7
+
+[node name="title_text" type="Label" parent="bg/popup/title"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 346.0
+offset_bottom = 42.0
+theme_override_colors/font_outline_color = Color(0.188235, 0.262745, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 18
+text = "URAS_HEADER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="preparing" type="VBoxContainer" parent="bg/popup"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -305.5
+offset_top = -200.0
+offset_right = 305.5
+offset_bottom = 200.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="player1_crits" type="HBoxContainer" parent="bg/popup/preparing"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="MiscripediaAvatar" parent="bg/popup/preparing/player1_crits" instance=ExtResource("4")]
+layout_mode = 2
+border_color = Color(0.113725, 0.2, 0.278431, 1)
+bypass = true
+
+[node name="MiscripediaAvatar2" parent="bg/popup/preparing/player1_crits" instance=ExtResource("4")]
+layout_mode = 2
+border_color = Color(0.113725, 0.2, 0.278431, 1)
+bypass = true
+
+[node name="MiscripediaAvatar3" parent="bg/popup/preparing/player1_crits" instance=ExtResource("4")]
+layout_mode = 2
+border_color = Color(0.113725, 0.2, 0.278431, 1)
+bypass = true
+
+[node name="MiscripediaAvatar4" parent="bg/popup/preparing/player1_crits" instance=ExtResource("4")]
+layout_mode = 2
+border_color = Color(0.113725, 0.2, 0.278431, 1)
+bypass = true
+
+[node name="vs" type="Label" parent="bg/popup/preparing"]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "vs"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="player2_crits" type="HBoxContainer" parent="bg/popup/preparing"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="MiscripediaAvatar" parent="bg/popup/preparing/player2_crits" instance=ExtResource("4")]
+layout_mode = 2
+border_color = Color(0.113725, 0.2, 0.278431, 1)
+bypass = true
+
+[node name="MiscripediaAvatar2" parent="bg/popup/preparing/player2_crits" instance=ExtResource("4")]
+layout_mode = 2
+border_color = Color(0.113725, 0.2, 0.278431, 1)
+bypass = true
+
+[node name="MiscripediaAvatar3" parent="bg/popup/preparing/player2_crits" instance=ExtResource("4")]
+layout_mode = 2
+border_color = Color(0.113725, 0.2, 0.278431, 1)
+bypass = true
+
+[node name="MiscripediaAvatar4" parent="bg/popup/preparing/player2_crits" instance=ExtResource("4")]
+layout_mode = 2
+border_color = Color(0.113725, 0.2, 0.278431, 1)
+bypass = true
+
+[node name="MarginContainer" type="MarginContainer" parent="bg/popup/preparing"]
+layout_mode = 2
+theme_override_constants/margin_top = 30
+
+[node name="loader" type="Control" parent="bg/popup/preparing/MarginContainer"]
+custom_minimum_size = Vector2(200, 100)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="Spinner" type="Range" parent="bg/popup/preparing/MarginContainer/loader"]
+_import_path = NodePath("")
+unique_name_in_owner = false
+process_mode = 0
+process_priority = 0
+process_physics_priority = 0
+process_thread_group = 0
+physics_interpolation_mode = 2
+auto_translate_mode = 0
+editor_description = ""
+visible = true
+modulate = Color(1, 1, 1, 1)
+self_modulate = Color(1, 1, 1, 1)
+show_behind_parent = false
+top_level = false
+clip_children = 0
+light_mask = 1
+visibility_layer = 1
+z_index = 0
+z_as_relative = true
+y_sort_enabled = false
+texture_filter = 0
+texture_repeat = 0
+material = null
+use_parent_material = false
+clip_contents = true
+custom_minimum_size = Vector2(16, 16)
+layout_direction = 0
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_top = 0.0
+anchor_right = 0.5
+anchor_bottom = 0.0
+offset_left = -20.0
+offset_top = 0.0
+offset_right = 20.0
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 1
+rotation = 0.0
+scale = Vector2(1, 1)
+pivot_offset = Vector2(0, 0)
+size_flags_horizontal = 1
+size_flags_vertical = 1
+size_flags_stretch_ratio = 1.0
+localize_numeral_system = true
+tooltip_text = ""
+tooltip_auto_translate_mode = 0
+focus_neighbor_left = NodePath("")
+focus_neighbor_top = NodePath("")
+focus_neighbor_right = NodePath("")
+focus_neighbor_bottom = NodePath("")
+focus_next = NodePath("")
+focus_previous = NodePath("")
+focus_mode = 0
+mouse_filter = 0
+mouse_force_pass_scroll_events = true
+mouse_default_cursor_shape = 0
+theme = null
+theme_type_variation = &""
+min_value = 0.0
+max_value = 100.0
+step = 1.0
+value = 0.0
+exp_edit = false
+rounded = false
+allow_greater = false
+allow_lesser = false
+script = ExtResource("5")
+color_progress = Color(0.14902, 0.227451, 0.305882, 1)
+color_background = Color(0, 0, 0, 0)
+metadata/_custom_type_script = "uid://dcoqdsgcqobl6"
+
+[node name="Label" type="Label" parent="bg/popup/preparing/MarginContainer/loader"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -107.5
+offset_top = -23.0
+offset_right = 107.5
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 20
+text = "Preparing for Battle"
+
+[node name="ui" type="Control" parent="bg/popup"]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="bg/popup/ui"]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 65.0
+offset_right = 627.0
+offset_bottom = 360.0
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="playerbg" type="NinePatchRect" parent="bg/popup/ui/HBoxContainer"]
+custom_minimum_size = Vector2(140, 0)
+layout_mode = 2
+texture = ExtResource("6")
+patch_margin_left = 2
+patch_margin_top = 4
+patch_margin_right = 2
+patch_margin_bottom = 4
+
+[node name="player" type="VBoxContainer" parent="bg/popup/ui/HBoxContainer/playerbg"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -53.0
+offset_top = 8.5
+offset_right = 54.0
+offset_bottom = 294.5
+grow_horizontal = 2
+theme_override_constants/separation = 20
+
+[node name="label" type="Label" parent="bg/popup/ui/HBoxContainer/playerbg/player"]
+layout_mode = 2
+text = "URAS_YOUR_TEAM"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="player_crits" type="VBoxContainer" parent="bg/popup/ui/HBoxContainer/playerbg/player"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="MiscripediaAvatar" parent="bg/popup/ui/HBoxContainer/playerbg/player/player_crits" instance=ExtResource("4")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+bypass = true
+
+[node name="MiscripediaAvatar2" parent="bg/popup/ui/HBoxContainer/playerbg/player/player_crits" instance=ExtResource("4")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+bypass = true
+
+[node name="MiscripediaAvatar3" parent="bg/popup/ui/HBoxContainer/playerbg/player/player_crits" instance=ExtResource("4")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+bypass = true
+
+[node name="MiscripediaAvatar4" parent="bg/popup/ui/HBoxContainer/playerbg/player/player_crits" instance=ExtResource("4")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+bypass = true
+
+[node name="miscritsbg" type="NinePatchRect" parent="bg/popup/ui/HBoxContainer"]
+custom_minimum_size = Vector2(410, 240)
+layout_mode = 2
+texture = ExtResource("7")
+patch_margin_left = 4
+patch_margin_top = 5
+patch_margin_right = 4
+patch_margin_bottom = 5
+
+[node name="miscrits" type="GridContainer" parent="bg/popup/ui/HBoxContainer/miscritsbg"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -193.0
+offset_top = -127.0
+offset_right = 193.0
+offset_bottom = 127.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 6
+
+[node name="RandomArenaMiscrit" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="RandomArenaMiscrit2" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="RandomArenaMiscrit3" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="RandomArenaMiscrit4" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="RandomArenaMiscrit5" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="RandomArenaMiscrit6" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="RandomArenaMiscrit7" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="RandomArenaMiscrit8" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="RandomArenaMiscrit9" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="RandomArenaMiscrit10" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="RandomArenaMiscrit11" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="RandomArenaMiscrit12" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="RandomArenaMiscrit13" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="RandomArenaMiscrit14" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="RandomArenaMiscrit15" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="RandomArenaMiscrit16" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="RandomArenaMiscrit17" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="RandomArenaMiscrit18" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="RandomArenaMiscrit19" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="RandomArenaMiscrit20" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="RandomArenaMiscrit21" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="RandomArenaMiscrit22" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="RandomArenaMiscrit23" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="RandomArenaMiscrit24" parent="bg/popup/ui/HBoxContainer/miscritsbg/miscrits" instance=ExtResource("8")]
+layout_mode = 2
+
+[node name="blocker" type="Control" parent="bg/popup/ui/HBoxContainer/miscritsbg"]
+unique_name_in_owner = true
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="pick" type="Button" parent="bg/popup/ui"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(239, 42)
+layout_mode = 0
+offset_left = 286.5
+offset_top = 372.0
+offset_right = 525.5
+offset_bottom = 414.0
+theme_override_colors/font_outline_color = Color(0.00784314, 0.352941, 0.12549, 1)
+theme_override_colors/font_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 20
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4ad8l")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_sf0q4")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_w42ex")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_7s7e3")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_wt8cg")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_23jgf")
+text = "URAS_CONFIRM_PICKS"
+flat = true
+text_overrun_behavior = 1
+script = ExtResource("9")
+metadata/_custom_type_script = "uid://ddg051ir4e0ba"
+
+[node name="NinePatchRect" type="NinePatchRect" parent="bg/popup/ui/pick"]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("10")
+patch_margin_left = 6
+patch_margin_top = 6
+patch_margin_right = 6
+patch_margin_bottom = 6
+
+[node name="ban" type="Button" parent="bg/popup/ui"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(239, 42)
+layout_mode = 0
+offset_left = 286.0
+offset_top = 372.0
+offset_right = 525.0
+offset_bottom = 414.0
+theme_override_colors/font_outline_color = Color(0.4, 0.0117647, 0.0117647, 1)
+theme_override_colors/font_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 20
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4ad8l")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_sf0q4")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_w42ex")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_7s7e3")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_wt8cg")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_23jgf")
+text = "URAS_CONFIRM_BANS"
+flat = true
+text_overrun_behavior = 1
+script = ExtResource("9")
+metadata/_custom_type_script = "uid://ddg051ir4e0ba"
+
+[node name="NinePatchRect" type="NinePatchRect" parent="bg/popup/ui/ban"]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11")
+patch_margin_left = 8
+patch_margin_top = 6
+patch_margin_right = 8
+patch_margin_bottom = 6
+
+[node name="header" type="Label" parent="bg/popup/ui"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 210.0
+offset_top = 25.0
+offset_right = 582.0
+offset_bottom = 53.0
+theme_override_font_sizes/font_size = 20
+text = "URAS_BOX_HEADER"
+horizontal_alignment = 1
+
+[node name="footer" type="Label" parent="bg/popup/ui"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 291.0
+offset_top = 419.0
+offset_right = 524.0
+offset_bottom = 439.0
+theme_override_font_sizes/font_size = 18
+text = "Selected: 0/6"
+horizontal_alignment = 1
+
+[node name="timerbg" type="NinePatchRect" parent="bg/popup/ui"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 0
+offset_left = 43.5
+offset_top = 380.0
+offset_right = 167.5
+offset_bottom = 433.0
+texture = ExtResource("12")
+patch_margin_left = 5
+patch_margin_top = 9
+patch_margin_right = 5
+patch_margin_bottom = 9
+
+[node name="time_left_label" type="Label" parent="bg/popup/ui/timerbg"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -47.0
+offset_top = -19.5
+offset_right = 48.0
+offset_bottom = -1.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 14
+text = "URAS_TIME_LEFT"
+horizontal_alignment = 1
+text_overrun_behavior = 1
+
+[node name="time_left" type="Label" parent="bg/popup/ui/timerbg"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -47.0
+offset_top = 0.5
+offset_right = 48.0
+offset_bottom = 19.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 16
+text = "40s"
+horizontal_alignment = 1
+
+[node name="timer" type="Timer" parent="bg/popup/ui/timerbg"]
+unique_name_in_owner = true
+
+[node name="Label" type="Label" parent="bg/popup"]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 447.0
+offset_right = 630.0
+offset_bottom = 465.0
+theme_override_colors/font_color = Color(0.254902, 0.309804, 0.384314, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 13
+text = "URAS_NOTE"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="bg/popup/ui/pick" to="." method="_on_pick_pressed"]
+[connection signal="pressed" from="bg/popup/ui/ban" to="." method="_on_ban_pressed"]
+[connection signal="timeout" from="bg/popup/ui/timerbg/timer" to="." method="_on_timer_timeout"]

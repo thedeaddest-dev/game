@@ -1,0 +1,51 @@
+[gd_scene load_steps=9 format=3 uid="uid://cx1x6pj5okoag"]
+
+[ext_resource type="Texture2D" uid="uid://bdlcbinpnodvt" path="res://assets/scenes/common/ContentBGDark.png" id="1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_kr6ie"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_trjdh"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_a81q3"]
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_aud51"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5gnxn"]
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_f3nep"]
+
+[sub_resource type="GDScript" id="GDScript_hh6rg"]
+script/source = "extends DefaultButton
+"
+
+[node name="ContentBGDark" type="Button"]
+custom_minimum_size = Vector2(94, 30)
+theme_override_colors/font_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 10
+theme_override_styles/focus = SubResource("StyleBoxEmpty_kr6ie")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_trjdh")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_a81q3")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_aud51")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_5gnxn")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_f3nep")
+text = "Rename Miscrit"
+flat = true
+script = SubResource("GDScript_hh6rg")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+show_behind_parent = true
+custom_minimum_size = Vector2(90, 30)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1")
+patch_margin_left = 4
+patch_margin_top = 5
+patch_margin_right = 4
+patch_margin_bottom = 5

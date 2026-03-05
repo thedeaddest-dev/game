@@ -1,0 +1,25 @@
+[gd_scene load_steps=3 format=3 uid="uid://bi3ooa6l1o7qe"]
+
+[ext_resource type="PackedScene" uid="uid://br1bub8haf53n" path="res://scenes/world/base_objects/base_guard.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://b7aan3y3xdlvq" path="res://assets/scenes/world/npc/guard_monks.png" id="2"]
+
+[node name="base_guard" instance=ExtResource("1")]
+display_text = "Monks Guard"
+npc_dialogue_name = "Monks Guard"
+requirement = "nature_elementum"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(10, -85)
+texture = ExtResource("2")
+
+[node name="polygon" parent="." index="1"]
+offset_left = -30.0
+offset_top = -142.0
+offset_right = 41.0
+offset_bottom = 11.0
+
+[node name="target" parent="." index="2"]
+position = Vector2(23, 20)
+
+[node name="player_detector" parent="." index="3"]
+polygon = PackedVector2Array(32, -6, 124, 61, 147, 50, 51, -19)

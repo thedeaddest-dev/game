@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://bgx5y1sf0rted"]
+
+[ext_resource type="PackedScene" uid="uid://c3lbf0sorwb4s" path="res://scenes/world/base_objects/base_magicite_npc.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://cdgxtupfd5aex" path="res://assets/scenes/world/npc/magicite_adept.png" id="2"]
+
+[node name="magicite_adept" instance=ExtResource("1")]
+display_text = "Magicite Adept"
+npc_dialogue_name = "Magicite Adept"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(14, -57)
+texture = ExtResource("2")
+flip_h = true
+
+[node name="player_detector" parent="." index="1"]
+position = Vector2(-40, -12)
+polygon = PackedVector2Array(-15, 60, 21, 75, 138, -10, 97, -25)
+
+[node name="target" parent="." index="3"]
+position = Vector2(90, 44)

@@ -1,0 +1,93 @@
+[gd_scene load_steps=17 format=4 uid="uid://nxbsgwt0q674"]
+
+[ext_resource type="PackedScene" uid="uid://brfhtmdf8spfv" path="res://scenes/world/base_objects/base_location.tscn" id="1"]
+[ext_resource type="TileSet" uid="uid://k1fc50d8aui0" path="res://scenes/world/tilesets/vi/travel_agency_floor.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://bamivjwbmexr" path="res://assets/scenes/world/locations/common/interiors/walls/magic-wall-center.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dgudx38u6n1g" path="res://assets/scenes/world/locations/common/interiors/walls/magic-wall-left.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://c0d8v3qbfwc5s" path="res://assets/scenes/world/locations/common/interiors/walls/magic-wall-right.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://b850mhapiupot" path="res://assets/scenes/world/locations/common/interiors/walls/magic-top2.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://burkfv18o6g47" path="res://assets/scenes/world/locations/common/interiors/walls/magic-top1.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://b1vyqsuww15v8" path="res://assets/scenes/world/locations/common/interiors/magic-shelf3.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://bbvil2867xnvp" path="res://assets/scenes/world/locations/common/interiors/magic-shelf2.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://b5ansdeuiay7c" path="res://assets/scenes/world/locations/common/interiors/magic-table1.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://cagpmy5v2tjqu" path="res://assets/scenes/world/locations/common/interiors/magic-table3.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://b2y6wvsoqymcj" path="res://assets/scenes/world/locations/common/interiors/magic-table2.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://beqyd3fgcfr6v" path="res://assets/scenes/world/locations/common/interiors/magic-desk.png" id="13"]
+[ext_resource type="PackedScene" uid="uid://bnkmd4cvb1cbw" path="res://scenes/world/npc/vi_travel_agency_master.tscn" id="14"]
+[ext_resource type="PackedScene" uid="uid://cijiyfdo8pyxb" path="res://scenes/world/locations/common/interiors/goto/wood_intro.tscn" id="15"]
+[ext_resource type="NavigationPolygon" uid="uid://chhws5qvq6m34" path="res://scenes/world/locations/navigation_polygons/final_nav/vi_town_travel_agency.tres" id="16"]
+
+[node name="world" instance=ExtResource("1")]
+
+[node name="map" type="Node2D" parent="." index="0"]
+z_index = -5
+
+[node name="travel_agency_floor" type="TileMapLayer" parent="map" index="0"]
+tile_map_data = PackedByteArray("AAD3/w0AAQAAAAAAAAD4/w4ABAAAAAAAAAD4/w8ABAAAAAAAAAD5/xAAAwAAAAAAAAD5/w8ABAAAAAAAAAD6/w4ABAAAAAAAAAD6/w0AAgAAAAAAAAD4/wwABAAAAAAAAAD4/w0ABAAAAAAAAAD5/w4ABAAAAAAAAAD5/w0ABAAAAAAAAAD6/wwABAAAAAAAAAD5/wsABAAAAAAAAAD5/wwABAAAAAAAAAD4/wsABAAAAAAAAAD5/woAAAAAAAAAAAA=")
+tile_set = ExtResource("2")
+
+[node name="walls" type="Node2D" parent="map" index="1"]
+
+[node name="Magic-wall-center" type="Sprite2D" parent="map/walls" index="0"]
+position = Vector2(-1963, 590.5)
+texture = ExtResource("3")
+
+[node name="Magic-wall-left" type="Sprite2D" parent="map/walls" index="1"]
+position = Vector2(-2299, 740)
+texture = ExtResource("4")
+
+[node name="Magic-wall-right" type="Sprite2D" parent="map/walls" index="2"]
+position = Vector2(-1634, 741)
+texture = ExtResource("5")
+
+[node name="Magic-top2" type="Sprite2D" parent="map/walls" index="3"]
+position = Vector2(-1735, 435)
+texture = ExtResource("6")
+
+[node name="Magic-top1" type="Sprite2D" parent="map/walls" index="4"]
+position = Vector2(-2191, 434)
+texture = ExtResource("7")
+
+[node name="Magic-shelf3" type="Sprite2D" parent="map/walls" index="5"]
+position = Vector2(-1656, 674)
+texture = ExtResource("8")
+
+[node name="Magic-shelf2" type="Sprite2D" parent="map/walls" index="6"]
+position = Vector2(-2274, 670)
+texture = ExtResource("9")
+
+[node name="Magic-table1" type="Sprite2D" parent="map/walls" index="7"]
+position = Vector2(-2230, 881)
+texture = ExtResource("10")
+
+[node name="Magic-table3" type="Sprite2D" parent="map/walls" index="8"]
+position = Vector2(-2330, 939)
+texture = ExtResource("11")
+
+[node name="Magic-table2" type="Sprite2D" parent="map/walls" index="9"]
+position = Vector2(-1699, 880)
+texture = ExtResource("12")
+
+[node name="Magic-table4" type="Sprite2D" parent="map/walls" index="10"]
+position = Vector2(-1599, 935)
+texture = ExtResource("11")
+
+[node name="Magic-desk" type="Sprite2D" parent="objects/not_searchable" index="0"]
+position = Vector2(-1973, 1012)
+texture = ExtResource("13")
+offset = Vector2(0, -288.225)
+
+[node name="base_npc" parent="npc" index="0" instance=ExtResource("14")]
+position = Vector2(-2008, 1031)
+
+[node name="BaseGoTo" parent="buildings" index="0" instance=ExtResource("15")]
+position = Vector2(-2309, 1186)
+scale = Vector2(-1, 1)
+location = "vi_town"
+spawn_point = "travel_agency"
+
+[node name="player" parent="." index="9"]
+position = Vector2(-2264, 1160)
+
+[node name="NavigationRegion2D" parent="." index="10"]
+navigation_polygon = ExtResource("16")

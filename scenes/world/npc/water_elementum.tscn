@@ -1,0 +1,85 @@
+[gd_scene load_steps=9 format=3 uid="uid://p175fmpmunli"]
+
+[ext_resource type="PackedScene" uid="uid://cyshxn7cie53k" path="res://scenes/world/base_objects/base_elementum.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://buja3eduyx1el" path="res://assets/scenes/world/npc/water_elementum.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cyvke86ex44bu" path="res://assets/scenes/world/npc/water_elementum_block.png" id="3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_48aqy"]
+atlas = ExtResource("3")
+region = Rect2(0, 372, 237, 186)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vsbrs"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_48aqy")
+}],
+"loop": true,
+"name": &"default",
+"speed": 4.0
+}]
+
+[sub_resource type="Animation" id="Animation_rsvvv"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-6, -103)]
+}
+
+[sub_resource type="Animation" id="Animation_4ecfy"]
+resource_name = "idle"
+length = 3.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.76667),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 0,
+"values": [Vector2(-6, -103), Vector2(-6, -106)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_8eorl"]
+_data = {
+&"RESET": SubResource("Animation_rsvvv"),
+&"idle": SubResource("Animation_4ecfy")
+}
+
+[node name="water_elementum" instance=ExtResource("1")]
+display_text = "Water Elementum"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-6, -103)
+texture = ExtResource("2")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Sprite2D" index="0"]
+show_behind_parent = true
+position = Vector2(-172, -144)
+sprite_frames = SubResource("SpriteFrames_vsbrs")
+
+[node name="player_detector" parent="." index="1"]
+polygon = PackedVector2Array(-290, -21, -72, 104, 271, 46, 196, -123, -185, -128)
+
+[node name="polygon" parent="mouse_detector" index="0"]
+polygon = PackedVector2Array(102, 121, 309, 1, 223, -357, -121, -311, -328, -19)
+
+[node name="target" parent="." index="3"]
+position = Vector2(-231, 96)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." index="4"]
+libraries = {
+&"": SubResource("AnimationLibrary_8eorl")
+}
+autoplay = "idle"

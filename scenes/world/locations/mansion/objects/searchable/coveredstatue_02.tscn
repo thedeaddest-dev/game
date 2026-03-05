@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://crfwmo15iyofn"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://w21rr4iu0o1t" path="res://assets/scenes/world/locations/mansion/objects/coveredstatue_02.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(2, -84)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-34, -26, -60, -33, -45, -51, -48, -92, -38, -119, -44, -145, -43, -164, -25, -172, 9, -193, 28, -187, 36, -153, 42, -122, 58, -92, 55, -74, 62, -45, 61, -31, 42, -26, 54, -1, 2, 21, -47, -2)

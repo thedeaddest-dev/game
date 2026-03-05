@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3 uid="uid://drhjoj51kpeqe"]
+
+[ext_resource type="Texture2D" uid="uid://crkufgaikttw6" path="res://assets/scenes/common/closebuttonlarge.png" id="1"]
+[ext_resource type="Script" uid="uid://casj3m1w3hdoh" path="res://scenes/common_ui/buttons/close_button.gd" id="2"]
+
+[node name="CloseButton" type="TextureButton"]
+texture_normal = ExtResource("1")
+script = ExtResource("2")

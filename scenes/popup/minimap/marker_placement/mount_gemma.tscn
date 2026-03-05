@@ -1,0 +1,48 @@
+[gd_scene load_steps=2 format=3 uid="uid://coigfglkime2u"]
+
+[ext_resource type="PackedScene" uid="uid://umk027unnk0o" path="res://scenes/popup/minimap/marker.tscn" id="1"]
+
+[node name="mount_gemma" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="marker" parent="." instance=ExtResource("1")]
+layout_mode = 0
+offset_left = 372.0
+offset_top = 190.0
+offset_right = 403.0
+offset_bottom = 243.0
+area = 1
+location = "Mount Gemma"
+
+[node name="marker2" parent="." instance=ExtResource("1")]
+layout_mode = 0
+offset_left = 202.0
+offset_top = 138.0
+offset_right = 233.0
+offset_bottom = 191.0
+area = 2
+location = "Mount Gemma"
+
+[node name="marker3" parent="." instance=ExtResource("1")]
+layout_mode = 0
+offset_left = 503.0
+offset_top = 101.0
+offset_right = 534.0
+offset_bottom = 154.0
+area = 3
+location = "Mount Gemma"
+
+[node name="marker4" parent="." instance=ExtResource("1")]
+layout_mode = 0
+offset_left = 345.0
+offset_top = 23.0
+offset_right = 376.0
+offset_bottom = 76.0
+area = 4
+location = "Mount Gemma"

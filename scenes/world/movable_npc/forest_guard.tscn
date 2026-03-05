@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3 uid="uid://bjnubwetsapfw"]
+
+[ext_resource type="PackedScene" uid="uid://bgcacq70rogrm" path="res://scenes/world/movable_npc/movable_npc.tscn" id="1"]
+
+[node name="forest_guard_movable" instance=ExtResource("1")]
+outfit = "forest_guard"
+hair = "forest_guard"
+skin = "FCE7D2"
+
+[node name="body" parent="." index="0"]
+position = Vector2(11, -49)
+
+[node name="NavigationAgent2D" parent="." index="1"]
+debug_enabled = false

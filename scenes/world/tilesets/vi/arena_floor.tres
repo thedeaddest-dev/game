@@ -1,0 +1,22 @@
+[gd_resource type="TileSet" load_steps=5 format=3 uid="uid://bije8ss8kbwmc"]
+
+[ext_resource type="Texture2D" uid="uid://ddwkv8uoxxbvf" path="res://assets/scenes/world/tiles/vi_tiles/arena_floor/arena-floor-corner.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://dxw8xduqg5t15" path="res://assets/scenes/world/tiles/vi_tiles/arena_floor/arena-floor-tile.png" id="2"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6ue0g"]
+texture = ExtResource("1")
+texture_region_size = Vector2i(300, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_oo8cf"]
+texture = ExtResource("2")
+texture_region_size = Vector2i(300, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[resource]
+tile_shape = 1
+tile_size = Vector2i(300, 150)
+sources/0 = SubResource("TileSetAtlasSource_6ue0g")
+sources/1 = SubResource("TileSetAtlasSource_oo8cf")

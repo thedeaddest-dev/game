@@ -1,0 +1,302 @@
+[gd_scene load_steps=10 format=3 uid="uid://ge1xhuk2da63"]
+
+[ext_resource type="Script" uid="uid://cb40cn6610sr0" path="res://scenes/shop/shop_buy_miscrit.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b0pbusw3hjdt2" path="res://assets/scenes/common/ButtonBGDarkLightBlue3Corner.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://d0pj7a2ldwul3" path="res://assets/scenes/common/ButtonBGDarkGreen.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://mfjmrg6fspq4" path="res://assets/scenes/common/ContentBGDarker.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://biuce4efup0m6" path="res://assets/scenes/common/ButtonBGLightBlue2.png" id="5"]
+[ext_resource type="FontFile" uid="uid://r44amt0vnwfi" path="res://assets/fonts/329_Miscria-Medium.ttf" id="6"]
+[ext_resource type="PackedScene" uid="uid://bieplkpjs4q6" path="res://scenes/shop/shop_button.tscn" id="7"]
+[ext_resource type="Script" uid="uid://baffx0iqnp4pl" path="res://singletons/autosizer.gd" id="8"]
+[ext_resource type="PackedScene" uid="uid://drhjoj51kpeqe" path="res://scenes/common_ui/buttons/close_button.tscn" id="9"]
+
+[node name="ShopBuyMiscrit" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="bg" type="ColorRect" parent="."]
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.333333)
+
+[node name="popup" type="NinePatchRect" parent="bg"]
+unique_name_in_owner = true
+top_level = true
+z_index = 3
+custom_minimum_size = Vector2(500, 298)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -303.5
+offset_top = -149.0
+offset_right = 303.5
+offset_bottom = 149.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+patch_margin_left = 26
+patch_margin_top = 21
+patch_margin_right = 10
+patch_margin_bottom = 7
+
+[node name="title" type="NinePatchRect" parent="bg/popup"]
+unique_name_in_owner = true
+show_behind_parent = true
+layout_mode = 0
+offset_left = 6.0
+offset_top = -34.0
+offset_right = 172.0
+offset_bottom = 26.0
+texture = ExtResource("3")
+patch_margin_left = 6
+patch_margin_top = 7
+patch_margin_right = 6
+patch_margin_bottom = 7
+
+[node name="title_text" type="Label" parent="bg/popup/title"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 165.0
+offset_bottom = 42.0
+theme_override_colors/font_outline_color = Color(0.188235, 0.262745, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 18
+text = "USHOP_BUY_MISCRIT_HEADER"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="bg" type="NinePatchRect" parent="bg/popup"]
+layout_mode = 0
+offset_left = 25.0
+offset_top = 76.0
+offset_right = 190.0
+offset_bottom = 224.0
+texture = ExtResource("4")
+patch_margin_left = 2
+patch_margin_top = 4
+patch_margin_right = 2
+patch_margin_bottom = 4
+
+[node name="miscrit" type="TextureRect" parent="bg/popup/bg"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -60.0
+offset_top = -58.0
+offset_right = 60.0
+offset_bottom = 58.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="variants" type="HBoxContainer" parent="bg/popup"]
+layout_mode = 0
+offset_left = 219.0
+offset_top = 78.0
+offset_right = 579.0
+offset_bottom = 201.0
+theme_override_constants/separation = 30
+
+[node name="s" type="NinePatchRect" parent="bg/popup/variants"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+texture = ExtResource("5")
+patch_margin_left = 5
+patch_margin_top = 7
+patch_margin_right = 5
+patch_margin_bottom = 7
+
+[node name="name" type="Label" parent="bg/popup/variants/s"]
+layout_mode = 0
+offset_left = 1.5
+offset_top = 22.0
+offset_right = 97.5
+offset_bottom = 67.0
+theme_override_colors/font_color = Color(0.831373, 0.298039, 0, 1)
+theme_override_colors/font_outline_color = Color(0.327853, 0.0974893, 0, 1)
+theme_override_fonts/font = ExtResource("6")
+text = "USHOP_BUY_MISCRIT_S_RATING"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+text_overrun_behavior = 1
+
+[node name="desc" type="Label" parent="bg/popup/variants/s"]
+layout_mode = 0
+offset_left = 2.5
+offset_top = 73.0
+offset_right = 97.5
+offset_bottom = 102.0
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 10
+text = "USHOP_BUY_MISCRIT_S_RATING_DESC"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+text_overrun_behavior = 1
+
+[node name="buy_s" parent="bg/popup/variants/s" instance=ExtResource("7")]
+unique_name_in_owner = true
+show_behind_parent = true
+layout_mode = 0
+offset_left = 5.5
+offset_top = 116.0
+offset_right = 86.5
+offset_bottom = 153.0
+
+[node name="red" type="NinePatchRect" parent="bg/popup/variants"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+texture = ExtResource("5")
+patch_margin_left = 5
+patch_margin_top = 7
+patch_margin_right = 5
+patch_margin_bottom = 7
+
+[node name="name" type="Label" parent="bg/popup/variants/red"]
+layout_mode = 0
+offset_left = 1.5
+offset_top = 22.0
+offset_right = 97.5
+offset_bottom = 67.0
+theme_override_colors/font_color = Color(1, 0.941176, 0, 1)
+theme_override_colors/font_outline_color = Color(0.163549, 0.186048, 0.214956, 1)
+theme_override_fonts/font = ExtResource("6")
+text = "USHOP_BUY_MISCRIT_RED_SPEED"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+text_overrun_behavior = 1
+
+[node name="desc" type="Label" parent="bg/popup/variants/red"]
+layout_mode = 0
+offset_left = 2.5
+offset_top = 73.0
+offset_right = 97.5
+offset_bottom = 102.0
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 10
+text = "USHOP_BUY_MISCRIT_RED_SPEED_DESC"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+text_overrun_behavior = 1
+
+[node name="buy_red" parent="bg/popup/variants/red" instance=ExtResource("7")]
+unique_name_in_owner = true
+show_behind_parent = true
+layout_mode = 0
+offset_left = 5.5
+offset_top = 116.0
+offset_right = 86.5
+offset_bottom = 153.0
+
+[node name="random" type="NinePatchRect" parent="bg/popup/variants"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+texture = ExtResource("5")
+patch_margin_left = 5
+patch_margin_top = 7
+patch_margin_right = 5
+patch_margin_bottom = 7
+
+[node name="name" type="Label" parent="bg/popup/variants/random"]
+layout_mode = 0
+offset_left = 1.5
+offset_top = 22.0
+offset_right = 97.5
+offset_bottom = 67.0
+theme_override_colors/font_color = Color(0, 0.976471, 0.996078, 1)
+theme_override_colors/font_outline_color = Color(0.0565762, 0.205532, 0.241092, 1)
+theme_override_fonts/font = ExtResource("6")
+text = "USHOP_BUY_MISCRIT_RANDOM"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+text_overrun_behavior = 1
+
+[node name="desc" type="Label" parent="bg/popup/variants/random"]
+layout_mode = 0
+offset_left = 2.5
+offset_top = 73.0
+offset_right = 97.5
+offset_bottom = 103.0
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 10
+text = "USHOP_BUY_MISCRIT_RANDOM_DESC"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+text_overrun_behavior = 1
+
+[node name="buy_random" parent="bg/popup/variants/random" instance=ExtResource("7")]
+unique_name_in_owner = true
+show_behind_parent = true
+layout_mode = 0
+offset_left = 5.5
+offset_top = 116.0
+offset_right = 86.5
+offset_bottom = 153.0
+
+[node name="summary" type="Label" parent="bg/popup"]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 0
+offset_left = 3.0
+offset_top = 21.0
+offset_right = 605.0
+offset_bottom = 41.0
+theme_override_font_sizes/font_size = 18
+text = "USHOP_BUY_MISCRIT_PICK_A_VARIANT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="name" type="Label" parent="bg/popup"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 33.0
+offset_top = 237.0
+offset_right = 183.0
+offset_bottom = 272.0
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 14
+text = "Blighted Ligmabottom"
+horizontal_alignment = 1
+autowrap_mode = 2
+text_overrun_behavior = 3
+script = ExtResource("8")
+min_font_size = 11
+max_width = 150
+max_height = 35
+metadata/_custom_type_script = "uid://baffx0iqnp4pl"
+
+[node name="close" parent="bg/popup" instance=ExtResource("9")]
+layout_mode = 0
+offset_left = 578.5
+offset_top = -19.0
+offset_right = 625.5
+offset_bottom = 32.0
+
+[connection signal="pressed" from="bg/popup/close" to="." method="_on_close_pressed"]

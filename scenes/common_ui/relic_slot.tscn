@@ -1,0 +1,32 @@
+[gd_scene load_steps=4 format=3 uid="uid://cfaad7qh52o7p"]
+
+[ext_resource type="Texture2D" uid="uid://w28xqd8dcgw4" path="res://assets/scenes/common/RelicSlotLocked.png" id="1"]
+[ext_resource type="Script" uid="uid://30ghbhr14wdt" path="res://scenes/common_ui/relic_slot.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://badntf0hwnj3e" path="res://assets/scenes/train/relic_selected.png" id="3"]
+
+[node name="RelicSlot" type="TextureButton"]
+offset_right = 63.0
+offset_bottom = 62.0
+texture_normal = ExtResource("1")
+script = ExtResource("2")
+
+[node name="relic" type="TextureRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+stretch_mode = 2
+
+[node name="selected" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+visible = false
+self_modulate = Color(1, 1, 1, 0)
+position = Vector2(31.5, 31.5)
+scale = Vector2(0.645, 0.645)
+texture = ExtResource("3")

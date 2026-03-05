@@ -1,0 +1,542 @@
+[gd_resource type="TileSet" load_steps=135 format=3 uid="uid://bavk5k737cuq4"]
+
+[ext_resource type="Texture2D" uid="uid://b7lsoqme10ks7" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/dark_w_a.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bbwtgngmdnx5" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/dark_w_b.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bjier12cr3x7i" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wth.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://bewex1pior8rl" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wti.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://ty63h8clmknd" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wtj.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://t0jic72o7j4t" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wtk.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://va0lmsc1nvqt" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wtl.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://clqbyepuxnuo7" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wtm.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://c225ykc483g4u" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wtn.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://c6xgbo7y5cwly" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wto.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://bs3e0ow2aame2" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wtp.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://bb4n25rg3tasm" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wtq.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://btdvlsstqtur8" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/dark_w_c.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://bgkttbrooyxdw" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wtr.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://dqsmbnmfqvv6t" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wts.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://doa56et3f01ro" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wtt.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://bbkbetbub1awk" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wtu.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://b14hm0f5ulpxv" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wtv.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://cxaon7bbu7nf5" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wtw.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://wh6j0v6drr64" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wtx.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://op7ws1wpax1v" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wta.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://bxboi34sp000f" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wtb.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://x2n25aoaluon" path="res://assets/scenes/world/tiles/beach_tiles/sand_a.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://5tpjhubhhaw3" path="res://assets/scenes/world/tiles/beach_tiles/sand_b.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://cpnquoxb0uyc1" path="res://assets/scenes/world/tiles/beach_tiles/sand_c.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://874arrtxjcic" path="res://assets/scenes/world/tiles/beach_tiles/sand_d.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://cex2ae3dyrhr3" path="res://assets/scenes/world/tiles/beach_tiles/sand_e.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://br7o7ww7nx5pm" path="res://assets/scenes/world/tiles/beach_tiles/shore_a.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://mm6uuvppddaj" path="res://assets/scenes/world/tiles/beach_tiles/shore_aa.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://5876dd02r6tm" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wtc.png" id="30"]
+[ext_resource type="Texture2D" uid="uid://c73fkpfsh3vh5" path="res://assets/scenes/world/tiles/beach_tiles/shore_ab.png" id="31"]
+[ext_resource type="Texture2D" uid="uid://ividq7qks85j" path="res://assets/scenes/world/tiles/beach_tiles/shore_ac.png" id="32"]
+[ext_resource type="Texture2D" uid="uid://wew6g16bdjm1" path="res://assets/scenes/world/tiles/beach_tiles/shore_ad.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://bfvs858dq2oxu" path="res://assets/scenes/world/tiles/beach_tiles/shore_ae.png" id="34"]
+[ext_resource type="Texture2D" uid="uid://clobgkrcjtw2g" path="res://assets/scenes/world/tiles/beach_tiles/shore_af.png" id="35"]
+[ext_resource type="Texture2D" uid="uid://d2pi2wwoibmqt" path="res://assets/scenes/world/tiles/beach_tiles/shore_b.png" id="36"]
+[ext_resource type="Texture2D" uid="uid://cpalrliqwea0o" path="res://assets/scenes/world/tiles/beach_tiles/shore_c.png" id="37"]
+[ext_resource type="Texture2D" uid="uid://8e833apu6m62" path="res://assets/scenes/world/tiles/beach_tiles/shore_d.png" id="38"]
+[ext_resource type="Texture2D" uid="uid://bfwnw4y1s7cuh" path="res://assets/scenes/world/tiles/beach_tiles/shore_e.png" id="39"]
+[ext_resource type="Texture2D" uid="uid://dp3ojw8ohky3d" path="res://assets/scenes/world/tiles/beach_tiles/shore_f.png" id="40"]
+[ext_resource type="Texture2D" uid="uid://ca8f07pmw677d" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wtd.png" id="41"]
+[ext_resource type="Texture2D" uid="uid://b8omm0u7qf4dc" path="res://assets/scenes/world/tiles/beach_tiles/shore_g.png" id="42"]
+[ext_resource type="Texture2D" uid="uid://vtss53qvrh8q" path="res://assets/scenes/world/tiles/beach_tiles/shore_h.png" id="43"]
+[ext_resource type="Texture2D" uid="uid://deuiu64yl0hr5" path="res://assets/scenes/world/tiles/beach_tiles/shore_i.png" id="44"]
+[ext_resource type="Texture2D" uid="uid://ca0xr7ve6yubu" path="res://assets/scenes/world/tiles/beach_tiles/shore_j.png" id="45"]
+[ext_resource type="Texture2D" uid="uid://cqx11lewgwomv" path="res://assets/scenes/world/tiles/beach_tiles/shore_k.png" id="46"]
+[ext_resource type="Texture2D" uid="uid://b3l1x5f6456wn" path="res://assets/scenes/world/tiles/beach_tiles/shore_l.png" id="47"]
+[ext_resource type="Texture2D" uid="uid://cxnsor7dfpmp6" path="res://assets/scenes/world/tiles/beach_tiles/shore_m.png" id="48"]
+[ext_resource type="Texture2D" uid="uid://2gykfm81vv7" path="res://assets/scenes/world/tiles/beach_tiles/shore_n.png" id="49"]
+[ext_resource type="Texture2D" uid="uid://kjrjoheb3egd" path="res://assets/scenes/world/tiles/beach_tiles/shore_o.png" id="50"]
+[ext_resource type="Texture2D" uid="uid://cmci6pytlcnwx" path="res://assets/scenes/world/tiles/beach_tiles/shore_p.png" id="51"]
+[ext_resource type="Texture2D" uid="uid://b4r4ykewo2h1t" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wte.png" id="52"]
+[ext_resource type="Texture2D" uid="uid://cmv8xcur2hte2" path="res://assets/scenes/world/tiles/beach_tiles/shore_q.png" id="53"]
+[ext_resource type="Texture2D" uid="uid://bp3tj6v87nvwn" path="res://assets/scenes/world/tiles/beach_tiles/shore_r.png" id="54"]
+[ext_resource type="Texture2D" uid="uid://bb64x4bw5i8om" path="res://assets/scenes/world/tiles/beach_tiles/shore_s.png" id="55"]
+[ext_resource type="Texture2D" uid="uid://bgchksar1wcur" path="res://assets/scenes/world/tiles/beach_tiles/shore_t.png" id="56"]
+[ext_resource type="Texture2D" uid="uid://d0kn7tq113cad" path="res://assets/scenes/world/tiles/beach_tiles/shore_u.png" id="57"]
+[ext_resource type="Texture2D" uid="uid://jup3px1qbr8q" path="res://assets/scenes/world/tiles/beach_tiles/shore_v.png" id="58"]
+[ext_resource type="Texture2D" uid="uid://deyd8g25lvbj3" path="res://assets/scenes/world/tiles/beach_tiles/shore_w.png" id="59"]
+[ext_resource type="Texture2D" uid="uid://dokyengnkrprt" path="res://assets/scenes/world/tiles/beach_tiles/shore_x.png" id="60"]
+[ext_resource type="Texture2D" uid="uid://bw3ofpqb8doqy" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wtf.png" id="61"]
+[ext_resource type="Texture2D" uid="uid://bhof6c5kvkjbe" path="res://assets/scenes/world/tiles/beach_tiles/shore_y.png" id="62"]
+[ext_resource type="Texture2D" uid="uid://rjrhuxovlg04" path="res://assets/scenes/world/tiles/beach_tiles/shore_z.png" id="63"]
+[ext_resource type="Texture2D" uid="uid://cgxybq2wkhsak" path="res://assets/scenes/world/tiles/beach_tiles/water_1.png" id="64"]
+[ext_resource type="Texture2D" uid="uid://c5jnq4op6gwlm" path="res://assets/scenes/world/tiles/beach_tiles/water_2.png" id="65"]
+[ext_resource type="Texture2D" uid="uid://b23aq2lqqypoa" path="res://assets/scenes/world/tiles/beach_tiles/water_3.png" id="66"]
+[ext_resource type="Texture2D" uid="uid://cwjxnk1iclu1b" path="res://assets/scenes/world/tiles/beach_tiles/water_transition/wtg.png" id="67"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hitv5"]
+texture = ExtResource("1")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ghqi4"]
+texture = ExtResource("2")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8fcnd"]
+texture = ExtResource("3")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nev1t"]
+texture = ExtResource("4")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_l6ama"]
+texture = ExtResource("5")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dcgvf"]
+texture = ExtResource("6")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hj34l"]
+texture = ExtResource("7")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_21t0d"]
+texture = ExtResource("8")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rixyd"]
+texture = ExtResource("9")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_eln0n"]
+texture = ExtResource("10")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_g1o7c"]
+texture = ExtResource("11")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mnnyq"]
+texture = ExtResource("12")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dseom"]
+texture = ExtResource("13")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1ap1v"]
+texture = ExtResource("14")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6nrwd"]
+texture = ExtResource("15")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bl026"]
+texture = ExtResource("16")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_a2s26"]
+texture = ExtResource("17")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_j1j6b"]
+texture = ExtResource("18")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_f8vy1"]
+texture = ExtResource("19")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ux6g3"]
+texture = ExtResource("20")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xvex3"]
+texture = ExtResource("21")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2gb3w"]
+texture = ExtResource("22")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cfwto"]
+texture = ExtResource("23")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ump8q"]
+texture = ExtResource("24")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xuwlf"]
+texture = ExtResource("25")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lkxlq"]
+texture = ExtResource("26")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nyhk7"]
+texture = ExtResource("27")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ruo37"]
+texture = ExtResource("28")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t15ql"]
+texture = ExtResource("29")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_n07ly"]
+texture = ExtResource("30")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_honut"]
+texture = ExtResource("31")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t0g7s"]
+texture = ExtResource("32")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ypv8m"]
+texture = ExtResource("33")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_htbaw"]
+texture = ExtResource("34")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tppxm"]
+texture = ExtResource("35")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_x2n1m"]
+texture = ExtResource("36")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_k1tu4"]
+texture = ExtResource("37")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xr0xh"]
+texture = ExtResource("38")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_37j5r"]
+texture = ExtResource("39")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_k8ijv"]
+texture = ExtResource("40")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vk3nt"]
+texture = ExtResource("41")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0hdu1"]
+texture = ExtResource("42")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wx3mj"]
+texture = ExtResource("43")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_00i7g"]
+texture = ExtResource("44")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kttg2"]
+texture = ExtResource("45")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_80q5g"]
+texture = ExtResource("46")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vnxeb"]
+texture = ExtResource("47")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_e4yq7"]
+texture = ExtResource("48")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6056w"]
+texture = ExtResource("49")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_u0clw"]
+texture = ExtResource("50")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yldte"]
+texture = ExtResource("51")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sy5ux"]
+texture = ExtResource("52")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gr5h1"]
+texture = ExtResource("53")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jfr5v"]
+texture = ExtResource("54")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_etp0j"]
+texture = ExtResource("55")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_71mlp"]
+texture = ExtResource("56")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wpuvg"]
+texture = ExtResource("57")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vp18x"]
+texture = ExtResource("58")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_n16av"]
+texture = ExtResource("59")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6obhv"]
+texture = ExtResource("60")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rkse6"]
+texture = ExtResource("61")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rdg6e"]
+texture = ExtResource("62")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hra8q"]
+texture = ExtResource("63")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mv61n"]
+texture = ExtResource("64")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5c5iq"]
+texture = ExtResource("65")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_n4uif"]
+texture = ExtResource("66")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cvdm5"]
+texture = ExtResource("67")
+texture_region_size = Vector2i(302, 150)
+0:0/0 = 0
+0:0/0/script = null
+
+[resource]
+tile_shape = 1
+tile_size = Vector2i(302, 150)
+sources/43 = SubResource("TileSetAtlasSource_cfwto")
+sources/44 = SubResource("TileSetAtlasSource_ump8q")
+sources/45 = SubResource("TileSetAtlasSource_xuwlf")
+sources/46 = SubResource("TileSetAtlasSource_lkxlq")
+sources/47 = SubResource("TileSetAtlasSource_nyhk7")
+sources/48 = SubResource("TileSetAtlasSource_ruo37")
+sources/49 = SubResource("TileSetAtlasSource_t15ql")
+sources/50 = SubResource("TileSetAtlasSource_honut")
+sources/51 = SubResource("TileSetAtlasSource_t0g7s")
+sources/52 = SubResource("TileSetAtlasSource_ypv8m")
+sources/53 = SubResource("TileSetAtlasSource_htbaw")
+sources/54 = SubResource("TileSetAtlasSource_tppxm")
+sources/55 = SubResource("TileSetAtlasSource_x2n1m")
+sources/56 = SubResource("TileSetAtlasSource_k1tu4")
+sources/57 = SubResource("TileSetAtlasSource_xr0xh")
+sources/58 = SubResource("TileSetAtlasSource_37j5r")
+sources/59 = SubResource("TileSetAtlasSource_k8ijv")
+sources/60 = SubResource("TileSetAtlasSource_0hdu1")
+sources/61 = SubResource("TileSetAtlasSource_wx3mj")
+sources/62 = SubResource("TileSetAtlasSource_00i7g")
+sources/63 = SubResource("TileSetAtlasSource_kttg2")
+sources/64 = SubResource("TileSetAtlasSource_80q5g")
+sources/65 = SubResource("TileSetAtlasSource_vnxeb")
+sources/66 = SubResource("TileSetAtlasSource_e4yq7")
+sources/67 = SubResource("TileSetAtlasSource_6056w")
+sources/68 = SubResource("TileSetAtlasSource_u0clw")
+sources/69 = SubResource("TileSetAtlasSource_yldte")
+sources/70 = SubResource("TileSetAtlasSource_gr5h1")
+sources/71 = SubResource("TileSetAtlasSource_jfr5v")
+sources/73 = SubResource("TileSetAtlasSource_etp0j")
+sources/74 = SubResource("TileSetAtlasSource_71mlp")
+sources/75 = SubResource("TileSetAtlasSource_wpuvg")
+sources/77 = SubResource("TileSetAtlasSource_vp18x")
+sources/78 = SubResource("TileSetAtlasSource_n16av")
+sources/79 = SubResource("TileSetAtlasSource_6obhv")
+sources/80 = SubResource("TileSetAtlasSource_rdg6e")
+sources/81 = SubResource("TileSetAtlasSource_hra8q")
+sources/82 = SubResource("TileSetAtlasSource_mv61n")
+sources/83 = SubResource("TileSetAtlasSource_5c5iq")
+sources/84 = SubResource("TileSetAtlasSource_n4uif")
+sources/0 = SubResource("TileSetAtlasSource_hitv5")
+sources/1 = SubResource("TileSetAtlasSource_ghqi4")
+sources/2 = SubResource("TileSetAtlasSource_dseom")
+sources/3 = SubResource("TileSetAtlasSource_xvex3")
+sources/4 = SubResource("TileSetAtlasSource_2gb3w")
+sources/5 = SubResource("TileSetAtlasSource_n07ly")
+sources/6 = SubResource("TileSetAtlasSource_vk3nt")
+sources/7 = SubResource("TileSetAtlasSource_sy5ux")
+sources/8 = SubResource("TileSetAtlasSource_rkse6")
+sources/9 = SubResource("TileSetAtlasSource_cvdm5")
+sources/10 = SubResource("TileSetAtlasSource_8fcnd")
+sources/11 = SubResource("TileSetAtlasSource_nev1t")
+sources/12 = SubResource("TileSetAtlasSource_l6ama")
+sources/13 = SubResource("TileSetAtlasSource_dcgvf")
+sources/14 = SubResource("TileSetAtlasSource_hj34l")
+sources/15 = SubResource("TileSetAtlasSource_21t0d")
+sources/16 = SubResource("TileSetAtlasSource_rixyd")
+sources/17 = SubResource("TileSetAtlasSource_eln0n")
+sources/18 = SubResource("TileSetAtlasSource_g1o7c")
+sources/19 = SubResource("TileSetAtlasSource_mnnyq")
+sources/20 = SubResource("TileSetAtlasSource_1ap1v")
+sources/21 = SubResource("TileSetAtlasSource_6nrwd")
+sources/22 = SubResource("TileSetAtlasSource_bl026")
+sources/23 = SubResource("TileSetAtlasSource_a2s26")
+sources/24 = SubResource("TileSetAtlasSource_j1j6b")
+sources/25 = SubResource("TileSetAtlasSource_f8vy1")
+sources/26 = SubResource("TileSetAtlasSource_ux6g3")

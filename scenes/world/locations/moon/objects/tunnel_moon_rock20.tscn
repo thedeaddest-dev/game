@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://nm8njvnj1oup"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://byal4hrvx2e2w" path="res://assets/scenes/world/locations/moon/objects/tunnel_moon_rock20.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(2, -22)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-56, -70, 36, -63, 66, 14, -62, 16)

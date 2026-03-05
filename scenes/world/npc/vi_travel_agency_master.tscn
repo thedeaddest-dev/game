@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://bnkmd4cvb1cbw"]
+
+[ext_resource type="PackedScene" uid="uid://bx4taj8uus2ov" path="res://scenes/world/base_objects/base_npc.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://crn7mu4v65v4c" path="res://assets/scenes/world/npc/vi_travel_agency_master.png" id="2"]
+
+[node name="base_npc" instance=ExtResource("1")]
+display_text = "Travel Agency Representative"
+npc_dialogue_name = "VI Travel Agency Representative"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(0, -60)
+texture = ExtResource("2")
+
+[node name="polygon" parent="." index="1"]
+offset_left = -28.0
+offset_top = -130.0
+offset_right = 23.0
+offset_bottom = 5.0
+
+[node name="target" parent="." index="2"]
+position = Vector2(-77, 74)

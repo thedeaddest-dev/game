@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://0vaq0qol0p60"]
+
+[ext_resource type="PackedScene" uid="uid://ctbhi48oij744" path="res://scenes/world/base_objects/base_object_not_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://de2om6n4fxp06" path="res://assets/scenes/world/locations/common/interiors/agency_shop_wall_counter_book.png" id="2"]
+
+[node name="object" instance=ExtResource("1")]
+
+[node name="sprite" parent="." index="0"]
+position = Vector2(2, -17)
+texture = ExtResource("2")

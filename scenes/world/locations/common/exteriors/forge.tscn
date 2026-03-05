@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://b60mtyl6uyuhe"]
+
+[ext_resource type="PackedScene" uid="uid://bfuxbu0p3cju1" path="res://scenes/world/base_objects/base_text_display_object.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://cdu733a0s6bav" path="res://assets/scenes/world/locations/common/exteriors/forge.png" id="2"]
+
+[node name="BaseTextDisplayObject" instance=ExtResource("1")]
+display_text = "Forge"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-2, 2)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-83, -2, -2, 44, 78, -3, 76, -14, -2, -54, -80, -16)

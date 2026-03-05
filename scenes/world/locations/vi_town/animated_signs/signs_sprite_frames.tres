@@ -1,0 +1,113 @@
+[gd_resource type="SpriteFrames" load_steps=17 format=3 uid="uid://b7fb5d0bw81lo"]
+
+[ext_resource type="Texture2D" uid="uid://b717y2pofth88" path="res://assets/scenes/world/locations/vi_town/not_searchable/battle_sign_animation.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://b0aufkmw86qcj" path="res://assets/scenes/world/locations/vi_town/not_searchable/collector_sign_animation.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bk6yosut8uym" path="res://assets/scenes/world/locations/vi_town/not_searchable/platinum_sign_animation.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://d0efgfmaqjn48" path="res://assets/scenes/world/locations/vi_town/not_searchable/travel_agency_sign.png" id="4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yp2ng"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 168, 173)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6v2t6"]
+atlas = ExtResource("1")
+region = Rect2(0, 173, 168, 173)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_74pyu"]
+atlas = ExtResource("1")
+region = Rect2(0, 346, 168, 173)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_84qk5"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 121, 179)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qi7nr"]
+atlas = ExtResource("2")
+region = Rect2(0, 179, 121, 179)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_415f1"]
+atlas = ExtResource("2")
+region = Rect2(0, 358, 121, 179)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_52qij"]
+atlas = ExtResource("3")
+region = Rect2(0, 0, 173, 181)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1adld"]
+atlas = ExtResource("3")
+region = Rect2(0, 181, 173, 181)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i8kma"]
+atlas = ExtResource("3")
+region = Rect2(0, 362, 173, 181)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_joic5"]
+atlas = ExtResource("4")
+region = Rect2(0, 0, 113, 176)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ld13u"]
+atlas = ExtResource("4")
+region = Rect2(0, 176, 113, 176)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t0hyj"]
+atlas = ExtResource("4")
+region = Rect2(0, 352, 113, 176)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yp2ng")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6v2t6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_74pyu")
+}],
+"loop": true,
+"name": &"battle_sign_animation",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_84qk5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qi7nr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_415f1")
+}],
+"loop": true,
+"name": &"collector_sign_animation",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_52qij")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1adld")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i8kma")
+}],
+"loop": true,
+"name": &"platinum_sign_animation",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_joic5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ld13u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t0hyj")
+}],
+"loop": true,
+"name": &"travel_agency_sign",
+"speed": 7.0
+}]

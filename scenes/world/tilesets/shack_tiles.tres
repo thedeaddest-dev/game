@@ -1,0 +1,46 @@
+[gd_resource type="TileSet" load_steps=11 format=3 uid="uid://bj8vmd06aovyi"]
+
+[ext_resource type="Texture2D" uid="uid://va5evyrgudag" path="res://assets/scenes/world/tiles/shack_tiles/woodfloor1.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://cri1ujubfdke3" path="res://assets/scenes/world/tiles/shack_tiles/woodfloor2.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://ct63rdijyrapd" path="res://assets/scenes/world/tiles/shack_tiles/woodfloor3.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://63f2645j31j2" path="res://assets/scenes/world/tiles/shack_tiles/woodfloor4.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://ds2quvgl8ajxw" path="res://assets/scenes/world/tiles/shack_tiles/woodfloor_edge.png" id="5"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7we4o"]
+texture = ExtResource("1")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_duesg"]
+texture = ExtResource("2")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_esawt"]
+texture = ExtResource("3")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4h76l"]
+texture = ExtResource("4")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_eio6a"]
+texture = ExtResource("5")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[resource]
+tile_shape = 1
+tile_size = Vector2i(303, 151)
+sources/0 = SubResource("TileSetAtlasSource_7we4o")
+sources/1 = SubResource("TileSetAtlasSource_duesg")
+sources/2 = SubResource("TileSetAtlasSource_esawt")
+sources/3 = SubResource("TileSetAtlasSource_4h76l")
+sources/4 = SubResource("TileSetAtlasSource_eio6a")

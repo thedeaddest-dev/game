@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://c7wrra2bt7n04"]
+
+[ext_resource type="Texture2D" uid="uid://b1c1q6qg8ie01" path="res://assets/scenes/world/locations/common/interiors/vi_church_altar.png" id="1"]
+
+[node name="not_searchable" type="Sprite2D"]
+texture = ExtResource("1")
+offset = Vector2(0, -20)

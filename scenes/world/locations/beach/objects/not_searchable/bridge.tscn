@@ -1,0 +1,45 @@
+[gd_scene load_steps=7 format=3 uid="uid://d3aq2bpmg7dpo"]
+
+[ext_resource type="PackedScene" uid="uid://ctbhi48oij744" path="res://scenes/world/base_objects/base_object_not_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://cy2rfr7irdsce" path="res://assets/scenes/world/locations/beach/not_searchable/beach-bridge.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://7p236t85pwpu" path="res://scenes/world/locations/common/tile_scenes/bridge/dock_rail_small.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://6u0r2y1egh6f" path="res://scenes/world/locations/common/tile_scenes/bridge/dock_rail_rope_small3.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://du77qvuhdpy6j" path="res://scenes/world/locations/common/tile_scenes/bridge/dock_rail_rope_small2.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://caryfkvqn8ows" path="res://scenes/world/locations/common/tile_scenes/bridge/dock_rail_rope_small4.tscn" id="6"]
+
+[node name="object" instance=ExtResource("1")]
+y_sort_enabled = true
+
+[node name="sprite" parent="." index="0"]
+z_index = -1
+texture = ExtResource("2")
+
+[node name="object5" parent="." index="1" instance=ExtResource("3")]
+position = Vector2(82, -83)
+
+[node name="object6" parent="." index="2" instance=ExtResource("4")]
+position = Vector2(41, -75)
+
+[node name="object4" parent="." index="3" instance=ExtResource("5")]
+position = Vector2(-136, 18)
+
+[node name="object7" parent="." index="4" instance=ExtResource("4")]
+position = Vector2(-81, -14)
+
+[node name="object8" parent="." index="5" instance=ExtResource("4")]
+position = Vector2(-20, -45)
+
+[node name="object11" parent="." index="6" instance=ExtResource("3")]
+position = Vector2(162, -37)
+
+[node name="object10" parent="." index="7" instance=ExtResource("4")]
+position = Vector2(122, -35)
+
+[node name="object3" parent="." index="8" instance=ExtResource("6")]
+position = Vector2(69, -8)
+
+[node name="object2" parent="." index="9" instance=ExtResource("5")]
+position = Vector2(11, 26)
+
+[node name="object" parent="." index="10" instance=ExtResource("5")]
+position = Vector2(-42, 65)

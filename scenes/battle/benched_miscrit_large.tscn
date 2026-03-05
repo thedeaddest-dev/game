@@ -1,0 +1,118 @@
+[gd_scene load_steps=9 format=3 uid="uid://tkridjctieop"]
+
+[ext_resource type="Texture2D" uid="uid://bchpi806a4ak3" path="res://assets/scenes/battle/v2/BenchedLarge.png" id="1"]
+[ext_resource type="Script" uid="uid://ddd214fn0qjeu" path="res://scenes/battle/benched_miscrit_large.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://ciq7twak5khiq" path="res://assets/scenes/battle/v2/BenchedAvatarBG.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://s1sgdv7vf3q7" path="res://scenes/battle/benched_miscrit_avatar.tscn" id="4"]
+[ext_resource type="Script" uid="uid://baffx0iqnp4pl" path="res://singletons/autosizer.gd" id="5"]
+[ext_resource type="Texture2D" uid="uid://dak2jid4j66ec" path="res://assets/scenes/battle/v2/LevelContainerPlayer.png" id="6"]
+[ext_resource type="PackedScene" uid="uid://5588eu1nfyyo" path="res://scenes/common_ui/hp_bar_v2.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://dp6ofb71s0suu" path="res://scenes/common_ui/xp_bar_v2.tscn" id="8"]
+
+[node name="BenchedMiscritLarge" type="NinePatchRect"]
+custom_minimum_size = Vector2(208, 63)
+offset_right = 208.0
+offset_bottom = 62.0
+mouse_filter = 1
+texture = ExtResource("1")
+script = ExtResource("2")
+
+[node name="bg" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(52, 52)
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 5.0
+offset_top = -26.5
+offset_right = 58.0
+offset_bottom = 26.5
+grow_vertical = 2
+texture = ExtResource("3")
+expand_mode = 1
+
+[node name="avatar" parent="bg" instance=ExtResource("4")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -24.5
+offset_top = -24.5
+offset_right = 20.5
+offset_bottom = 20.5
+grow_horizontal = 2
+grow_vertical = 2
+large = true
+
+[node name="name" type="Label" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(113, 14)
+layout_mode = 0
+offset_left = 59.0
+offset_top = 6.0
+offset_right = 186.0
+offset_bottom = 20.0
+theme_override_colors/font_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 11
+text = "Blighted Cubsprout"
+vertical_alignment = 1
+text_overrun_behavior = 3
+script = ExtResource("5")
+max_font_size = 11
+max_width = 125
+max_height = 14
+max_lines = 1
+curr_alignment = 0
+metadata/_custom_type_script = ExtResource("5")
+
+[node name="levelbg" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 188.0
+offset_right = 207.0
+offset_bottom = 19.0
+texture = ExtResource("6")
+stretch_mode = 2
+
+[node name="level" type="Label" parent="levelbg"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -6.5
+offset_top = -5.5
+offset_right = 8.5
+offset_bottom = 7.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 10
+text = "35"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="hp_bar" parent="." instance=ExtResource("7")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 68.0
+offset_top = 21.0
+offset_right = 188.0
+offset_bottom = 37.0
+
+[node name="xp_bar" parent="." instance=ExtResource("8")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 68.0
+offset_top = 41.0
+offset_right = 176.0
+offset_bottom = 51.0
+
+[connection signal="gui_input" from="." to="." method="_on_gui_input"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

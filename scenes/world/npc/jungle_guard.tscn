@@ -1,0 +1,26 @@
+[gd_scene load_steps=3 format=3 uid="uid://du3umxl3minhk"]
+
+[ext_resource type="PackedScene" uid="uid://br1bub8haf53n" path="res://scenes/world/base_objects/base_guard.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://dom1scmnnggp6" path="res://assets/scenes/world/npc/guard_jungle.png" id="2"]
+
+[node name="base_guard" instance=ExtResource("1")]
+display_text = "Jungle Guard"
+npc_dialogue_name = "Jungle Guard"
+requirement = "wind_elementum"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(7, -77)
+texture = ExtResource("2")
+
+[node name="polygon" parent="." index="1"]
+offset_left = -30.0
+offset_top = -142.0
+offset_right = 41.0
+offset_bottom = 11.0
+
+[node name="target" parent="." index="2"]
+position = Vector2(23, 23)
+
+[node name="player_detector" parent="." index="3"]
+position = Vector2(9, -2)
+polygon = PackedVector2Array(31, -3, 121, 64, 145, 52, 50, -15)

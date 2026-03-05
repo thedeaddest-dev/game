@@ -1,0 +1,26 @@
+[gd_scene load_steps=5 format=3 uid="uid://co6xrlb3a5foj"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://coweax0loaglu" path="res://assets/scenes/world/locations/moon/objects/asteroid_shadow.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bp2j1mi45jy70" path="res://assets/scenes/world/locations/moon/objects/tunnel_asteroid7.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://dplo8jl4yeiqi" path="res://scenes/world/base_objects/decorators/up_down_decorator.tscn" id="4"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="shadow" type="Sprite2D" parent="." index="0"]
+z_index = -2
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("2")
+
+[node name="Sprite2D" parent="." index="1"]
+position = Vector2(7, -40)
+texture = ExtResource("3")
+
+[node name="CollisionPolygon2D" parent="." index="2"]
+polygon = PackedVector2Array(-38, -103, -61, 5, 33, 19, 71, -73)
+
+[node name="UpDownDecorator" parent="." index="4" instance=ExtResource("4")]
+start_y_offset = 210.0
+max_up = 140.0
+time = 9.0
+random = false

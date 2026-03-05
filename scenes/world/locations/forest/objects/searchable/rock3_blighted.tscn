@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://durd3pume8xo2"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://c63idgxgwqw1q" path="res://assets/scenes/world/locations/forest/objects/rock3_blighted.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(1, -29)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-39, -7, -25, -39, 0, -69, 25, -29, 43, -7, 25, 9, -21, 11)

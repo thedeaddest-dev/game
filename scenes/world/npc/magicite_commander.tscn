@@ -1,0 +1,25 @@
+[gd_scene load_steps=3 format=3 uid="uid://cwn01omdp8xpp"]
+
+[ext_resource type="PackedScene" uid="uid://c3lbf0sorwb4s" path="res://scenes/world/base_objects/base_magicite_npc.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://b6d362ux7t7we" path="res://assets/scenes/world/npc/magicite_commander.png" id="2"]
+
+[node name="magicite_commander" instance=ExtResource("1")]
+display_text = "Magicite Commander"
+npc_dialogue_name = "Magicite Commander"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(0, -47)
+texture = ExtResource("2")
+
+[node name="player_detector" parent="." index="1"]
+position = Vector2(51, -51)
+polygon = PackedVector2Array(-148, 62, 55, 139, 61, 123, -141, 48)
+
+[node name="polygon" parent="." index="2"]
+offset_left = -36.0
+offset_top = -111.0
+offset_right = 42.0
+offset_bottom = 18.0
+
+[node name="target" parent="." index="3"]
+position = Vector2(-70, 65)

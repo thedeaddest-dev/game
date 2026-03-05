@@ -1,0 +1,494 @@
+[gd_scene load_steps=12 format=3 uid="uid://d0axmmimjhq0e"]
+
+[ext_resource type="Script" uid="uid://b311ahdddmjvr" path="res://scenes/global_boss/global_boss_prizes.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cdylr4psgy508" path="res://assets/scenes/common/BasePanel.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bai208qajkl1c" path="res://assets/scenes/common/Heading.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://kfjkjxa318bo" path="res://assets/scenes/tournament/OuterHighlightContainer.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://d2n6q1hb0o7sd" path="res://assets/scenes/tournament/InnerHighlightContainer.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://d2nyr6rkh2iym" path="res://assets/scenes/tournament/large_plats.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://b55n8q7nkyqhs" path="res://assets/scenes/common/goldreward.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://bs4exjcm5d0cg" path="res://assets/scenes/tournament/PrizeItemInner.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://b8eb1q00iwq62" path="res://assets/scenes/tournament/PrizeItemInner2.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://c532mmluxjiw" path="res://assets/scenes/tournament/small_plats.png" id="10"]
+[ext_resource type="PackedScene" uid="uid://drhjoj51kpeqe" path="res://scenes/common_ui/buttons/close_button.tscn" id="11"]
+
+[node name="WeeklyPrizes" type="Control"]
+custom_minimum_size = Vector2(300, 500)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="bg" type="ColorRect" parent="."]
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.333333)
+
+[node name="popup" type="NinePatchRect" parent="bg"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 360)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -150.0
+offset_top = -180.0
+offset_right = 150.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="heading" type="NinePatchRect" parent="bg/popup"]
+layout_mode = 2
+offset_left = 7.0
+offset_top = 8.0
+offset_right = 293.0
+offset_bottom = 40.0
+texture = ExtResource("3")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="text" type="Label" parent="bg/popup/heading"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Weekly Prizes"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="prize_container" type="VBoxContainer" parent="bg/popup/heading"]
+custom_minimum_size = Vector2(286, 405)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 39.0
+offset_bottom = 412.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="1st" type="NinePatchRect" parent="bg/popup/heading/prize_container"]
+custom_minimum_size = Vector2(0, 75)
+layout_mode = 2
+texture = ExtResource("4")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="rank" type="Label" parent="bg/popup/heading/prize_container/1st"]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 4.0
+offset_right = 42.0
+offset_bottom = 72.0
+theme_override_colors/font_color = Color(0.25098, 0.0745098, 0.00784314, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 18
+text = "1st"
+vertical_alignment = 1
+
+[node name="prizes" type="HBoxContainer" parent="bg/popup/heading/prize_container/1st"]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 6.0
+offset_right = 281.0
+offset_bottom = 72.0
+alignment = 1
+
+[node name="NinePatchRect" type="NinePatchRect" parent="bg/popup/heading/prize_container/1st/prizes"]
+custom_minimum_size = Vector2(90, 0)
+layout_mode = 2
+texture = ExtResource("5")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="TextureRect" type="TextureRect" parent="bg/popup/heading/prize_container/1st/prizes/NinePatchRect"]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 9.0
+offset_right = 68.0
+offset_bottom = 48.0
+texture = ExtResource("6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="bg/popup/heading/prize_container/1st/prizes/NinePatchRect"]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 45.0
+offset_right = 76.0
+offset_bottom = 65.0
+theme_override_colors/font_color = Color(0.25098, 0.0745098, 0.00784314, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 12
+text = "x200"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NinePatchRect2" type="NinePatchRect" parent="bg/popup/heading/prize_container/1st/prizes"]
+custom_minimum_size = Vector2(90, 0)
+layout_mode = 2
+texture = ExtResource("5")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="TextureRect2" type="TextureRect" parent="bg/popup/heading/prize_container/1st/prizes/NinePatchRect2"]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 12.0
+offset_right = 71.0
+offset_bottom = 41.0
+texture = ExtResource("7")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label2" type="Label" parent="bg/popup/heading/prize_container/1st/prizes/NinePatchRect2"]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 44.0
+offset_right = 74.0
+offset_bottom = 64.0
+theme_override_colors/font_color = Color(0.25098, 0.0745098, 0.00784314, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 12
+text = "x50000"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="2nd" type="NinePatchRect" parent="bg/popup/heading/prize_container"]
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+texture = ExtResource("8")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="rank" type="Label" parent="bg/popup/heading/prize_container/2nd"]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 4.0
+offset_right = 44.0
+offset_bottom = 62.0
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 14
+text = "2nd - 10th"
+vertical_alignment = 1
+
+[node name="NinePatchRect" type="NinePatchRect" parent="bg/popup/heading/prize_container/2nd"]
+custom_minimum_size = Vector2(190, 64)
+layout_mode = 2
+offset_left = 94.0
+offset_right = 284.0
+offset_bottom = 64.0
+texture = ExtResource("9")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="TextureRect" type="TextureRect" parent="bg/popup/heading/prize_container/2nd/NinePatchRect"]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 9.0
+offset_right = 68.0
+offset_bottom = 48.0
+texture = ExtResource("6")
+expand_mode = 1
+
+[node name="TextureRect2" type="TextureRect" parent="bg/popup/heading/prize_container/2nd/NinePatchRect"]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 13.0
+offset_right = 171.0
+offset_bottom = 42.0
+texture = ExtResource("7")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="bg/popup/heading/prize_container/2nd/NinePatchRect"]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 45.0
+offset_right = 76.0
+offset_bottom = 65.0
+theme_override_colors/font_color = Color(0.709804, 0.788235, 0.894118, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 12
+text = "x150"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="bg/popup/heading/prize_container/2nd/NinePatchRect"]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 45.0
+offset_right = 174.0
+offset_bottom = 65.0
+theme_override_colors/font_color = Color(0.709804, 0.788235, 0.894118, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 12
+text = "x50000"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="3-4" type="NinePatchRect" parent="bg/popup/heading/prize_container"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+texture = ExtResource("8")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="rank" type="Label" parent="bg/popup/heading/prize_container/3-4"]
+layout_mode = 0
+offset_left = 5.0
+offset_right = 44.0
+offset_bottom = 48.0
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 14
+text = "11th - 25th"
+vertical_alignment = 1
+
+[node name="NinePatchRect" type="NinePatchRect" parent="bg/popup/heading/prize_container/3-4"]
+custom_minimum_size = Vector2(190, 48)
+layout_mode = 0
+offset_left = 94.0
+offset_right = 284.0
+offset_bottom = 48.0
+texture = ExtResource("9")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="TextureRect" type="TextureRect" parent="bg/popup/heading/prize_container/3-4/NinePatchRect"]
+layout_mode = 0
+offset_left = 30.0
+offset_right = 74.0
+offset_bottom = 35.0
+texture = ExtResource("10")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect2" type="TextureRect" parent="bg/popup/heading/prize_container/3-4/NinePatchRect"]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 9.0
+offset_right = 171.0
+offset_bottom = 29.0
+texture = ExtResource("7")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="bg/popup/heading/prize_container/3-4/NinePatchRect"]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 29.0
+offset_right = 74.0
+offset_bottom = 49.0
+theme_override_colors/font_color = Color(0.709804, 0.788235, 0.894118, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 12
+text = "x125"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="bg/popup/heading/prize_container/3-4/NinePatchRect"]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 29.0
+offset_right = 174.0
+offset_bottom = 49.0
+theme_override_colors/font_color = Color(0.709804, 0.788235, 0.894118, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 12
+text = "x50000"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="5-8" type="NinePatchRect" parent="bg/popup/heading/prize_container"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+texture = ExtResource("8")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="rank" type="Label" parent="bg/popup/heading/prize_container/5-8"]
+layout_mode = 0
+offset_left = 5.0
+offset_right = 44.0
+offset_bottom = 48.0
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 13
+text = "26th - 50th"
+vertical_alignment = 1
+
+[node name="NinePatchRect" type="NinePatchRect" parent="bg/popup/heading/prize_container/5-8"]
+custom_minimum_size = Vector2(190, 48)
+layout_mode = 0
+offset_left = 94.0
+offset_right = 284.0
+offset_bottom = 48.0
+texture = ExtResource("9")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="TextureRect" type="TextureRect" parent="bg/popup/heading/prize_container/5-8/NinePatchRect"]
+layout_mode = 0
+offset_left = 30.0
+offset_right = 74.0
+offset_bottom = 35.0
+texture = ExtResource("10")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect2" type="TextureRect" parent="bg/popup/heading/prize_container/5-8/NinePatchRect"]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 9.0
+offset_right = 171.0
+offset_bottom = 29.0
+texture = ExtResource("7")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="bg/popup/heading/prize_container/5-8/NinePatchRect"]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 29.0
+offset_right = 74.0
+offset_bottom = 49.0
+theme_override_colors/font_color = Color(0.709804, 0.788235, 0.894118, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 12
+text = "x100"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="bg/popup/heading/prize_container/5-8/NinePatchRect"]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 29.0
+offset_right = 174.0
+offset_bottom = 49.0
+theme_override_colors/font_color = Color(0.709804, 0.788235, 0.894118, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 12
+text = "x50000"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="8-16" type="NinePatchRect" parent="bg/popup/heading/prize_container"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+texture = ExtResource("8")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="rank" type="Label" parent="bg/popup/heading/prize_container/8-16"]
+layout_mode = 0
+offset_left = 5.0
+offset_right = 44.0
+offset_bottom = 48.0
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 13
+text = "51st - 100th"
+vertical_alignment = 1
+
+[node name="NinePatchRect" type="NinePatchRect" parent="bg/popup/heading/prize_container/8-16"]
+custom_minimum_size = Vector2(190, 48)
+layout_mode = 0
+offset_left = 94.0
+offset_right = 284.0
+offset_bottom = 48.0
+texture = ExtResource("9")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="TextureRect" type="TextureRect" parent="bg/popup/heading/prize_container/8-16/NinePatchRect"]
+layout_mode = 0
+offset_left = 30.0
+offset_right = 74.0
+offset_bottom = 35.0
+texture = ExtResource("10")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect2" type="TextureRect" parent="bg/popup/heading/prize_container/8-16/NinePatchRect"]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 9.0
+offset_right = 171.0
+offset_bottom = 29.0
+texture = ExtResource("7")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="bg/popup/heading/prize_container/8-16/NinePatchRect"]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 29.0
+offset_right = 74.0
+offset_bottom = 49.0
+theme_override_colors/font_color = Color(0.709804, 0.788235, 0.894118, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 12
+text = "x75"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="bg/popup/heading/prize_container/8-16/NinePatchRect"]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 29.0
+offset_right = 174.0
+offset_bottom = 49.0
+theme_override_colors/font_color = Color(0.709804, 0.788235, 0.894118, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 12
+text = "x25000"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="close" parent="bg/popup" instance=ExtResource("11")]
+layout_mode = 0
+offset_left = 277.0
+offset_top = -12.0
+offset_right = 324.0
+offset_bottom = 39.0
+
+[connection signal="pressed" from="bg/popup/close" to="." method="_on_close_pressed"]

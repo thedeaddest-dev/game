@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://dxabkaafs0uor"]
+
+[ext_resource type="PackedScene" uid="uid://c8ce1xx60e7eh" path="res://scenes/world/base_objects/animated_sprite_randomized.tscn" id="1"]
+[ext_resource type="SpriteFrames" uid="uid://wqk7j1aj0s1k" path="res://scenes/world/locations/vi_town/animated_steam/steam_sprite_frames.tres" id="2"]
+
+[node name="AnimatedSpriteRandomized" instance=ExtResource("1")]
+sprite_frames = ExtResource("2")
+animation = &"steam-4_ani"
+autoplay = "steam-4_ani"
+frame_progress = 0.917158
+offset = Vector2(0, -45)

@@ -1,0 +1,54 @@
+[gd_resource type="Theme" load_steps=10 format=3 uid="uid://b625rigw3n0yq"]
+
+[ext_resource type="Texture2D" uid="uid://b8p1ygup6ocjh" path="res://assets/scenes/common/ScrollbarArrowUpMiscripedia.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://c6tcsbqaq4q4t" path="res://assets/scenes/common/ScrollbarArrowDownMiscripedia.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bmg35gqjjtt8c" path="res://assets/scenes/common/ButtonBGDarkMiscripedia.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://cqn4sceb78c60" path="res://assets/scenes/common/ScrollbarBGMiscripedia.png" id="4"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fp0rl"]
+texture = ExtResource("3")
+texture_margin_left = 6.0
+texture_margin_top = 7.0
+texture_margin_right = 6.0
+texture_margin_bottom = 7.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2wffc"]
+texture = ExtResource("3")
+texture_margin_left = 6.0
+texture_margin_top = 7.0
+texture_margin_right = 6.0
+texture_margin_bottom = 7.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_aofhx"]
+texture = ExtResource("3")
+texture_margin_left = 6.0
+texture_margin_top = 7.0
+texture_margin_right = 6.0
+texture_margin_bottom = 7.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1erhf"]
+texture = ExtResource("4")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dk7nv"]
+texture = ExtResource("3")
+texture_margin_left = 6.0
+texture_margin_top = 7.0
+texture_margin_right = 6.0
+texture_margin_bottom = 7.0
+
+[resource]
+VScrollBar/icons/decrement = ExtResource("1")
+VScrollBar/icons/decrement_highlight = ExtResource("1")
+VScrollBar/icons/decrement_pressed = ExtResource("1")
+VScrollBar/icons/increment = ExtResource("2")
+VScrollBar/icons/increment_highlight = ExtResource("2")
+VScrollBar/icons/increment_pressed = ExtResource("2")
+VScrollBar/styles/grabber = SubResource("StyleBoxTexture_fp0rl")
+VScrollBar/styles/grabber_highlight = SubResource("StyleBoxTexture_2wffc")
+VScrollBar/styles/grabber_pressed = SubResource("StyleBoxTexture_aofhx")
+VScrollBar/styles/scroll = SubResource("StyleBoxTexture_1erhf")
+VScrollBar/styles/scroll_focus = SubResource("StyleBoxTexture_dk7nv")

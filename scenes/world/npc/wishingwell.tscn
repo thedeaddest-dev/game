@@ -1,0 +1,30 @@
+[gd_scene load_steps=5 format=3 uid="uid://dpnbp425cviel"]
+
+[ext_resource type="PackedScene" uid="uid://bx4taj8uus2ov" path="res://scenes/world/base_objects/base_npc.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://csxewf02lh7wy" path="res://assets/scenes/world/locations/village/buildings/wishingwell.png" id="2"]
+[ext_resource type="SpriteFrames" uid="uid://bihofmrvqnysa" path="res://scenes/world/sprite_frames/default_animations.tres" id="3"]
+[ext_resource type="Script" uid="uid://c2yyqur7hb6ke" path="res://scenes/world/npc/wishingwell.gd" id="4"]
+
+[node name="base_npc" instance=ExtResource("1")]
+display_text = "The Wishing Well"
+npc_dialogue_name = "The Wishing Well"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-6, -24)
+texture = ExtResource("2")
+
+[node name="wishingwell" type="AnimatedSprite2D" parent="." index="1"]
+visible = false
+position = Vector2(-8, -44)
+sprite_frames = ExtResource("3")
+animation = &"well_lights"
+autoplay = "well_lights"
+script = ExtResource("4")
+
+[node name="check" type="Timer" parent="wishingwell" index="0"]
+autostart = true
+
+[node name="target" parent="." index="3"]
+position = Vector2(1, 56)
+
+[connection signal="timeout" from="wishingwell/check" to="wishingwell" method="_on_check_timeout"]

@@ -1,0 +1,197 @@
+[gd_scene load_steps=31 format=4 uid="uid://babm6ootwfbbu"]
+
+[ext_resource type="PackedScene" uid="uid://brfhtmdf8spfv" path="res://scenes/world/base_objects/base_location.tscn" id="1"]
+[ext_resource type="TileSet" uid="uid://du4rsn7abinfb" path="res://scenes/world/tilesets/vi/miscrits_shop_floor.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://oqsimxtl7fx0" path="res://assets/scenes/world/locations/common/interiors/walls/vi_shop_wall_right.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://baf0yp3k033v3" path="res://assets/scenes/world/locations/common/interiors/walls/vi_shop_wall_center.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://n27cgpy0mmq8" path="res://assets/scenes/world/locations/common/interiors/paiting_b.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://cgpneneuuxkr5" path="res://assets/scenes/world/locations/common/interiors/walls/vi_shop_wall_left.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://exgkk5mjqk2c" path="res://assets/scenes/world/locations/common/interiors/gift_shop_window.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://bhug3vgaog5wf" path="res://assets/scenes/world/locations/common/interiors/pictures/portrait15.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://cpvvdwn1b3y8k" path="res://assets/scenes/world/locations/common/interiors/window_light_on_floor.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://njl2vahpdd7y" path="res://assets/scenes/world/locations/common/interiors/vi_shop_stair_way.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://coxmnwqyyea1m" path="res://assets/scenes/world/locations/common/interiors/shelf.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://ctplfpon8co5o" path="res://assets/scenes/world/locations/common/interiors/miscrit_cage_redl.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://rhyni8uynk4s" path="res://assets/scenes/world/locations/common/interiors/shoes_black.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://bw5madb2s4spi" path="res://assets/scenes/world/locations/common/interiors/boots.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://7a204nqp4gm5" path="res://assets/scenes/world/locations/common/interiors/gift_shop_rug.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://b8n8ecs40jwm0" path="res://assets/scenes/world/locations/common/interiors/vi_shop_vi_shop_counter_top.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://ivsq1vu3gck3" path="res://assets/scenes/world/locations/common/interiors/gift_boxes.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://beputnj2inrmh" path="res://assets/scenes/world/locations/common/interiors/wing_b.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://j6ylt2xktgp7" path="res://assets/scenes/world/locations/common/interiors/wing_a.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://5t42ar50vtwe" path="res://assets/scenes/world/locations/common/interiors/miscrit_cage_teal.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://c7v6r6scgb1ad" path="res://assets/scenes/world/locations/common/interiors/cloth_rack_b.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://catkklrtdi8xd" path="res://assets/scenes/world/locations/common/interiors/cloth_rack_a.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://ddoajqkiukcyy" path="res://assets/scenes/world/locations/common/interiors/relic_shop_table.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://dyu2lm2xm6ktx" path="res://assets/scenes/world/locations/common/interiors/gift_shop_flowers_vase_b.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://dirmsmi1br4m8" path="res://assets/scenes/world/locations/common/interiors/round_table.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://c8bsfnpow8t1o" path="res://assets/scenes/world/locations/common/interiors/gift_shop_flowers_vase_a.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://cdqgx0b3qxl7e" path="res://assets/scenes/world/locations/common/interiors/chair2.png" id="27"]
+[ext_resource type="PackedScene" uid="uid://ehkogufwepf5" path="res://scenes/world/npc/vi_miscrits_shop_master.tscn" id="28"]
+[ext_resource type="PackedScene" uid="uid://cijiyfdo8pyxb" path="res://scenes/world/locations/common/interiors/goto/wood_intro.tscn" id="29"]
+[ext_resource type="NavigationPolygon" uid="uid://dd0nx370ms1jf" path="res://scenes/world/locations/navigation_polygons/final_nav/vi_town_miscrits_shop.tres" id="30"]
+
+[node name="world" instance=ExtResource("1")]
+
+[node name="map" type="Node2D" parent="." index="0"]
+
+[node name="floor" type="TileMapLayer" parent="map" index="0"]
+z_index = -1
+tile_map_data = PackedByteArray("AAD3/w0AAAAAAAAAAAD4/w4AAAAAAAAAAAD4/w8AAAAAAAAAAAD4/wwAAAAAAAAAAAD6/wwAAAAAAAAAAAD4/wsAAAAAAAAAAAD5/woAAAAAAAAAAAD5/w0AAAAAAAAAAAD5/w4AAAAAAAAAAAD4/w0AAAAAAAAAAAD5/wwAAAAAAAAAAAD5/wsAAAAAAAAAAAA=")
+tile_set = ExtResource("2")
+
+[node name="walls" type="Node2D" parent="map" index="1"]
+z_index = -1
+
+[node name="WallRight2" type="Sprite2D" parent="map/walls" index="0"]
+position = Vector2(-2044.5, 689.5)
+texture = ExtResource("3")
+
+[node name="WallCenter3" type="Sprite2D" parent="map/walls" index="1"]
+position = Vector2(-2196.5, 764.5)
+texture = ExtResource("4")
+
+[node name="WallCenter" type="Sprite2D" parent="map/walls" index="2"]
+position = Vector2(-2348.5, 840.5)
+texture = ExtResource("4")
+
+[node name="PaitingB" type="Sprite2D" parent="map/walls/WallCenter" index="0"]
+position = Vector2(15.5, -23.5)
+texture = ExtResource("5")
+flip_h = true
+
+[node name="WallLeft" type="Sprite2D" parent="map/walls" index="3"]
+position = Vector2(-2498.5, 916.5)
+texture = ExtResource("6")
+
+[node name="GiftShopWindow" type="Sprite2D" parent="map/walls/WallLeft" index="0"]
+position = Vector2(16.5, -5.5)
+texture = ExtResource("7")
+
+[node name="WallRight3" type="Sprite2D" parent="map/walls" index="4"]
+position = Vector2(-1891.5, 699.5)
+texture = ExtResource("3")
+flip_h = true
+
+[node name="WallCenter2" type="Sprite2D" parent="map/walls" index="5"]
+position = Vector2(-1740.5, 774.5)
+texture = ExtResource("4")
+flip_h = true
+
+[node name="PaitingA" type="Sprite2D" parent="map/walls/WallCenter2" index="0"]
+position = Vector2(-3.5, -40.5)
+texture = ExtResource("8")
+
+[node name="WallLeft2" type="Sprite2D" parent="map/walls" index="6"]
+position = Vector2(-1591.5, 850.5)
+texture = ExtResource("6")
+flip_h = true
+
+[node name="GiftShopWindow" type="Sprite2D" parent="map/walls/WallLeft2" index="0"]
+position = Vector2(-52.5, -37.5)
+texture = ExtResource("7")
+flip_h = true
+
+[node name="other" type="Node2D" parent="map" index="2"]
+z_index = -1
+
+[node name="WindowLightOnFloor" type="Sprite2D" parent="map/other" index="0"]
+position = Vector2(-2438, 1025)
+texture = ExtResource("9")
+
+[node name="WindowLightOnFloor2" type="Sprite2D" parent="map/other" index="1"]
+position = Vector2(-1681, 945)
+texture = ExtResource("9")
+flip_h = true
+
+[node name="StairWay" type="Sprite2D" parent="map/other" index="2"]
+position = Vector2(-1891, 724)
+texture = ExtResource("10")
+
+[node name="Shelf" type="Sprite2D" parent="map/other" index="3"]
+position = Vector2(-2176, 784)
+texture = ExtResource("11")
+
+[node name="MiscritCageRedl" type="Sprite2D" parent="map/other" index="4"]
+position = Vector2(-2036, 798)
+texture = ExtResource("12")
+
+[node name="ShoesBlack" type="Sprite2D" parent="map/other" index="5"]
+position = Vector2(-2521, 1036.5)
+texture = ExtResource("13")
+
+[node name="Boots" type="Sprite2D" parent="map/other" index="6"]
+position = Vector2(-2504, 1019.5)
+texture = ExtResource("14")
+
+[node name="GiftShopRug" type="Sprite2D" parent="map/other" index="7"]
+position = Vector2(-1957, 1054)
+texture = ExtResource("15")
+
+[node name="CounterTop" type="Sprite2D" parent="map" index="3"]
+position = Vector2(-2123, 945)
+texture = ExtResource("16")
+
+[node name="GiftBoxes" type="Sprite2D" parent="map/CounterTop" index="0"]
+position = Vector2(-182, -31)
+texture = ExtResource("17")
+
+[node name="WingB" type="Sprite2D" parent="map/CounterTop" index="1"]
+position = Vector2(-112, 12)
+texture = ExtResource("18")
+
+[node name="WingA" type="Sprite2D" parent="map/CounterTop" index="2"]
+position = Vector2(-41, 5)
+texture = ExtResource("19")
+
+[node name="MiscritCageTeal" type="Sprite2D" parent="map/CounterTop" index="3"]
+position = Vector2(125, -84.5)
+texture = ExtResource("20")
+
+[node name="ClothRackB" type="Sprite2D" parent="objects/not_searchable" index="0"]
+position = Vector2(-2384.5, 1074.5)
+texture = ExtResource("21")
+offset = Vector2(0, -35)
+
+[node name="ClothRackA" type="Sprite2D" parent="objects/not_searchable" index="1"]
+position = Vector2(-2249.5, 1144.5)
+texture = ExtResource("22")
+offset = Vector2(0, -35)
+
+[node name="FlowerTableSqure" type="Sprite2D" parent="objects/not_searchable" index="2"]
+position = Vector2(-2113, 1232)
+texture = ExtResource("23")
+
+[node name="GiftShopFlowersVaseB" type="Sprite2D" parent="objects/not_searchable/FlowerTableSqure" index="0"]
+position = Vector2(-3, -41)
+texture = ExtResource("24")
+
+[node name="RoundTable" type="Sprite2D" parent="objects/not_searchable" index="3"]
+position = Vector2(-1700, 920)
+texture = ExtResource("25")
+offset = Vector2(0, -20)
+
+[node name="GiftShopFlowersVaseA" type="Sprite2D" parent="objects/not_searchable/RoundTable" index="0"]
+position = Vector2(3, -62)
+texture = ExtResource("26")
+
+[node name="Chair" type="Sprite2D" parent="objects/not_searchable" index="4"]
+position = Vector2(-1611, 960)
+texture = ExtResource("27")
+offset = Vector2(0, -40)
+flip_h = true
+
+[node name="base_npc" parent="npc" index="0" instance=ExtResource("28")]
+z_index = -1
+position = Vector2(-2103, 931)
+
+[node name="BaseGoTo" parent="buildings" index="0" instance=ExtResource("29")]
+position = Vector2(-1772, 1117)
+location = "vi_town"
+spawn_point = "miscrits_shop"
+
+[node name="player" parent="." index="9"]
+position = Vector2(-1818, 1093)
+
+[node name="NavigationRegion2D" parent="." index="10"]
+navigation_polygon = ExtResource("30")

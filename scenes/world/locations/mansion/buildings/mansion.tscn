@@ -1,0 +1,28 @@
+[gd_scene load_steps=6 format=3 uid="uid://bche4ukk5rhno"]
+
+[ext_resource type="PackedScene" uid="uid://ctbhi48oij744" path="res://scenes/world/base_objects/base_object_not_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://cfylvxn44hfvc" path="res://assets/scenes/world/locations/mansion/mansion/mansion_shadow.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://u1ltye58pgj4" path="res://assets/scenes/world/locations/mansion/mansion.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://bsbkam5a0ljjd" path="res://scenes/world/locations/common/interiors/goto/mansion_rightdoor.tscn" id="4"]
+[ext_resource type="Texture2D" uid="uid://ce26x8nc2fu76" path="res://assets/scenes/world/locations/mansion/mansion/mansion_rightbalcony.png" id="5"]
+
+[node name="mansion" instance=ExtResource("1")]
+
+[node name="Sprite2D" type="Sprite2D" parent="." index="0"]
+z_index = -1
+position = Vector2(1.5, 117)
+texture = ExtResource("2")
+
+[node name="sprite" parent="." index="1"]
+position = Vector2(8.5, -106)
+texture = ExtResource("3")
+
+[node name="BaseGoTo" parent="sprite" index="0" instance=ExtResource("4")]
+position = Vector2(225, 292)
+location = "mansion"
+area = 2
+display_text = "Go inside"
+
+[node name="Sprite2D2" type="Sprite2D" parent="sprite" index="1"]
+position = Vector2(247, 107)
+texture = ExtResource("5")

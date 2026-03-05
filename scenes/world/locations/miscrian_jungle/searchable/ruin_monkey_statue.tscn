@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://bq222akv2inbl"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://bnbtgbqgdy2og" path="res://assets/scenes/world/locations/rainforest/objects/ruin_monkey_statue_shadow.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dpjqowfd2qnw1" path="res://assets/scenes/world/locations/rainforest/objects/ruin_monkey_statue.png" id="3"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="shadow" type="Sprite2D" parent="." index="0"]
+z_index = -1
+position = Vector2(171, 22)
+texture = ExtResource("2")
+
+[node name="Sprite2D" parent="." index="1"]
+position = Vector2(16, -179)
+texture = ExtResource("3")
+
+[node name="CollisionPolygon2D" parent="." index="2"]
+polygon = PackedVector2Array(-4, -55, -9, -109, -86, -120, -63, -236, -113, -238, -61, -270, -34, -242, -47, -345, -25, -412, 15, -320, 30, -272, 139, -358, 135, -281, 74, -225, 85, -154, 13, -220, 15, -151, 75, -128, 19, -86, 18, -57, 87, 1, -2, 44, -91, -2)

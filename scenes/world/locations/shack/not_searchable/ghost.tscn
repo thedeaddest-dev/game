@@ -1,0 +1,88 @@
+[gd_scene load_steps=9 format=3 uid="uid://lcn5xat4u6th"]
+
+[ext_resource type="SpriteFrames" uid="uid://b5m4jdpt2ple1" path="res://scenes/world/locations/shack/sprite_frames.tres" id="1"]
+[ext_resource type="Script" uid="uid://dikqfbr5an8we" path="res://scenes/world/locations/shack/not_searchable/ghost.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://ch5uogl6rsj31" path="res://assets/common/Radial Gradient.png" id="3"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_b0e3p"]
+blend_mode = 1
+
+[sub_resource type="Animation" id="Animation_b0e3p"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_k4yrw"]
+resource_name = "in"
+length = 0.4
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_omx13"]
+resource_name = "out"
+length = 0.5
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6rqp8"]
+_data = {
+&"RESET": SubResource("Animation_b0e3p"),
+&"in": SubResource("Animation_k4yrw"),
+&"out": SubResource("Animation_omx13")
+}
+
+[node name="Ghost" type="AnimatedSprite2D"]
+z_index = 2
+sprite_frames = ExtResource("1")
+animation = &"ghostanimation"
+script = ExtResource("2")
+
+[node name="glow" type="Sprite2D" parent="."]
+modulate = Color(1, 1, 1, 0)
+self_modulate = Color(0.835294, 1, 1, 0.282353)
+material = SubResource("CanvasItemMaterial_b0e3p")
+position = Vector2(14, 12)
+scale = Vector2(13.5667, 12.2)
+texture = ExtResource("3")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="glow"]
+libraries = {
+&"": SubResource("AnimationLibrary_6rqp8")
+}
+
+[node name="Timer" type="Timer" parent="."]
+
+[connection signal="animation_finished" from="." to="." method="_on_animation_finished"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

@@ -1,0 +1,57 @@
+[gd_scene load_steps=6 format=3 uid="uid://bp4pvonkcitow"]
+
+[ext_resource type="Texture2D" uid="uid://bdlcbinpnodvt" path="res://assets/scenes/common/ContentBGDark.png" id="1"]
+[ext_resource type="Script" uid="uid://dhlm1cagoddkv" path="res://scenes/level/outfit_panel.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://137lu17w1oi3" path="res://assets/scenes/level/MaleBaseBodyMaker.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://c8hhwvdyajsxb" path="res://assets/scenes/level/maker/male/body/hardcore_moss.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://c1ca3df5i3h71" path="res://assets/scenes/level/MaleBaseHeadMaker.png" id="5"]
+
+[node name="OutfitPanel" type="NinePatchRect"]
+clip_contents = true
+custom_minimum_size = Vector2(89, 177)
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+texture = ExtResource("1")
+patch_margin_left = 4
+patch_margin_top = 5
+patch_margin_right = 4
+patch_margin_bottom = 5
+script = ExtResource("2")
+
+[node name="body" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(-11, 2)
+scale = Vector2(0.61, 0.61)
+texture = ExtResource("3")
+centered = false
+vframes = 2
+
+[node name="outfit" type="Sprite2D" parent="body"]
+unique_name_in_owner = true
+texture = ExtResource("4")
+centered = false
+vframes = 2
+
+[node name="head" type="Sprite2D" parent="body"]
+unique_name_in_owner = true
+position = Vector2(70, 14)
+texture = ExtResource("5")
+centered = false
+
+[node name="arm" type="Sprite2D" parent="body"]
+unique_name_in_owner = true
+texture = ExtResource("3")
+centered = false
+vframes = 2
+frame = 1
+
+[node name="armoutfit" type="Sprite2D" parent="body"]
+unique_name_in_owner = true
+texture = ExtResource("4")
+centered = false
+vframes = 2
+frame = 1
+
+[connection signal="gui_input" from="." to="." method="_on_gui_input"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

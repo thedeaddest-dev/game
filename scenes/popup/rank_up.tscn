@@ -1,0 +1,276 @@
+[gd_scene load_steps=14 format=3 uid="uid://bv4q5g8vg34bo"]
+
+[ext_resource type="Script" uid="uid://bbplliq8kbc13" path="res://scenes/popup/rank_up.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cgew05hxm8654" path="res://assets/scenes/train/TrainingEvolvedFrame.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://d0pj7a2ldwul3" path="res://assets/scenes/common/ButtonBGDarkGreen.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://dwvqrysuoyhvc" path="res://scenes/world/base_objects/base_movable_body.tscn" id="4"]
+[ext_resource type="Texture2D" uid="uid://b0pbusw3hjdt2" path="res://assets/scenes/common/ButtonBGDarkLightBlue3Corner.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://d7mvkhaybc0n" path="res://assets/scenes/level/CheckmarkGreenLarge.png" id="6"]
+[ext_resource type="Script" uid="uid://baffx0iqnp4pl" path="res://singletons/autosizer.gd" id="7"]
+[ext_resource type="Texture2D" uid="uid://bdlcbinpnodvt" path="res://assets/scenes/common/ContentBGDark.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://byuxvb8k8mwrq" path="res://assets/scenes/common/currency_platinum.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://b282nvugprx6y" path="res://assets/scenes/common/rankupbg2.png" id="10"]
+[ext_resource type="PackedScene" uid="uid://d2b8mnyltji7h" path="res://scenes/common_ui/buttons/dark_light_blue.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://drhjoj51kpeqe" path="res://scenes/common_ui/buttons/close_button.tscn" id="12"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h5dei"]
+bg_color = Color(0.411765, 0.490196, 0.564706, 1)
+
+[node name="RankUp" type="Control"]
+z_index = 2
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="bg" type="ColorRect" parent="."]
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.333333)
+
+[node name="popup" type="NinePatchRect" parent="bg"]
+unique_name_in_owner = true
+top_level = true
+z_index = 3
+custom_minimum_size = Vector2(286, 290)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -143.0
+offset_top = -145.0
+offset_right = 143.0
+offset_bottom = 145.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+patch_margin_left = 41
+patch_margin_top = 45
+patch_margin_right = 41
+patch_margin_bottom = 13
+
+[node name="title" type="NinePatchRect" parent="bg/popup"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 4.0
+offset_top = -34.0
+offset_right = 174.0
+offset_bottom = 26.0
+texture = ExtResource("3")
+patch_margin_left = 6
+patch_margin_top = 7
+patch_margin_right = 6
+patch_margin_bottom = 7
+
+[node name="title_text" type="Label" parent="bg/popup/title"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 170.0
+offset_bottom = 42.0
+theme_override_colors/font_outline_color = Color(0.188235, 0.262745, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 18
+text = "URANK_UP_HEADER"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="bg" type="PanelContainer" parent="bg/popup"]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 18.0
+offset_bottom = -6.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_h5dei")
+
+[node name="body" parent="bg/popup/bg" instance=ExtResource("4")]
+unique_name_in_owner = true
+position = Vector2(141, 116)
+scale = Vector2(0.85, 0.85)
+
+[node name="content" type="NinePatchRect" parent="bg/popup"]
+custom_minimum_size = Vector2(26, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -130.0
+offset_top = 48.0
+offset_right = 130.0
+offset_bottom = 130.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5")
+patch_margin_left = 24
+patch_margin_top = 23
+patch_margin_right = 8
+patch_margin_bottom = 11
+
+[node name="header" type="HBoxContainer" parent="bg/popup/content"]
+layout_mode = 0
+offset_left = 28.0
+offset_top = -188.0
+offset_right = 233.0
+offset_bottom = -153.0
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="check" type="TextureRect" parent="bg/popup/content/header"]
+custom_minimum_size = Vector2(21, 20)
+layout_mode = 2
+texture = ExtResource("6")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="header_text" type="Label" parent="bg/popup/content/header"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(140, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 14
+text = "Captured Pepega"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("7")
+min_font_size = 10
+max_width = 150
+max_height = 16
+max_lines = 1
+metadata/_custom_type_script = ExtResource("7")
+
+[node name="contentbg" type="NinePatchRect" parent="bg/popup/content"]
+custom_minimum_size = Vector2(246, 37)
+layout_mode = 0
+offset_left = 7.0
+offset_top = 36.0
+offset_right = 253.0
+offset_bottom = 73.0
+texture = ExtResource("8")
+patch_margin_left = 4
+patch_margin_top = 5
+patch_margin_right = 4
+patch_margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="bg/popup/content/contentbg"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="bg/popup/content/contentbg/HBoxContainer"]
+custom_minimum_size = Vector2(25, 20)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("9")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="plat_text" type="Label" parent="bg/popup/content/contentbg/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 12
+text = "URANK_UP_YOU_GAINED_PLATINUM"
+horizontal_alignment = 1
+
+[node name="footer" type="Control" parent="bg/popup/content"]
+anchors_preset = 0
+offset_left = 2.0
+offset_top = 4.0
+offset_right = 257.0
+offset_bottom = 36.0
+
+[node name="center" type="HBoxContainer" parent="bg/popup/content/footer"]
+layout_mode = 0
+offset_top = 2.0
+offset_right = 276.0
+offset_bottom = 32.0
+alignment = 1
+
+[node name="rank_is" type="Label" parent="bg/popup/content/footer/center"]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 14
+text = "URANK_UP_YOUR_RANK_IS"
+
+[node name="rankbg" type="TextureRect" parent="bg/popup/content/footer/center"]
+custom_minimum_size = Vector2(32, 30)
+layout_mode = 2
+texture = ExtResource("10")
+expand_mode = 1
+metadata/_edit_group_ = true
+
+[node name="rank" type="Label" parent="bg/popup/content/footer/center/rankbg"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -15.5
+offset_top = -9.5
+offset_right = 15.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_shadow_color = Color(0.0392157, 0.278431, 0.109804, 1)
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 2
+theme_override_font_sizes/font_size = 13
+text = "69"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("7")
+min_font_size = 6
+max_font_size = 13
+max_width = 30
+max_height = 15
+max_lines = 1
+metadata/_custom_type_script = ExtResource("7")
+
+[node name="okay" parent="bg/popup" instance=ExtResource("11")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -42.0
+offset_top = -5.0
+offset_right = 42.0
+offset_bottom = 33.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "GOKAY"
+
+[node name="close" parent="bg/popup" instance=ExtResource("12")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 258.0
+offset_top = -17.0
+offset_right = 305.0
+offset_bottom = 34.0
+
+[connection signal="pressed" from="bg/popup/okay" to="." method="_on_exit_pressed"]
+[connection signal="pressed" from="bg/popup/close" to="." method="_on_exit_pressed"]

@@ -1,0 +1,556 @@
+[gd_scene load_steps=26 format=3 uid="uid://dj220lpxmulp8"]
+
+[ext_resource type="Script" uid="uid://cht7tvio1uyko" path="res://scenes/popup/new_miscrit.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b0pbusw3hjdt2" path="res://assets/scenes/common/ButtonBGDarkLightBlue3Corner.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://d0pj7a2ldwul3" path="res://assets/scenes/common/ButtonBGDarkGreen.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://bdlcbinpnodvt" path="res://assets/scenes/common/ContentBGDark.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://dropv5iyls3kg" path="res://assets/scenes/common/ButtonBGDarkLightBlue.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://mfjmrg6fspq4" path="res://assets/scenes/common/ContentBGDarker.png" id="6"]
+[ext_resource type="Script" uid="uid://baffx0iqnp4pl" path="res://singletons/autosizer.gd" id="7"]
+[ext_resource type="Texture2D" uid="uid://bnoom8fns2xy5" path="res://assets/scenes/common/stats/hp.png" id="8"]
+[ext_resource type="PackedScene" uid="uid://wlja6x26uuhj" path="res://scenes/common_ui/stat_rating.tscn" id="9"]
+[ext_resource type="Texture2D" uid="uid://bi6mwwquigq3e" path="res://assets/scenes/common/stats/spd.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://diyckho07covr" path="res://assets/scenes/common/stats/ea.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://caisabcsejygl" path="res://assets/scenes/common/stats/ed.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://dke3g27ki8pkt" path="res://assets/scenes/common/stats/pa.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://djgalwnu7tmit" path="res://assets/scenes/common/stats/pd.png" id="14"]
+[ext_resource type="PackedScene" uid="uid://drhjoj51kpeqe" path="res://scenes/common_ui/buttons/close_button.tscn" id="15"]
+[ext_resource type="PackedScene" uid="uid://biwfupci7ogut" path="res://scenes/common_ui/buttons/light_green.tscn" id="16"]
+[ext_resource type="Script" uid="uid://ddg051ir4e0ba" path="res://scenes/common_ui/buttons/default_button.gd" id="17"]
+[ext_resource type="Texture2D" uid="uid://c4c31s2xqrtia" path="res://assets/scenes/common/ButtonBGRed.png" id="18"]
+[ext_resource type="Script" uid="uid://dcoqdsgcqobl6" path="res://addons/tattomoosa.spinner/spinner.gd" id="19"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pgds3"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vd6ao"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xq56s"]
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jhppd"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_k5x5k"]
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qllq2"]
+
+[node name="NewMiscrit" type="Control"]
+z_index = 2
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="bg" type="ColorRect" parent="."]
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.333333)
+
+[node name="popup" type="NinePatchRect" parent="bg"]
+unique_name_in_owner = true
+top_level = true
+z_index = 3
+custom_minimum_size = Vector2(381, 187)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -18.0
+offset_top = -14.0
+offset_right = 18.0
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+patch_margin_left = 26
+patch_margin_top = 21
+patch_margin_right = 10
+patch_margin_bottom = 7
+
+[node name="title" type="NinePatchRect" parent="bg/popup"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 4.0
+offset_top = -34.0
+offset_right = 124.0
+offset_bottom = 26.0
+texture = ExtResource("3")
+patch_margin_left = 6
+patch_margin_top = 7
+patch_margin_right = 6
+patch_margin_bottom = 7
+
+[node name="title_text" type="Label" parent="bg/popup/title"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 120.0
+offset_bottom = 42.0
+theme_override_colors/font_outline_color = Color(0.188235, 0.262745, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 18
+text = "UNEW_MISCRIT_HEADER"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="contentbg" type="NinePatchRect" parent="bg/popup"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -183.5
+offset_top = -166.0
+offset_right = 184.5
+offset_bottom = -7.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("4")
+patch_margin_left = 4
+patch_margin_top = 5
+patch_margin_right = 4
+patch_margin_bottom = 5
+
+[node name="content" type="NinePatchRect" parent="bg/popup/contentbg"]
+custom_minimum_size = Vector2(355, 144)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -177.5
+offset_top = -72.0
+offset_right = 177.5
+offset_bottom = 72.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5")
+patch_margin_left = 6
+patch_margin_top = 8
+patch_margin_right = 6
+patch_margin_bottom = 8
+
+[node name="miscritbg" type="NinePatchRect" parent="bg/popup/contentbg/content"]
+custom_minimum_size = Vector2(130, 130)
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 7.0
+offset_top = -65.0
+offset_right = 137.0
+offset_bottom = 65.0
+grow_vertical = 2
+texture = ExtResource("6")
+patch_margin_left = 2
+patch_margin_top = 4
+patch_margin_right = 2
+patch_margin_bottom = 4
+
+[node name="miscrit" type="TextureRect" parent="bg/popup/contentbg/content/miscritbg"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(118, 115)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 7.0
+offset_top = 7.0
+offset_right = -5.0
+offset_bottom = -8.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="header" type="Label" parent="bg/popup/contentbg/content"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 0
+offset_left = 135.0
+offset_top = 13.0
+offset_right = 355.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.121569, 0.207843, 0.282353, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 13
+text = "UNEW_MISCRIT_BRASH_BRED"
+horizontal_alignment = 1
+text_overrun_behavior = 1
+script = ExtResource("7")
+max_font_size = 13
+max_width = 200
+max_height = 15
+max_lines = 1
+metadata/_custom_type_script = "uid://baffx0iqnp4pl"
+
+[node name="name" type="Label" parent="bg/popup/contentbg/content"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 0
+offset_left = 139.0
+offset_top = 34.0
+offset_right = 354.0
+offset_bottom = 55.0
+theme_override_colors/font_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 15
+text = "Dark Pepega"
+horizontal_alignment = 1
+text_overrun_behavior = 3
+script = ExtResource("7")
+min_font_size = 12
+max_font_size = 15
+max_width = 215
+max_height = 21
+max_lines = 1
+metadata/_custom_type_script = "uid://baffx0iqnp4pl"
+
+[node name="rating" type="Label" parent="bg/popup/contentbg/content"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 0
+offset_left = 139.0
+offset_top = 57.0
+offset_right = 354.0
+offset_bottom = 78.0
+theme_override_colors/font_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 13
+text = "Rating: S+"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="stats" type="GridContainer" parent="bg/popup/contentbg/content"]
+unique_name_in_owner = true
+layout_mode = 2
+offset_left = 141.0
+offset_top = 79.0
+offset_right = 349.0
+offset_bottom = 137.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 5
+columns = 3
+metadata/_edit_group_ = true
+
+[node name="hp_stat" type="HBoxContainer" parent="bg/popup/contentbg/content/stats"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="hp" type="TextureRect" parent="bg/popup/contentbg/content/stats/hp_stat"]
+layout_mode = 2
+texture = ExtResource("8")
+stretch_mode = 5
+
+[node name="hp_val" type="Label" parent="bg/popup/contentbg/content/stats/hp_stat"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+mouse_filter = 1
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 14
+text = "15"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="hp_rating" parent="bg/popup/contentbg/content/stats/hp_stat" instance=ExtResource("9")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="spd_stat" type="HBoxContainer" parent="bg/popup/contentbg/content/stats"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="spd" type="TextureRect" parent="bg/popup/contentbg/content/stats/spd_stat"]
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("10")
+stretch_mode = 2
+
+[node name="spd_val" type="Label" parent="bg/popup/contentbg/content/stats/spd_stat"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 14
+text = "5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="spd_rating" parent="bg/popup/contentbg/content/stats/spd_stat" instance=ExtResource("9")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="ea_stat" type="HBoxContainer" parent="bg/popup/contentbg/content/stats"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="ea" type="TextureRect" parent="bg/popup/contentbg/content/stats/ea_stat"]
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("11")
+stretch_mode = 2
+
+[node name="ea_val" type="Label" parent="bg/popup/contentbg/content/stats/ea_stat"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 14
+text = "6"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ea_rating" parent="bg/popup/contentbg/content/stats/ea_stat" instance=ExtResource("9")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="ed_stat" type="HBoxContainer" parent="bg/popup/contentbg/content/stats"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="ed" type="TextureRect" parent="bg/popup/contentbg/content/stats/ed_stat"]
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("12")
+stretch_mode = 2
+
+[node name="ed_val" type="Label" parent="bg/popup/contentbg/content/stats/ed_stat"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 14
+text = "5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ed_rating" parent="bg/popup/contentbg/content/stats/ed_stat" instance=ExtResource("9")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="pa_stat" type="HBoxContainer" parent="bg/popup/contentbg/content/stats"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="pa" type="TextureRect" parent="bg/popup/contentbg/content/stats/pa_stat"]
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("13")
+stretch_mode = 2
+
+[node name="pa_val" type="Label" parent="bg/popup/contentbg/content/stats/pa_stat"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 14
+text = "7"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="pa_rating" parent="bg/popup/contentbg/content/stats/pa_stat" instance=ExtResource("9")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="pd_stat" type="HBoxContainer" parent="bg/popup/contentbg/content/stats"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="pd" type="TextureRect" parent="bg/popup/contentbg/content/stats/pd_stat"]
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("14")
+stretch_mode = 2
+
+[node name="pd_val" type="Label" parent="bg/popup/contentbg/content/stats/pd_stat"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 1
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 14
+text = "2"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="pd_rating" parent="bg/popup/contentbg/content/stats/pd_stat" instance=ExtResource("9")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="close" parent="bg/popup" instance=ExtResource("15")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 354.5
+offset_top = -15.5
+offset_right = 401.5
+offset_bottom = 35.5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="bg/popup"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 1.5
+offset_top = 181.5
+offset_right = 380.5
+offset_bottom = 221.5
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="okay" parent="bg/popup/HBoxContainer" instance=ExtResource("16")]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "UNEW_MISCRIT_KEEP"
+text_overrun_behavior = 1
+
+[node name="release" type="Button" parent="bg/popup/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 42)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.4, 0.0117647, 0.0117647, 1)
+theme_override_colors/font_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_font_sizes/font_size = 14
+theme_override_styles/focus = SubResource("StyleBoxEmpty_pgds3")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_vd6ao")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_xq56s")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_jhppd")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_k5x5k")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_qllq2")
+text = "UNEW_MISCRIT_RELEASE"
+flat = true
+text_overrun_behavior = 1
+script = ExtResource("17")
+metadata/_custom_type_script = "uid://ddg051ir4e0ba"
+
+[node name="NinePatchRect" type="NinePatchRect" parent="bg/popup/HBoxContainer/release"]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("18")
+patch_margin_left = 8
+patch_margin_top = 6
+patch_margin_right = 8
+patch_margin_bottom = 6
+
+[node name="Spinner" type="Range" parent="bg/popup/HBoxContainer/release"]
+_import_path = NodePath("")
+unique_name_in_owner = true
+process_mode = 0
+process_priority = 0
+process_physics_priority = 0
+process_thread_group = 0
+physics_interpolation_mode = 2
+auto_translate_mode = 0
+editor_description = ""
+visible = false
+modulate = Color(1, 1, 1, 1)
+self_modulate = Color(1, 1, 1, 1)
+show_behind_parent = false
+top_level = false
+clip_children = 0
+light_mask = 1
+visibility_layer = 1
+z_index = 0
+z_as_relative = true
+y_sort_enabled = false
+texture_filter = 0
+texture_repeat = 0
+material = null
+use_parent_material = false
+clip_contents = true
+custom_minimum_size = Vector2(24, 24)
+layout_direction = 0
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 8.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 0.0
+scale = Vector2(1, 1)
+pivot_offset = Vector2(0, 0)
+size_flags_horizontal = 1
+size_flags_vertical = 1
+size_flags_stretch_ratio = 1.0
+localize_numeral_system = true
+tooltip_text = ""
+tooltip_auto_translate_mode = 0
+focus_neighbor_left = NodePath("")
+focus_neighbor_top = NodePath("")
+focus_neighbor_right = NodePath("")
+focus_neighbor_bottom = NodePath("")
+focus_next = NodePath("")
+focus_previous = NodePath("")
+focus_mode = 0
+mouse_filter = 2
+mouse_force_pass_scroll_events = true
+mouse_default_cursor_shape = 2
+theme = null
+theme_type_variation = &""
+min_value = 0.0
+max_value = 100.0
+step = 1.0
+value = 0.0
+exp_edit = false
+rounded = false
+allow_greater = false
+allow_lesser = false
+script = ExtResource("19")
+border_width = 0.15
+spin_fill_percent = 0.3
+color_progress = Color(0, 0, 0, 1)
+color_background = Color(0, 0, 0, 0)
+metadata/_custom_type_script = "uid://dcoqdsgcqobl6"
+
+[connection signal="pressed" from="bg/popup/close" to="." method="_on_close_pressed"]
+[connection signal="pressed" from="bg/popup/HBoxContainer/okay" to="." method="_on_exit_pressed"]
+[connection signal="pressed" from="bg/popup/HBoxContainer/release" to="." method="_on_release_pressed"]

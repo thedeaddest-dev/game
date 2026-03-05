@@ -1,0 +1,57 @@
+[gd_scene load_steps=6 format=3 uid="uid://umk027unnk0o"]
+
+[ext_resource type="Texture2D" uid="uid://epeeq2ncw32u" path="res://assets/scenes/common/map_marker.png" id="1"]
+[ext_resource type="Script" uid="uid://bowk50w2uaoie" path="res://scenes/popup/minimap/marker.gd" id="2"]
+
+[sub_resource type="Animation" id="Animation_j6scs"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_lsxwc"]
+resource_name = "hint"
+length = 3.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.46667, 3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1.6, 1.6, 1.6, 1), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_137ft"]
+_data = {
+&"RESET": SubResource("Animation_j6scs"),
+&"hint": SubResource("Animation_lsxwc")
+}
+
+[node name="marker" type="TextureButton"]
+offset_right = 31.0
+offset_bottom = 53.0
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("1")
+script = ExtResource("2")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_137ft")
+}
+autoplay = "hint"
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

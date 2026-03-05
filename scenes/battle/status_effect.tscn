@@ -1,0 +1,149 @@
+[gd_scene load_steps=10 format=3 uid="uid://df1f5bx8qja5n"]
+
+[ext_resource type="Texture2D" uid="uid://d1igh4yg1ga4v" path="res://assets/scenes/battle/status/pa.png" id="1"]
+[ext_resource type="Script" uid="uid://bnt41stysccqs" path="res://scenes/battle/status_effect.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://bw4t4mnb41kfe" path="res://assets/scenes/battle/status/ArrowUp.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://bnr7kkcp7uplq" path="res://assets/scenes/battle/status/ArrowDown.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://dvrcdhf7a87k5" path="res://assets/scenes/battle/status/StatusIconXOut.png" id="5"]
+
+[sub_resource type="Animation" id="Animation_62gfk"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1e-05)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_pa3dy"]
+resource_name = "hit"
+length = 0.27
+step = 0.01
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.08, 0.27),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(2, 2, 2, 1), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_qjd82"]
+resource_name = "spawn"
+length = 0.18
+step = 0.01
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.18),
+"transitions": PackedFloat32Array(1, 2),
+"update": 0,
+"values": [Vector2(1, 1e-05), Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_rk3nx"]
+_data = {
+&"RESET": SubResource("Animation_62gfk"),
+&"hit": SubResource("Animation_pa3dy"),
+&"spawn": SubResource("Animation_qjd82")
+}
+
+[node name="StatusEffect" type="TextureRect"]
+scale = Vector2(1, 1e-05)
+texture = ExtResource("1")
+stretch_mode = 2
+script = ExtResource("2")
+
+[node name="arrow_up" type="TextureRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+offset_left = -3.0
+offset_top = 25.0
+offset_right = 9.0
+offset_bottom = 38.0
+mouse_filter = 2
+texture = ExtResource("3")
+stretch_mode = 2
+
+[node name="arrow_down" type="TextureRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+offset_left = -3.0
+offset_top = 25.0
+offset_right = 9.0
+offset_bottom = 38.0
+mouse_filter = 2
+texture = ExtResource("4")
+stretch_mode = 2
+
+[node name="immune" type="TextureRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_right = 32.0
+offset_bottom = 35.0
+texture = ExtResource("5")
+stretch_mode = 2
+
+[node name="round" type="Label" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = -3.0
+offset_top = 23.0
+offset_right = 10.0
+offset_bottom = 41.0
+theme_override_colors/font_outline_color = Color(0.243137, 0.298039, 0.380392, 1)
+theme_override_font_sizes/font_size = 9
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+unique_name_in_owner = true
+libraries = {
+&"": SubResource("AnimationLibrary_rk3nx")
+}
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

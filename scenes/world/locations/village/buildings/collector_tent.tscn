@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://c55qegp1ikhd8"]
+
+[ext_resource type="PackedScene" uid="uid://c5xreyuepkjrc" path="res://scenes/world/base_objects/base_building.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://c8kx2otpgtf4m" path="res://assets/scenes/world/locations/village/buildings/collector_tent.png" id="2"]
+
+[node name="collector_tent" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(46, -68)
+texture = ExtResource("2")
+
+[node name="capture_mouse" parent="." index="2"]
+disabled = true

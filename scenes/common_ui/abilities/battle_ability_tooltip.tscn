@@ -1,0 +1,202 @@
+[gd_scene load_steps=7 format=3 uid="uid://cabg3gkdhfq34"]
+
+[ext_resource type="Texture2D" uid="uid://ccsv4tmu60ok8" path="res://assets/scenes/abilities/TrainingAbilityPopupEnchanted.png" id="1"]
+[ext_resource type="Script" uid="uid://bied5d2eg02fi" path="res://scenes/common_ui/abilities/battle_ability_tooltip.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://45xuh7forsh0" path="res://assets/scenes/abilities/ButtonArrowDownGold.png" id="3"]
+[ext_resource type="Script" uid="uid://baffx0iqnp4pl" path="res://singletons/autosizer.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://d0pj7a2ldwul3" path="res://assets/scenes/common/ButtonBGDarkGreen.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://cqr7b7ccu5hvy" path="res://assets/scenes/abilities/FightAbilityFlagWeak.png" id="6"]
+
+[node name="BattleAbilityTooltip" type="TextureRect"]
+texture = ExtResource("1")
+stretch_mode = 2
+script = ExtResource("2")
+
+[node name="arrow" type="TextureRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -6.0
+offset_top = -5.0
+offset_right = 6.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("3")
+stretch_mode = 2
+
+[node name="enchant_text" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 9.0
+offset_top = 145.0
+offset_right = 217.0
+offset_bottom = 163.0
+theme_override_colors/font_color = Color(0.494118, 0.352941, 0.0980392, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 14
+text = "UABILITY_TOOLTIP_CLICK_TO_ENCHANT"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+script = ExtResource("4")
+max_width = 205
+max_height = 18
+max_lines = 1
+metadata/_custom_type_script = "uid://baffx0iqnp4pl"
+
+[node name="description" type="Label" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(212, 64)
+layout_mode = 0
+offset_left = 9.0
+offset_top = 64.0
+offset_right = 221.0
+offset_bottom = 131.0
+theme_override_constants/line_spacing = 0
+theme_override_font_sizes/font_size = 14
+text = "Lower your foe's Physical and Elemental Defense by 5 and also topkek pepega"
+autowrap_mode = 3
+script = ExtResource("4")
+min_font_size = 6
+max_width = 212
+max_height = 64
+max_lines = 5
+curr_alignment = 0
+metadata/_custom_type_script = "uid://baffx0iqnp4pl"
+
+[node name="ap_label" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 109.0
+offset_bottom = 26.0
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 12
+text = "UABILITY_TOOLTIP_AP"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="ap" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 8.0
+offset_top = 29.0
+offset_right = 109.0
+offset_bottom = 47.0
+theme_override_font_sizes/font_size = 16
+text = "69"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="acc_label" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 118.0
+offset_top = 8.0
+offset_right = 221.0
+offset_bottom = 26.0
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 12
+text = "UABILITY_TOOLTIP_ACC"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="acc" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 118.0
+offset_top = 29.0
+offset_right = 221.0
+offset_bottom = 47.0
+theme_override_font_sizes/font_size = 16
+text = "99%"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="strong" type="NinePatchRect" parent="."]
+unique_name_in_owner = true
+visible = false
+show_behind_parent = true
+custom_minimum_size = Vector2(145, 25)
+layout_mode = 0
+offset_left = 5.0
+offset_top = -19.0
+offset_right = 150.0
+offset_bottom = 6.0
+texture = ExtResource("5")
+patch_margin_left = 6
+patch_margin_top = 7
+patch_margin_right = 6
+patch_margin_bottom = 7
+
+[node name="strong_label" type="Label" parent="strong"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 1.0
+offset_right = -2.0
+offset_bottom = -7.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 11
+text = "Strong against Fire"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("4")
+min_font_size = 7
+max_font_size = 11
+max_width = 140
+max_height = 17
+max_lines = 1
+metadata/_custom_type_script = "uid://baffx0iqnp4pl"
+
+[node name="weak" type="TextureRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 5.0
+offset_top = -18.0
+offset_right = 150.0
+offset_bottom = 1.0
+texture = ExtResource("6")
+stretch_mode = 2
+
+[node name="weak_label" type="Label" parent="weak"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 11
+text = "Weak against Fire"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("4")
+min_font_size = 7
+max_font_size = 11
+max_width = 140
+max_height = 17
+max_lines = 1
+metadata/_custom_type_script = "uid://baffx0iqnp4pl"

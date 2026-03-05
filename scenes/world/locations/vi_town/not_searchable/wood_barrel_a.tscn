@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://bj1w3rxvu08tg"]
+
+[ext_resource type="Texture2D" uid="uid://dco1wgb0gf87v" path="res://assets/scenes/world/locations/vi_town/not_searchable/wood_barrel_a.png" id="1"]
+
+[node name="not_searchable" type="Sprite2D"]
+texture = ExtResource("1")
+offset = Vector2(0, -12)

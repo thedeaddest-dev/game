@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=3 uid="uid://co7vh4o1ioi4g"]
+
+[ext_resource type="Texture2D" uid="uid://dm6nkxlx8igxq" path="res://assets/scenes/world/locations/rainforest/objects/ruin_wall_large_2_shadow.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://dtu8bfawdw72d" path="res://assets/scenes/world/locations/rainforest/not_searchable/ruin_wall04.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cx3n2dqe6gnxa" path="res://assets/scenes/world/locations/rainforest/not_searchable/ruin_wall05.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://liu51u3ppr1f" path="res://assets/scenes/world/locations/rainforest/not_searchable/ruin_wall06.png" id="4"]
+
+[node name="ruin_wall1" type="Node2D"]
+y_sort_enabled = true
+
+[node name="shadow" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(-7, 22)
+texture = ExtResource("1")
+
+[node name="RuinWall04" type="Sprite2D" parent="."]
+position = Vector2(-126, 63)
+texture = ExtResource("2")
+offset = Vector2(-13, -27)
+
+[node name="RuinWall05" type="Sprite2D" parent="."]
+texture = ExtResource("3")
+offset = Vector2(-7, -28)
+
+[node name="RuinWall06" type="Sprite2D" parent="."]
+position = Vector2(118, -61)
+texture = ExtResource("4")
+offset = Vector2(6, -6)

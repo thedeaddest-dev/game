@@ -1,0 +1,6 @@
+[gd_resource type="NavigationPolygon" format=3 uid="uid://bfntdov1jjxxt"]
+
+[resource]
+vertices = PackedVector2Array(450.023, 427.852, 297.633, 352.094, 604.867, 202.313, 1137.54, 89.8906, 605.117, 190.102, 386.539, 72.1797, 439.773, 37.4297, 702.258, 162.203, 983.141, 12.25)
+polygons = [PackedInt32Array(0, 1, 2, 3), PackedInt32Array(4, 5, 6, 7), PackedInt32Array(3, 2, 4, 7), PackedInt32Array(8, 3, 7)]
+outlines = [PackedVector2Array(1160, 90, 983, 1, 702, 151, 439, 26, 367, 73, 595, 196, 275, 352, 450, 439)]

@@ -1,0 +1,80 @@
+[gd_scene load_steps=4 format=4 uid="uid://dxx2gx6ir4baw"]
+
+[ext_resource type="Texture2D" uid="uid://dqkok8e53alll" path="res://assets/scenes/world/locations/common/common_tiles/dock_planks.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://rsvx1cm76cpl" path="res://assets/scenes/world/locations/common/common_tiles/bridge/dock_ramp.png" id="2"]
+[ext_resource type="TileSet" uid="uid://db0g4d2f7jxra" path="res://scenes/world/tilesets/bridge.tres" id="3"]
+
+[node name="Node2D" type="Node2D"]
+y_sort_enabled = true
+
+[node name="shadow" type="Polygon2D" parent="."]
+z_index = -2
+color = Color(0, 0, 0, 0.199)
+polygon = PackedVector2Array(1583, 739, 1361, 857, 167, 259, -806, 738, -943, 673, 330, 88)
+
+[node name="Node2D" type="Node2D" parent="."]
+z_index = -1
+
+[node name="DockPlanks" type="Sprite2D" parent="Node2D"]
+texture = ExtResource("1")
+flip_h = true
+
+[node name="DockPlanks2" type="Sprite2D" parent="Node2D"]
+position = Vector2(226, 112)
+texture = ExtResource("1")
+flip_h = true
+
+[node name="DockPlanks3" type="Sprite2D" parent="Node2D"]
+position = Vector2(452, 224)
+texture = ExtResource("1")
+flip_h = true
+
+[node name="DockPlanks4" type="Sprite2D" parent="Node2D"]
+position = Vector2(678, 336)
+texture = ExtResource("1")
+flip_h = true
+
+[node name="DockPlanks5" type="Sprite2D" parent="Node2D"]
+position = Vector2(904, 448)
+texture = ExtResource("1")
+flip_h = true
+
+[node name="DockPlanks6" type="Sprite2D" parent="Node2D"]
+position = Vector2(1130, 560)
+texture = ExtResource("1")
+flip_h = true
+
+[node name="DockPlanks7" type="Sprite2D" parent="Node2D"]
+position = Vector2(1356, 672)
+texture = ExtResource("1")
+flip_h = true
+
+[node name="Node2D2" type="Node2D" parent="."]
+z_index = -1
+
+[node name="DockRamp" type="Sprite2D" parent="Node2D2"]
+position = Vector2(-886, 667)
+texture = ExtResource("2")
+
+[node name="DockPlanks" type="Sprite2D" parent="Node2D2"]
+position = Vector2(-57, 198)
+texture = ExtResource("1")
+
+[node name="DockPlanks2" type="Sprite2D" parent="Node2D2"]
+position = Vector2(-283, 310)
+texture = ExtResource("1")
+
+[node name="DockPlanks3" type="Sprite2D" parent="Node2D2"]
+position = Vector2(-510, 421.5)
+texture = ExtResource("1")
+
+[node name="DockPlanks4" type="Sprite2D" parent="Node2D2"]
+position = Vector2(-736, 533.5)
+texture = ExtResource("1")
+
+[node name="Node2D3" type="Node2D" parent="."]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="."]
+y_sort_enabled = true
+tile_map_data = PackedByteArray("AADs/wEAAAAAAAAAAgD1/woAAAAAAAAAAgD7/xEAAAAAAAAAAQAEAOn/AAAAAAAAAgAMAPH/AAAAAAAAAgAWAPr/AAAAAAAAAgAfAAIAAAAAAAAAAgAoAAsAAAAAAAAAAgAxABUAAAAAAAAAAgA6AB0AAAAAAAAAAgBEACYAAAAAAAAAAgBNADAAAAAAAAAAAgBWADkAAAAAAAAAAgBgAEIAAAAAAAAAAgBqAEwAAAAAAAAAAgB0AFYAAAAAAAAAAgB+AGAAAAAAAAAAAgCHAGgAAAAAAAAAAgCPAHIAAAAAAAAAAgCXAHsAAAAAAAAAAgCgAIMAAAAAAAAAAgCpAIsAAAAAAAAAAgCyAJQAAAAAAAAAAgC6AJwAAAAAAAAAAgDAAKMAAAAAAAAAAQCoALsAAAAAAAAAAQChALUAAAAAAAAAAgCEAJkAAAAAAAAAAgB6AI8AAAAAAAAAAgBwAIUAAAAAAAAAAgBnAHsAAAAAAAAAAgBeAHIAAAAAAAAAAgBVAGgAAAAAAAAAAgBLAF8AAAAAAAAAAgBBAFUAAAAAAAAAAgA3AEsAAAAAAAAAAgAuAEIAAAAAAAAAAgAlADkAAAAAAAAAAgAdADAAAAAAAAAAAgAOAC0AAAAAAAAAAQD6/xkAAAAAAAAAAQD0/x0AAAAAAAAAAwDq/yUAAAAAAAAAAwDh/y4AAAAAAAAAAwDX/zcAAAAAAAAAAwDO/0AAAAAAAAAAAwDE/0kAAAAAAAAAAwC7/1IAAAAAAAAAAwCx/1sAAAAAAAAAAwCo/2QAAAAAAAAAAwCe/20AAAAAAAAAAwCV/3YAAAAAAAAAAwAJADQAAAAAAAAAAwD//zwAAAAAAAAAAwD1/0YAAAAAAAAAAwDi/1oAAAAAAAAAAwDY/2QAAAAAAAAAAwDO/24AAAAAAAAAAwDr/1AAAAAAAAAAAwDE/3gAAAAAAAAAAwC6/4IAAAAAAAAAAwCw/4wAAAAAAAAAAwCoAMgAAAAAAAAABADCALQAAAAAAAAABACRALMAAAAAAAAABAB8AJ4AAAAAAAAABABnAIkAAAAAAAAABABTAHQAAAAAAAAABAA7AF8AAAAAAAAABQAnAEsAAAAAAAAABQDu/xIAAAAAAAAABQCt/58AAAAAAAAABQDC/4sAAAAAAAAABQDX/3YAAAAAAAAABQDt/2EAAAAAAAAABQACAEsAAAAAAAAABQAUADoAAAAAAAAABQCLAKAAAAAAAAAAAQA=")
+tile_set = ExtResource("3")

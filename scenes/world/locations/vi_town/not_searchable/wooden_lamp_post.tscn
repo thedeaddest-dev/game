@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://4r616tvdscf4"]
+
+[ext_resource type="Texture2D" uid="uid://qwiwk1qw1bbl" path="res://assets/scenes/world/locations/vi_town/not_searchable/wooden_lamp_post.png" id="1"]
+
+[node name="not_searchable" type="Sprite2D"]
+texture = ExtResource("1")
+offset = Vector2(-10, -127)

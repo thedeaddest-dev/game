@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://qw0qj0701t7p"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://c1lhsbedhr87f" path="res://assets/scenes/world/locations/rainforest/objects/ruin_wall_on_side_2.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(14, -16)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-18, -68, -95, -20, -93, 7, -23, 44, 99, 26, 96, 1)

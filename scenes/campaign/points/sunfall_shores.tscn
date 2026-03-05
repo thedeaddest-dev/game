@@ -1,0 +1,116 @@
+[gd_scene load_steps=5 format=3 uid="uid://c5cqb0waw43ij"]
+
+[ext_resource type="Texture2D" uid="uid://bpexf631spqhj" path="res://assets/scenes/campaign/CommonBattle.png" id="1"]
+[ext_resource type="Script" uid="uid://b2p5js1fxyhh4" path="res://scenes/common_ui/buttons/default_changer.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://lfh5ipg7phjh" path="res://assets/scenes/campaign/BossBattle.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://c5na8y7k30nqk" path="res://assets/scenes/campaign/BossBattle4.png" id="4"]
+
+[node name="sunfall_shores" type="Control"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="campaign0" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 338.0
+offset_top = 113.0
+offset_right = 389.0
+offset_bottom = 164.0
+texture_normal = ExtResource("1")
+script = ExtResource("2")
+metadata/_custom_type_script = ExtResource("2")
+
+[node name="campaign1" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 424.0
+offset_top = 157.0
+offset_right = 475.0
+offset_bottom = 208.0
+texture_normal = ExtResource("1")
+script = ExtResource("2")
+metadata/_custom_type_script = ExtResource("2")
+
+[node name="campaign2" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 271.0
+offset_top = 126.0
+offset_right = 322.0
+offset_bottom = 177.0
+texture_normal = ExtResource("3")
+script = ExtResource("2")
+metadata/_custom_type_script = ExtResource("2")
+
+[node name="campaign3" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 156.0
+offset_right = 171.0
+offset_bottom = 207.0
+texture_normal = ExtResource("1")
+script = ExtResource("2")
+metadata/_custom_type_script = ExtResource("2")
+
+[node name="campaign4" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 180.0
+offset_top = 180.0
+offset_right = 231.0
+offset_bottom = 231.0
+texture_normal = ExtResource("3")
+script = ExtResource("2")
+metadata/_custom_type_script = ExtResource("2")
+
+[node name="campaign5" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 149.0
+offset_top = 235.0
+offset_right = 200.0
+offset_bottom = 286.0
+texture_normal = ExtResource("1")
+script = ExtResource("2")
+metadata/_custom_type_script = ExtResource("2")
+
+[node name="campaign6" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 272.0
+offset_top = 232.0
+offset_right = 323.0
+offset_bottom = 283.0
+texture_normal = ExtResource("1")
+script = ExtResource("2")
+metadata/_custom_type_script = ExtResource("2")
+
+[node name="campaign7" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 369.0
+offset_top = 277.0
+offset_right = 420.0
+offset_bottom = 328.0
+texture_normal = ExtResource("3")
+script = ExtResource("2")
+metadata/_custom_type_script = ExtResource("2")
+
+[node name="campaign8" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 448.0
+offset_top = 295.0
+offset_right = 499.0
+offset_bottom = 346.0
+texture_normal = ExtResource("1")
+script = ExtResource("2")
+metadata/_custom_type_script = ExtResource("2")
+
+[node name="campaign9" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 507.0
+offset_top = 286.0
+offset_right = 558.0
+offset_bottom = 337.0
+texture_normal = ExtResource("4")
+script = ExtResource("2")
+metadata/_custom_type_script = ExtResource("2")

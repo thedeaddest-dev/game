@@ -1,0 +1,81 @@
+[gd_scene load_steps=5 format=3 uid="uid://d3nga86sga6y6"]
+
+[ext_resource type="Texture2D" uid="uid://b0pbusw3hjdt2" path="res://assets/scenes/common/ButtonBGDarkLightBlue3Corner.png" id="1"]
+[ext_resource type="Script" uid="uid://bjel4x7ephawr" path="res://scenes/train/level_stats_panel.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://bdlcbinpnodvt" path="res://assets/scenes/common/ContentBGDark.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://g4cpp04m8rpw" path="res://scenes/train/level_up_stat.tscn" id="4"]
+
+[node name="LevelStatsPanel" type="NinePatchRect"]
+offset_right = 485.0
+offset_bottom = 179.0
+texture = ExtResource("1")
+patch_margin_left = 22
+patch_margin_top = 24
+patch_margin_right = 9
+patch_margin_bottom = 9
+script = ExtResource("2")
+
+[node name="title" type="Label" parent="."]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 5.0
+offset_right = 175.0
+offset_bottom = 23.0
+theme_override_font_sizes/font_size = 14
+text = "UTRAIN_LEVEL_UP_STATS"
+text_overrun_behavior = 1
+
+[node name="bg" type="NinePatchRect" parent="."]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 22.0
+offset_right = 477.0
+offset_bottom = 171.0
+texture = ExtResource("3")
+patch_margin_left = 6
+patch_margin_top = 4
+patch_margin_right = 6
+patch_margin_bottom = 4
+
+[node name="stats" type="GridContainer" parent="bg"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 7.0
+offset_top = 8.0
+offset_right = -2.0
+offset_bottom = -7.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/h_separation = 10
+columns = 2
+
+[node name="hp" parent="bg/stats" instance=ExtResource("4")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="pa" parent="bg/stats" instance=ExtResource("4")]
+unique_name_in_owner = true
+layout_mode = 2
+stat_key = "pa"
+
+[node name="spd" parent="bg/stats" instance=ExtResource("4")]
+unique_name_in_owner = true
+layout_mode = 2
+stat_key = "spd"
+
+[node name="ed" parent="bg/stats" instance=ExtResource("4")]
+unique_name_in_owner = true
+layout_mode = 2
+stat_key = "ed"
+
+[node name="ea" parent="bg/stats" instance=ExtResource("4")]
+unique_name_in_owner = true
+layout_mode = 2
+stat_key = "ea"
+
+[node name="pd" parent="bg/stats" instance=ExtResource("4")]
+unique_name_in_owner = true
+layout_mode = 2
+stat_key = "pd"

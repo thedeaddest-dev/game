@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://bsm4ejmsuu7w6"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://diqfb80w5ryqb" path="res://assets/scenes/world/locations/beach/objects/bone_5.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-10, -68)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(168, -122, 228, -66, 221, 43, 61, 52, -9, 4, -176, 37, -305, -59, -194, -247, 4, -276, 172, -192)

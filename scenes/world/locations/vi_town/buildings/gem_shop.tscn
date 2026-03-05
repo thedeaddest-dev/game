@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://co8greqs547qx"]
+
+[ext_resource type="PackedScene" uid="uid://c5xreyuepkjrc" path="res://scenes/world/base_objects/base_building.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://c2iw4cos7jm2t" path="res://assets/scenes/world/locations/vi_town/buildings/gem_shop.png" id="2"]
+
+[node name="gem_shop" instance=ExtResource("1")]
+display_text = "Volcano Island Miscrits Shop"
+location = "vi_town"
+area = 4
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(4, -167)
+texture = ExtResource("2")
+
+[node name="Marker2D" parent="." index="1"]
+position = Vector2(110, 69)
+
+[node name="capture_mouse" parent="." index="2"]
+offset_left = -191.0
+offset_top = -379.0
+offset_right = 153.0
+offset_bottom = 46.0

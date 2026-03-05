@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://b0tgtqb5fxtku"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://jm1851idy6ij" path="res://assets/scenes/world/locations/gemma/objects/cactus1_radioactive.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-2, -45)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-17, -11, -22, -41, -54, -47, -21, -58, -13, -71, -4, -50, 5.48389, -37.5212, 11, -64, 25, -49, 34.5026, -54.2264, 38, -84, 45, -60, 15, -25, 11, -11, 0, 0)

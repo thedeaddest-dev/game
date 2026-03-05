@@ -1,0 +1,25 @@
+[gd_scene load_steps=4 format=3 uid="uid://dyukgjjeaebbu"]
+
+[ext_resource type="PackedScene" uid="uid://c3lbf0sorwb4s" path="res://scenes/world/base_objects/base_magicite_npc.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://cvy7g7tmd7u0j" path="res://assets/scenes/world/npc/magicite_herald.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bx3fsd68r2n2j" path="res://assets/scenes/world/locations/rainforest/not_searchable/area3_gate.png" id="3"]
+
+[node name="magicite_herald" instance=ExtResource("1")]
+display_text = "Magicite Herald"
+npc_dialogue_name = "Magicite Herald"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(11, -62)
+texture = ExtResource("2")
+
+[node name="player_detector" parent="." index="1"]
+polygon = PackedVector2Array(-162, -37, 155, 107, 205, 56, 140.177, 83.3144, -122.865, -35.7207, -99, -92)
+
+[node name="target" parent="." index="3"]
+position = Vector2(-49, 50)
+
+[node name="gate" type="Sprite2D" parent="." index="4"]
+position = Vector2(71, -12)
+scale = Vector2(0.84, 0.84)
+texture = ExtResource("3")
+flip_h = true

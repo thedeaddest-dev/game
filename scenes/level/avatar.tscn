@@ -1,0 +1,288 @@
+[gd_scene load_steps=24 format=3 uid="uid://bjaeux1l7lr3w"]
+
+[ext_resource type="Texture2D" uid="uid://bjhv7se83j218" path="res://assets/scenes/common/MainBG2Corner.png" id="1"]
+[ext_resource type="Script" uid="uid://bim6qjw4emork" path="res://scenes/level/avatar.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://bk4loh55qvv6k" path="res://assets/scenes/common/ContentBG1Corner.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://duh4xl4qed5xy" path="res://scenes/common_ui/buttons/light_blue.tscn" id="4"]
+[ext_resource type="Texture2D" uid="uid://sr5a4brvgrk6" path="res://assets/scenes/common/ContentBG2Corner.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://137lu17w1oi3" path="res://assets/scenes/level/MaleBaseBodyMaker.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://cn65p07wi7hhf" path="res://assets/scenes/level/maker/male/hair/faux_red.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://bcdkmq8m2obkb" path="res://assets/scenes/level/maker/male/body/forester-blue.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://c1ca3df5i3h71" path="res://assets/scenes/level/MaleBaseHeadMaker.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://b7wo4k5d4nc2p" path="res://assets/scenes/level/MaleBaseFaceMaker.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://cj6yrobjauy3n" path="res://assets/scenes/common/ButtonBGDarkGreenNoCorner.png" id="11"]
+[ext_resource type="Script" uid="uid://dcoqdsgcqobl6" path="res://addons/tattomoosa.spinner/spinner.gd" id="12"]
+[ext_resource type="PackedScene" uid="uid://dy3m5188gwoj" path="res://scenes/level/gender.tscn" id="13"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_74evv"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_e0v8x"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_uv0jv"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jkxla"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0npd4"]
+
+[sub_resource type="GDScript" id="GDScript_2cfhj"]
+script/source = "extends DefaultButton
+
+func _ready():
+	no_flip = true
+	super._ready()
+"
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0frdc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2cfhj"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sk5g3"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_exykm"]
+
+[node name="Avatar" type="NinePatchRect"]
+clip_contents = true
+custom_minimum_size = Vector2(228, 385)
+offset_right = 228.0
+offset_bottom = 385.0
+texture = ExtResource("1")
+patch_margin_left = 24
+patch_margin_top = 30
+patch_margin_right = 49
+patch_margin_bottom = 56
+script = ExtResource("2")
+
+[node name="bg" type="NinePatchRect" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(208, 322)
+layout_mode = 0
+offset_left = 10.0
+offset_top = 9.0
+offset_right = 218.0
+offset_bottom = 331.0
+texture = ExtResource("3")
+patch_margin_left = 20
+patch_margin_top = 22
+patch_margin_right = 4
+patch_margin_bottom = 7
+
+[node name="random" parent="bg" instance=ExtResource("4")]
+unique_name_in_owner = true
+show_behind_parent = false
+z_index = 1
+custom_minimum_size = Vector2(198, 34)
+layout_mode = 0
+offset_left = 5.0
+offset_top = 277.0
+offset_right = 203.0
+offset_bottom = 313.0
+theme_override_colors/font_hover_color = Color(0.117647, 0.203922, 0.278431, 1)
+theme_override_colors/font_outline_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_colors/font_color = Color(0.117647, 0.203922, 0.278431, 1)
+theme_override_colors/font_focus_color = Color(0.117647, 0.203922, 0.278431, 1)
+theme_override_colors/font_pressed_color = Color(0.117647, 0.203922, 0.278431, 1)
+theme_override_constants/outline_size = 1
+text = "ULEVEL_RANDOM"
+
+[node name="bg2" type="NinePatchRect" parent="."]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(208, 314)
+layout_mode = 0
+offset_left = 10.0
+offset_top = 9.0
+offset_right = 218.0
+offset_bottom = 323.0
+texture = ExtResource("5")
+patch_margin_left = 19
+patch_margin_top = 24
+patch_margin_right = 42
+patch_margin_bottom = 48
+
+[node name="body" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(17, 19)
+texture = ExtResource("6")
+centered = false
+vframes = 2
+
+[node name="backhair" type="Sprite2D" parent="body"]
+unique_name_in_owner = true
+show_behind_parent = true
+position = Vector2(37, 11)
+texture = ExtResource("7")
+centered = false
+
+[node name="outfit" type="Sprite2D" parent="body"]
+unique_name_in_owner = true
+texture = ExtResource("8")
+centered = false
+vframes = 2
+
+[node name="head" type="Sprite2D" parent="body"]
+unique_name_in_owner = true
+position = Vector2(71, 16)
+texture = ExtResource("9")
+centered = false
+
+[node name="arm" type="Sprite2D" parent="body"]
+unique_name_in_owner = true
+texture = ExtResource("6")
+centered = false
+vframes = 2
+frame = 1
+
+[node name="armoutfit" type="Sprite2D" parent="body"]
+unique_name_in_owner = true
+texture = ExtResource("8")
+centered = false
+vframes = 2
+frame = 1
+
+[node name="eyes" type="Sprite2D" parent="body"]
+unique_name_in_owner = true
+position = Vector2(71, 16)
+texture = ExtResource("10")
+centered = false
+hframes = 2
+
+[node name="fronthair" type="Sprite2D" parent="body"]
+unique_name_in_owner = true
+position = Vector2(36, 12)
+texture = ExtResource("7")
+centered = false
+
+[node name="save" type="Button" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+offset_left = 10.0
+offset_top = 335.0
+offset_right = 200.0
+offset_bottom = 376.0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_outline_color = Color(0.188235, 0.262745, 0, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_styles/focus = SubResource("StyleBoxEmpty_74evv")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_e0v8x")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_uv0jv")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_jkxla")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_0npd4")
+text = "ULEVEL_SAVE_CHANGES"
+flat = true
+text_overrun_behavior = 1
+script = SubResource("GDScript_2cfhj")
+metadata/_edit_group_ = true
+
+[node name="NinePatchRect" type="NinePatchRect" parent="save"]
+show_behind_parent = true
+custom_minimum_size = Vector2(190, 41)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11")
+patch_margin_left = 8
+patch_margin_right = 25
+patch_margin_bottom = 25
+
+[node name="Spinner" type="Range" parent="save"]
+_import_path = NodePath("")
+unique_name_in_owner = true
+process_mode = 0
+process_priority = 0
+process_physics_priority = 0
+process_thread_group = 0
+physics_interpolation_mode = 2
+auto_translate_mode = 0
+editor_description = ""
+visible = false
+modulate = Color(1, 1, 1, 1)
+self_modulate = Color(1, 1, 1, 1)
+show_behind_parent = false
+top_level = false
+clip_children = 0
+light_mask = 1
+visibility_layer = 1
+z_index = 0
+z_as_relative = true
+y_sort_enabled = false
+texture_filter = 0
+texture_repeat = 0
+material = null
+use_parent_material = false
+clip_contents = true
+custom_minimum_size = Vector2(16, 16)
+layout_direction = 0
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -16.0
+offset_top = -14.5
+offset_right = 16.0
+offset_bottom = 14.5
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 0.0
+scale = Vector2(1, 1)
+pivot_offset = Vector2(0, 0)
+size_flags_horizontal = 1
+size_flags_vertical = 1
+size_flags_stretch_ratio = 1.0
+localize_numeral_system = true
+tooltip_text = ""
+tooltip_auto_translate_mode = 0
+focus_neighbor_left = NodePath("")
+focus_neighbor_top = NodePath("")
+focus_neighbor_right = NodePath("")
+focus_neighbor_bottom = NodePath("")
+focus_next = NodePath("")
+focus_previous = NodePath("")
+focus_mode = 0
+mouse_filter = 0
+mouse_force_pass_scroll_events = true
+mouse_default_cursor_shape = 0
+theme = null
+theme_type_variation = &""
+min_value = 0.0
+max_value = 100.0
+step = 1.0
+value = 0.0
+exp_edit = false
+rounded = false
+allow_greater = false
+allow_lesser = false
+script = ExtResource("12")
+color_progress = Color(0.996078, 0.996078, 0.996078, 1)
+color_background = Color(0, 0, 0, 0)
+metadata/_custom_type_script = ExtResource("12")
+
+[node name="genders" type="VBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 191.0
+offset_top = 13.0
+offset_right = 223.0
+offset_bottom = 77.0
+alignment = 1
+
+[node name="male" parent="genders" instance=ExtResource("13")]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_0frdc")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_2cfhj")
+disabled = true
+
+[node name="female" parent="genders" instance=ExtResource("13")]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_sk5g3")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_exykm")
+gender = "Female"
+
+[connection signal="pressed" from="bg/random" to="." method="_on_random_pressed"]
+[connection signal="pressed" from="save" to="." method="_on_save_pressed"]

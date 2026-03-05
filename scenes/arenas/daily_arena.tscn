@@ -1,0 +1,665 @@
+[gd_scene load_steps=37 format=3 uid="uid://cc5lhgv0tp0gv"]
+
+[ext_resource type="Script" uid="uid://b3a2p6eutuwau" path="res://scenes/arenas/daily_arena.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dyjro78ibg6qw" path="res://assets/scenes/arenas/PlatinumArenaFrame.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cg76k0vgfybw4" path="res://assets/scenes/arenas/daily.jpg" id="3"]
+[ext_resource type="PackedScene" uid="uid://bdst5dhrqh7ls" path="res://scenes/battle/miscrit_sprite.tscn" id="4"]
+[ext_resource type="Shader" uid="uid://b3ikrbsm3cmuo" path="res://shaders/battle_effects/battle.gdshader" id="5"]
+[ext_resource type="Texture2D" uid="uid://d0pj7a2ldwul3" path="res://assets/scenes/common/ButtonBGDarkGreen.png" id="6"]
+[ext_resource type="PackedScene" uid="uid://dc5n4858rb2r1" path="res://scenes/arenas/platinum_arena_progress.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://biwfupci7ogut" path="res://scenes/common_ui/buttons/light_green.tscn" id="8"]
+[ext_resource type="Texture2D" uid="uid://byuxvb8k8mwrq" path="res://assets/scenes/common/currency_platinum.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://cn4ruig3c28yt" path="res://assets/scenes/arenas/PlatinumArenaJoinButtonBG.png" id="10"]
+[ext_resource type="Script" uid="uid://boroxfhyoqnkp" path="res://scenes/common_ui/buttons/default_texture_button.gd" id="11"]
+[ext_resource type="PackedScene" uid="uid://drhjoj51kpeqe" path="res://scenes/common_ui/buttons/close_button.tscn" id="12"]
+[ext_resource type="Script" uid="uid://ddg051ir4e0ba" path="res://scenes/common_ui/buttons/default_button.gd" id="13"]
+[ext_resource type="Texture2D" uid="uid://c0nle427mw5ou" path="res://assets/scenes/arenas/ButtonBGGoldTall.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://j7u23d1evgba" path="res://assets/scenes/arenas/BattleArenaRankLeaderboard.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://b0pbusw3hjdt2" path="res://assets/scenes/common/ButtonBGDarkLightBlue3Corner.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://bxha6jopsuqb0" path="res://assets/scenes/common/ContentBGDark3Corner.png" id="17"]
+[ext_resource type="PackedScene" uid="uid://d014hoev28434" path="res://scenes/arenas/daily_arena_reward.tscn" id="18"]
+[ext_resource type="Texture2D" uid="uid://mfjmrg6fspq4" path="res://assets/scenes/common/ContentBGDarker.png" id="19"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_l5qcx"]
+shader = ExtResource("5")
+shader_parameter/overlay_image = null
+shader_parameter/transparency = 0.0
+shader_parameter/offset = Vector2(0, 0)
+shader_parameter/rotation = 0.0
+shader_parameter/blurs = Vector2(0.01, 0.01)
+shader_parameter/overlay_scale = Vector2(1, 1)
+shader_parameter/disable_tiling = false
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ip7vv"]
+content_margin_left = 5.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_n7snt"]
+content_margin_left = 5.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jeidu"]
+content_margin_left = 5.0
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_msaxy"]
+content_margin_left = 5.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7hrsg"]
+content_margin_left = 5.0
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_iy6kw"]
+content_margin_left = 5.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hp17i"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rmlnm"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rj3yn"]
+content_margin_left = 1.0
+content_margin_top = 1.0
+content_margin_right = 1.0
+content_margin_bottom = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wmmn6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_erkg2"]
+content_margin_left = 1.0
+content_margin_top = 1.0
+content_margin_right = 1.0
+content_margin_bottom = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_udebu"]
+
+[sub_resource type="Animation" id="Animation_qtk6d"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("popup/join:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(176, 366)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("popup/instant_heal:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(188, 373)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("popup/instant_heal:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_45uja"]
+resource_name = "heal_needed"
+length = 0.3
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("popup/join:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(0.5, 2),
+"update": 0,
+"values": [Vector2(176, 366), Vector2(233, 366)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("popup/instant_heal:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(0.5, 2),
+"update": 0,
+"values": [Vector2(188, 373), Vector2(133, 373)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("popup/instant_heal:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_t2cyq"]
+resource_name = "heal_needed_hide"
+length = 0.3
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("popup/join:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(2, 0.5),
+"update": 0,
+"values": [Vector2(233, 366), Vector2(176, 366)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("popup/instant_heal:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(2, 0.5),
+"update": 0,
+"values": [Vector2(133, 373), Vector2(188, 373)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("popup/instant_heal:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.3),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_t2cyq"]
+_data = {
+&"RESET": SubResource("Animation_qtk6d"),
+&"heal_needed": SubResource("Animation_45uja"),
+&"heal_needed_hide": SubResource("Animation_t2cyq")
+}
+
+[node name="DailyArena" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.333333)
+
+[node name="popup" type="NinePatchRect" parent="bg"]
+unique_name_in_owner = true
+top_level = true
+custom_minimum_size = Vector2(672, 568)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -336.0
+offset_top = -284.0
+offset_right = 336.0
+offset_bottom = 284.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+texture = ExtResource("2")
+patch_margin_left = 79
+patch_margin_top = 99
+patch_margin_right = 79
+patch_margin_bottom = 15
+
+[node name="arena_bg" type="TextureRect" parent="bg/popup"]
+unique_name_in_owner = true
+show_behind_parent = true
+clip_contents = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -326.0
+offset_top = -254.0
+offset_right = 326.0
+offset_bottom = 274.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3")
+
+[node name="miscrit_node3" type="Node2D" parent="bg/popup/arena_bg"]
+unique_name_in_owner = true
+position = Vector2(422, 306)
+
+[node name="miscrit3" parent="bg/popup/arena_bg/miscrit_node3" instance=ExtResource("4")]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_l5qcx")
+position = Vector2(-2, 4)
+texture = null
+skip = true
+max_height = 223
+
+[node name="miscrit_node2" type="Node2D" parent="bg/popup/arena_bg"]
+unique_name_in_owner = true
+position = Vector2(240, 310)
+
+[node name="miscrit2" parent="bg/popup/arena_bg/miscrit_node2" instance=ExtResource("4")]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_l5qcx")
+position = Vector2(-1, -2)
+texture = null
+offset = Vector2(0, 0)
+flip_h = true
+skip = true
+max_height = 223
+
+[node name="miscrit_node1" type="Node2D" parent="bg/popup/arena_bg"]
+unique_name_in_owner = true
+position = Vector2(90, 351)
+
+[node name="miscrit1" parent="bg/popup/arena_bg/miscrit_node1" instance=ExtResource("4")]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_l5qcx")
+position = Vector2(0, 1)
+texture = null
+offset = Vector2(0, 0)
+flip_h = true
+skip = true
+max_height = 270
+
+[node name="miscrit_node4" type="Node2D" parent="bg/popup/arena_bg"]
+unique_name_in_owner = true
+position = Vector2(570, 352)
+
+[node name="miscrit4" parent="bg/popup/arena_bg/miscrit_node4" instance=ExtResource("4")]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_l5qcx")
+position = Vector2(0, -1)
+texture = null
+skip = true
+max_height = 270
+
+[node name="title" type="NinePatchRect" parent="bg/popup"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 6.0
+offset_top = -34.0
+offset_right = 352.0
+offset_bottom = 26.0
+texture = ExtResource("6")
+patch_margin_left = 6
+patch_margin_top = 7
+patch_margin_right = 6
+patch_margin_bottom = 7
+
+[node name="title_text" type="Label" parent="bg/popup/title"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 345.0
+offset_bottom = 42.0
+theme_override_colors/font_outline_color = Color(0.188235, 0.262745, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 18
+text = "UDAILY_ARENA_HEADER"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="header" type="Control" parent="bg/popup"]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="bg/popup/header"]
+layout_mode = 0
+offset_left = 115.0
+offset_top = 16.0
+offset_right = 474.0
+offset_bottom = 45.0
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 23
+text = "UDAILY_ARENA_WIN_TODAYS_MISCRIT"
+horizontal_alignment = 1
+text_overrun_behavior = 1
+
+[node name="progress" parent="bg/popup/header" instance=ExtResource("7")]
+unique_name_in_owner = true
+offset_left = 113.0
+offset_top = 47.0
+offset_right = 473.0
+offset_bottom = 83.0
+max_value = 5
+
+[node name="reward_bg" type="ColorRect" parent="bg/popup/header"]
+custom_minimum_size = Vector2(54, 54)
+layout_mode = 0
+offset_left = 491.0
+offset_top = 19.0
+offset_right = 545.0
+offset_bottom = 73.0
+color = Color(0.138501, 0.200806, 0.250338, 1)
+
+[node name="avatar" type="TextureRect" parent="bg/popup/header/reward_bg"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 3
+
+[node name="instant_heal" parent="bg/popup" instance=ExtResource("8")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 188.0
+offset_top = 373.0
+offset_right = 318.0
+offset_bottom = 401.0
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ip7vv")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_n7snt")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_jeidu")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_msaxy")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_7hrsg")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_iy6kw")
+text = ""
+currency = "platinum"
+tooltip = "GINSTANT_HEAL_TOOLTIP"
+
+[node name="text" type="Label" parent="bg/popup/instant_heal"]
+layout_mode = 0
+offset_left = 11.0
+offset_top = 2.0
+offset_right = 102.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_colors/font_outline_color = Color(0.188235, 0.262745, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 11
+text = "GINSTANT_HEAL"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="TextureRect" type="TextureRect" parent="bg/popup/instant_heal"]
+layout_mode = 0
+offset_left = -10.0
+offset_top = 9.0
+offset_right = 27.0
+offset_bottom = 39.0
+scale = Vector2(0.66, 0.66)
+texture = ExtResource("9")
+
+[node name="join" type="TextureButton" parent="bg/popup"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 176.0
+offset_top = 366.0
+offset_right = 495.0
+offset_bottom = 408.0
+texture_normal = ExtResource("10")
+script = ExtResource("11")
+metadata/_custom_type_script = ExtResource("11")
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="bg/popup/join"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(0.113725, 0.113725, 0.580392, 1)
+theme_override_constants/outline_size = 7
+theme_override_font_sizes/font_size = 19
+text = "UDAILY_ARENA_JOIN_DAILY_ARENA"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="close" parent="bg/popup" instance=ExtResource("12")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 644.0
+offset_top = -21.0
+offset_right = 691.0
+offset_bottom = 30.0
+
+[node name="leaderboard" type="Button" parent="bg/popup"]
+show_behind_parent = true
+custom_minimum_size = Vector2(190, 67)
+layout_mode = 0
+offset_left = 403.0
+offset_top = 70.0
+offset_right = 593.0
+offset_bottom = 137.0
+theme_override_styles/focus = SubResource("StyleBoxEmpty_hp17i")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_rmlnm")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_rj3yn")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_wmmn6")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_erkg2")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_udebu")
+flat = true
+script = ExtResource("13")
+metadata/_custom_type_script = ExtResource("13")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="bg/popup/leaderboard"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("14")
+patch_margin_left = 7
+patch_margin_top = 7
+patch_margin_right = 7
+patch_margin_bottom = 7
+
+[node name="TextureRect" type="TextureRect" parent="bg/popup/leaderboard"]
+layout_mode = 2
+offset_left = 6.0
+offset_top = 29.0
+offset_right = 35.0
+offset_bottom = 61.0
+texture = ExtResource("15")
+stretch_mode = 2
+
+[node name="Label" type="Label" parent="bg/popup/leaderboard"]
+layout_mode = 2
+offset_left = 39.0
+offset_top = 37.0
+offset_right = 187.0
+offset_bottom = 55.0
+theme_override_colors/font_outline_color = Color(0.490196, 0.356863, 0.0313726, 1)
+theme_override_font_sizes/font_size = 14
+text = "UARENA_VIEW_LB"
+horizontal_alignment = 1
+text_overrun_behavior = 1
+
+[node name="timerbg" type="NinePatchRect" parent="bg/popup"]
+unique_name_in_owner = true
+visible = false
+show_behind_parent = true
+custom_minimum_size = Vector2(190, 67)
+layout_mode = 0
+offset_left = 94.0
+offset_top = 71.0
+offset_right = 284.0
+offset_bottom = 138.0
+texture = ExtResource("14")
+patch_margin_left = 7
+patch_margin_top = 7
+patch_margin_right = 7
+patch_margin_bottom = 7
+
+[node name="time_left" type="Label" parent="bg/popup/timerbg"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2.0
+offset_top = 29.0
+offset_right = 188.0
+offset_bottom = 62.0
+theme_override_colors/font_outline_color = Color(0.490196, 0.356863, 0.0313726, 1)
+theme_override_font_sizes/font_size = 17
+text = "Resets in 01:01:33"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="timer" type="Timer" parent="bg/popup"]
+unique_name_in_owner = true
+
+[node name="info" type="NinePatchRect" parent="bg/popup"]
+custom_minimum_size = Vector2(405, 123)
+layout_mode = 0
+offset_left = 134.0
+offset_top = 419.0
+offset_right = 539.0
+offset_bottom = 542.0
+texture = ExtResource("16")
+patch_margin_left = 26
+patch_margin_top = 23
+patch_margin_right = 8
+patch_margin_bottom = 11
+
+[node name="bg" type="NinePatchRect" parent="bg/popup/info"]
+custom_minimum_size = Vector2(391, 107)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -195.5
+offset_top = -53.5
+offset_right = 195.5
+offset_bottom = 53.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("17")
+patch_margin_left = 16
+patch_margin_top = 15
+patch_margin_right = 5
+patch_margin_bottom = 6
+
+[node name="bonus_text" type="Label" parent="bg/popup/info"]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 21.0
+offset_right = 193.0
+offset_bottom = 42.0
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 16
+text = "UDAILY_ARENA_WIN_ITEMS"
+horizontal_alignment = 1
+text_overrun_behavior = 1
+
+[node name="streak_text" type="Label" parent="bg/popup/info"]
+layout_mode = 0
+offset_left = 180.0
+offset_top = 21.0
+offset_right = 381.0
+offset_bottom = 42.0
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 16
+text = "UDAILY_ARENA_YESTERDAYS_MISCRIT"
+horizontal_alignment = 1
+text_overrun_behavior = 1
+
+[node name="potions" type="HBoxContainer" parent="bg/popup/info"]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 52.0
+offset_right = 202.0
+offset_bottom = 107.0
+theme_override_constants/separation = 30
+alignment = 1
+
+[node name="reward1" parent="bg/popup/info/potions" instance=ExtResource("18")]
+unique_name_in_owner = true
+layout_mode = 2
+wins = 1
+
+[node name="reward3" parent="bg/popup/info/potions" instance=ExtResource("18")]
+unique_name_in_owner = true
+layout_mode = 2
+wins = 3
+
+[node name="reward_bg" type="NinePatchRect" parent="bg/popup/info"]
+custom_minimum_size = Vector2(56, 61)
+layout_mode = 0
+offset_left = 255.0
+offset_top = 44.0
+offset_right = 311.0
+offset_bottom = 105.0
+texture = ExtResource("19")
+patch_margin_left = 2
+patch_margin_top = 4
+patch_margin_right = 2
+patch_margin_bottom = 5
+
+[node name="rewardimg" type="TextureRect" parent="bg/popup/info/reward_bg"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 3
+
+[node name="animation" type="AnimationPlayer" parent="bg"]
+unique_name_in_owner = true
+libraries = {
+&"": SubResource("AnimationLibrary_t2cyq")
+}
+
+[node name="mtimer" type="Timer" parent="bg"]
+unique_name_in_owner = true
+one_shot = true
+
+[connection signal="pressed" from="bg/popup/instant_heal" to="." method="_on_instant_heal_pressed"]
+[connection signal="pressed" from="bg/popup/join" to="." method="_on_join_pressed"]
+[connection signal="pressed" from="bg/popup/close" to="." method="_on_close_pressed"]
+[connection signal="pressed" from="bg/popup/leaderboard" to="." method="_on_leaderboard_pressed"]
+[connection signal="timeout" from="bg/popup/timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="bg/mtimer" to="." method="_on_mtimer_timeout"]

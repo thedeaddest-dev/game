@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://ccylxwxlf2ar5"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://x8ntw7xj4g3w" path="res://assets/scenes/world/locations/rainforest/objects/jungle_grass06.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(0, -55)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-109, -35, 0, 26, 117, -40, 97, -116, -95, -107)

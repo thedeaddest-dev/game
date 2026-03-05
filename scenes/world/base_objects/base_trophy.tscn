@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://c0bcrtaw7a6lc"]
+
+[ext_resource type="Script" uid="uid://ir3thvjnmjh8" path="res://scenes/world/base_objects/base_trophy.gd" id="1"]
+
+[node name="BaseObject" type="Node2D"]
+script = ExtResource("1")
+
+[node name="trophy" type="Sprite2D" parent="."]
+position = Vector2(0, -30)

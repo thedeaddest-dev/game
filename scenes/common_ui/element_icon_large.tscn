@@ -1,0 +1,35 @@
+[gd_scene load_steps=4 format=3 uid="uid://di5npfs1t7h2c"]
+
+[ext_resource type="Texture2D" uid="uid://bnkuhsl8jsady" path="res://assets/scenes/common/elements/large/fire.png" id="1"]
+[ext_resource type="Script" uid="uid://b8obs8dxqiwcj" path="res://scenes/common_ui/element_icon_large.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://cw32qdaahek40" path="res://assets/scenes/miscripedia/BigIcontainer.png" id="3"]
+
+[node name="element_icon_large" type="TextureRect"]
+anchor_left = 0.011
+anchor_top = 0.02
+anchor_right = 0.011
+anchor_bottom = 0.02
+offset_left = -12.672
+offset_top = -12.96
+offset_right = 40.328
+offset_bottom = 40.04
+size_flags_horizontal = 4
+texture = ExtResource("1")
+script = ExtResource("2")
+
+[node name="border" type="TextureRect" parent="."]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -28.0
+offset_top = -28.0
+offset_right = 28.0
+offset_bottom = 28.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(20, 20)
+texture = ExtResource("3")

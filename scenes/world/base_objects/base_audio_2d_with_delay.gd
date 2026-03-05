@@ -1,0 +1,19 @@
+extends Node2D
+
+
+
+func _ready() -> void :
+    set_process(false)
+    set_physics_process(false)
+
+
+    set_process_internal(false)
+    set_physics_process_internal(false)
+    set_process_shortcut_input(false)
+    set_process_unhandled_input(false)
+    set_process_unhandled_key_input(false)
+    set_process_input(false)
+
+    var time = randf_range(1, 3) ** 2 / 2
+    await get_tree().create_timer(time).timeout
+    self.playing = true

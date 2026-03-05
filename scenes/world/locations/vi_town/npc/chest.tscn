@@ -1,0 +1,85 @@
+[gd_scene load_steps=9 format=3 uid="uid://c357b86btm0yr"]
+
+[ext_resource type="PackedScene" uid="uid://bx4taj8uus2ov" path="res://scenes/world/base_objects/base_npc.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://b06ttl23sxybl" path="res://assets/scenes/world/locations/vi_town/npc/chest_closed.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://btpire88tlblu" path="res://assets/scenes/world/locations/vi_town/npc/chest_open.png" id="3"]
+[ext_resource type="Script" uid="uid://d4et0jbxd37oa" path="res://scenes/world/locations/vi_town/npc/chest.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://lyymu5cs7uma" path="res://assets/scenes/world/locations/vi_town/npc/chest_open_glow.png" id="5"]
+
+[sub_resource type="Animation" id="Animation_cj86q"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("glow:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0.5)]
+}
+
+[sub_resource type="Animation" id="Animation_wlkhx"]
+resource_name = "idle"
+length = 3.0
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("glow:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0.7), Color(1, 1, 1, 0.1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_1dsec"]
+_data = {
+&"RESET": SubResource("Animation_cj86q"),
+&"idle": SubResource("Animation_wlkhx")
+}
+
+[node name="base_npc" instance=ExtResource("1")]
+display_text = "VI Community Chest"
+npc_dialogue_name = "VI Community Chest"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(0, -20)
+texture = ExtResource("2")
+
+[node name="chest" type="Sprite2D" parent="." index="1"]
+visible = false
+position = Vector2(0, -33.5)
+texture = ExtResource("3")
+script = ExtResource("4")
+
+[node name="glow" type="Sprite2D" parent="chest" index="0"]
+modulate = Color(1, 1, 1, 0.5)
+position = Vector2(-2, -81.5)
+texture = ExtResource("5")
+
+[node name="check" type="Timer" parent="chest" index="1"]
+autostart = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="chest" index="2"]
+libraries = {
+&"": SubResource("AnimationLibrary_1dsec")
+}
+autoplay = "idle"
+
+[node name="polygon" parent="." index="2"]
+offset_left = -63.0
+offset_top = -116.0
+offset_right = 60.0
+offset_bottom = -1.0
+
+[node name="target" parent="." index="3"]
+position = Vector2(0, 58)
+
+[connection signal="timeout" from="chest/check" to="chest" method="_on_check_timeout"]

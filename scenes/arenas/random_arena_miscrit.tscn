@@ -1,0 +1,118 @@
+[gd_scene load_steps=11 format=3 uid="uid://bvog3lx1ykndv"]
+
+[ext_resource type="Script" uid="uid://bvhbdsg5hus7h" path="res://scenes/arenas/random_arena_miscrit.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cdlohq4gbshfd" path="res://assets/scenes/miscripedia/MiscritUnknown.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://fjmxrjtr7hu2" path="res://assets/scenes/common/rarity/Epic.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://n7pngkilka1a" path="res://assets/scenes/arenas/close_2.png" id="4"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xg8ad"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_e1gfh"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_t3rti"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wesbw"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_251io"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4h0r1"]
+
+[node name="RandomArenaMiscrit" type="Button"]
+custom_minimum_size = Vector2(56, 56)
+offset_right = 8.0
+offset_bottom = 8.0
+mouse_filter = 1
+mouse_default_cursor_shape = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_xg8ad")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_e1gfh")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_t3rti")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_wesbw")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_251io")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4h0r1")
+flat = true
+script = ExtResource("1")
+
+[node name="bg" type="ColorRect" parent="."]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 0
+offset_right = 52.0
+offset_bottom = 52.0
+mouse_filter = 1
+color = Color(0.113725, 0.2, 0.278431, 1)
+
+[node name="avatar" type="TextureRect" parent="bg"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -25.0
+offset_top = -25.0
+offset_right = 25.0
+offset_bottom = 25.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+
+[node name="rarity" type="TextureRect" parent="bg/avatar"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3")
+
+[node name="selected" type="ColorRect" parent="bg"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -25.0
+offset_top = -25.0
+offset_right = 25.0
+offset_bottom = 25.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+color = Color(0, 0, 0, 0.509804)
+
+[node name="cross" type="Control" parent="bg"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="bg/cross"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -28.0
+offset_top = -29.0
+offset_right = 28.0
+offset_bottom = 28.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4")
+expand_mode = 1
+
+[connection signal="button_down" from="." to="." method="_on_button_down"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

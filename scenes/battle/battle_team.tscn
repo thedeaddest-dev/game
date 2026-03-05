@@ -1,0 +1,152 @@
+[gd_scene load_steps=13 format=3 uid="uid://dknnvugf4q6re"]
+
+[ext_resource type="Script" uid="uid://dxtbbjvl2j0a5" path="res://scenes/battle/battle_team.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cp7ewx182jm6d" path="res://assets/scenes/battle/v2/BenchedPanelSmall.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://tkridjctieop" path="res://scenes/battle/benched_miscrit_large.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://dcw2hxk7wxfg6" path="res://scenes/battle/benched_miscrit_small.tscn" id="4"]
+[ext_resource type="Texture2D" uid="uid://bp6cssq4g6yi6" path="res://assets/scenes/battle/v2/ArrowBase.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://dek7bwdlvpajp" path="res://assets/scenes/battle/v2/ArrowDirectionRight.png" id="6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ykabm"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hsolc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rkfy0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_lml1r"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pcp6x"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dfhtf"]
+
+[node name="BattleTeam" type="Control"]
+custom_minimum_size = Vector2(216, 197)
+layout_direction = 2
+layout_mode = 3
+anchors_preset = 0
+offset_right = 216.0
+offset_bottom = 217.0
+script = ExtResource("1")
+
+[node name="bg" type="NinePatchRect" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 216)
+layout_mode = 0
+offset_right = 76.0
+offset_bottom = 216.0
+texture = ExtResource("2")
+patch_margin_left = 10
+patch_margin_top = 10
+patch_margin_right = 10
+patch_margin_bottom = 10
+
+[node name="large" type="VBoxContainer" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 7.0
+offset_top = 9.0
+offset_right = 215.0
+offset_bottom = 207.0
+theme_override_constants/separation = 4
+
+[node name="BenchedMiscritLarge" parent="large" instance=ExtResource("3")]
+layout_mode = 2
+
+[node name="BenchedMiscritLarge2" parent="large" instance=ExtResource("3")]
+layout_mode = 2
+
+[node name="BenchedMiscritLarge3" parent="large" instance=ExtResource("3")]
+layout_mode = 2
+
+[node name="small" type="VBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 72.0
+offset_bottom = 212.0
+theme_override_constants/separation = 4
+
+[node name="BenchedMiscritSmall" parent="small" instance=ExtResource("4")]
+layout_mode = 2
+
+[node name="BenchedMiscritSmall2" parent="small" instance=ExtResource("4")]
+layout_mode = 2
+
+[node name="BenchedMiscritSmall3" parent="small" instance=ExtResource("4")]
+layout_mode = 2
+
+[node name="arrow" type="TextureButton" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 78.0
+offset_top = 69.0
+offset_right = 100.0
+offset_bottom = 149.0
+mouse_filter = 1
+mouse_force_pass_scroll_events = false
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("5")
+
+[node name="direction" type="TextureRect" parent="arrow"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -5.0
+offset_top = -7.5
+offset_right = 1.0
+offset_bottom = 7.5
+grow_horizontal = 2
+grow_vertical = 2
+mouse_default_cursor_shape = 2
+texture = ExtResource("6")
+stretch_mode = 2
+
+[node name="touch" type="Button" parent="."]
+unique_name_in_owner = true
+visible = false
+modulate = Color(0.140447, 0.140447, 0.140447, 1)
+layout_mode = 0
+offset_left = 71.0
+offset_top = 64.0
+offset_right = 121.0
+offset_bottom = 153.0
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ykabm")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_hsolc")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_rkfy0")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_lml1r")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_pcp6x")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_dfhtf")
+flat = true
+
+[node name="timer" type="Timer" parent="."]
+unique_name_in_owner = true
+
+[node name="small_block" type="Control" parent="."]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 0
+offset_left = -10.0
+offset_top = 7.0
+offset_right = 73.0
+offset_bottom = 208.0
+
+[node name="large_block" type="Control" parent="."]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 0
+offset_left = -10.0
+offset_top = 7.0
+offset_right = 217.0
+offset_bottom = 208.0
+
+[connection signal="mouse_entered" from="arrow" to="." method="_on_arrow_mouse_entered"]
+[connection signal="mouse_exited" from="arrow" to="." method="_on_arrow_mouse_exited"]
+[connection signal="pressed" from="arrow" to="." method="_on_arrow_pressed"]
+[connection signal="pressed" from="touch" to="." method="_on_touch_pressed"]
+[connection signal="timeout" from="timer" to="." method="_on_timer_timeout"]

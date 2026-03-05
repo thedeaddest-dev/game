@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://bg854vm72nvkn"]
+
+[ext_resource type="Texture2D" uid="uid://cgc23ylc1auqf" path="res://assets/scenes/world/tiles/common/borders/beach-fence3.png" id="1"]
+
+[node name="object" type="Node2D"]
+
+[node name="sprite" type="Sprite2D" parent="."]
+position = Vector2(3, -27)
+texture = ExtResource("1")

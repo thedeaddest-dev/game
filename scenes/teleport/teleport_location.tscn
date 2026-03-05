@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://opgnfiairsxm"]
+
+[ext_resource type="Texture2D" uid="uid://wrag8beyc8n0" path="res://assets/scenes/teleport/sunfall_kingdom/sunfall_village.png" id="1"]
+[ext_resource type="Script" uid="uid://bv8x51uogcerc" path="res://scenes/teleport/teleport_location.gd" id="2"]
+
+[node name="Location" type="TextureButton"]
+custom_minimum_size = Vector2(70, 70)
+offset_right = 30.0
+offset_bottom = 30.0
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("1")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("2")
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
+[connection signal="pressed" from="." to="." method="_on_pressed"]

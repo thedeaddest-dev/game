@@ -1,0 +1,25 @@
+[gd_scene load_steps=3 format=3 uid="uid://dh38lsqxva6da"]
+
+[ext_resource type="PackedScene" uid="uid://br1bub8haf53n" path="res://scenes/world/base_objects/base_guard.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://d4iqhqo85s1bf" path="res://assets/scenes/world/npc/guard_temple.png" id="2"]
+
+[node name="base_guard" instance=ExtResource("1")]
+display_text = "Temple Guard"
+npc_dialogue_name = "Temple Guard"
+requirement = "water_elementum"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-4, -68)
+texture = ExtResource("2")
+
+[node name="polygon" parent="." index="1"]
+offset_left = -29.0
+offset_top = -145.0
+offset_right = 26.0
+offset_bottom = 8.0
+
+[node name="target" parent="." index="2"]
+position = Vector2(-26, 18)
+
+[node name="player_detector" parent="." index="3"]
+polygon = PackedVector2Array(10, 20, 100, 83, 115, 66, 29, 9)

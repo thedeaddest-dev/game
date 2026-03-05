@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://c1cha2q000pnp"]
+
+[ext_resource type="PackedScene" uid="uid://ctbhi48oij744" path="res://scenes/world/base_objects/base_object_not_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://by66qbkf8bn5j" path="res://assets/scenes/world/locations/common/interiors/portion_shelves.png" id="2"]
+
+[node name="object" instance=ExtResource("1")]
+
+[node name="sprite" parent="." index="0"]
+position = Vector2(1, -12)
+texture = ExtResource("2")

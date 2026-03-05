@@ -1,0 +1,127 @@
+[gd_scene load_steps=7 format=3 uid="uid://c4g2wpv1fcg4t"]
+
+[ext_resource type="Texture2D" uid="uid://cpe8rntt7h5j0" path="res://assets/scenes/tournament/InnerButton.png" id="1"]
+[ext_resource type="Script" uid="uid://bjrga1bghs83b" path="res://scenes/tournament/tournament_card.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://cw3rb4bxv8bk5" path="res://assets/scenes/arenas/medal_1.png" id="3"]
+[ext_resource type="Script" uid="uid://baffx0iqnp4pl" path="res://singletons/autosizer.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://c2lv1qv7kcr1b" path="res://assets/scenes/main_ui/siloption_2.png" id="5"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qesx8"]
+bg_color = Color(0.113725, 0.2, 0.278431, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[node name="TournamentCard" type="NinePatchRect"]
+custom_minimum_size = Vector2(442, 46)
+offset_right = 488.0
+offset_bottom = 46.0
+mouse_filter = 1
+mouse_default_cursor_shape = 2
+texture = ExtResource("1")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+script = ExtResource("2")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 9.0
+offset_top = 4.0
+offset_right = -4.0
+offset_bottom = -6.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="medal" type="TextureRect" parent="HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture = ExtResource("3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="rankbg" type="Panel" parent="HBoxContainer"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+size_flags_horizontal = 5
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_qesx8")
+
+[node name="rank" type="Label" parent="HBoxContainer/rankbg"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 1.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 10
+text = "100"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("4")
+max_font_size = 12
+max_width = 24
+max_height = 24
+max_lines = 1
+metadata/_custom_type_script = ExtResource("4")
+
+[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer"]
+custom_minimum_size = Vector2(40, 20)
+layout_mode = 2
+
+[node name="avatar" type="TextureRect" parent="HBoxContainer/MarginContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("5")
+expand_mode = 1
+
+[node name="name" type="Label" parent="HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(210, 25)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.138501, 0.200806, 0.250338, 1)
+theme_override_constants/outline_size = 0
+text = "Minato Namikaze"
+vertical_alignment = 2
+text_overrun_behavior = 3
+script = ExtResource("4")
+metadata/_custom_type_script = ExtResource("4")
+
+[node name="record" type="Label" parent="HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 25)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.258824, 0.341176, 0.423529, 1)
+theme_override_constants/outline_size = 0
+text = "100-20"
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="points" type="Label" parent="HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 25)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.258824, 0.341176, 0.423529, 1)
+theme_override_constants/outline_size = 0
+text = "1234"
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

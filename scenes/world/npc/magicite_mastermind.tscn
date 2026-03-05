@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://dvnhpgpch8amq"]
+
+[ext_resource type="PackedScene" uid="uid://c3lbf0sorwb4s" path="res://scenes/world/base_objects/base_magicite_npc.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://b00qhs3viwtwn" path="res://assets/scenes/world/npc/magicite_mastermind.png" id="2"]
+
+[node name="magicite_mastermind" instance=ExtResource("1")]
+display_text = "Magicite Mastermind"
+npc_dialogue_name = "Magicite Mastermind"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(7, -77)
+texture = ExtResource("2")
+
+[node name="player_detector" parent="." index="1"]
+position = Vector2(33, -32)
+polygon = PackedVector2Array(-126, -14, 80, 80, 86, 68, -114, -24)
+
+[node name="target" parent="." index="3"]
+position = Vector2(54, -47)

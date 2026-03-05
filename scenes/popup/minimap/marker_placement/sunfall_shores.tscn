@@ -1,0 +1,48 @@
+[gd_scene load_steps=2 format=3 uid="uid://c6qwogk4dl38x"]
+
+[ext_resource type="PackedScene" uid="uid://umk027unnk0o" path="res://scenes/popup/minimap/marker.tscn" id="1"]
+
+[node name="sunfall_shores" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="marker" parent="." instance=ExtResource("1")]
+layout_mode = 0
+offset_left = 378.0
+offset_top = 97.0
+offset_right = 409.0
+offset_bottom = 150.0
+area = 1
+location = "Sunfall Shores"
+
+[node name="marker2" parent="." instance=ExtResource("1")]
+layout_mode = 0
+offset_left = 253.0
+offset_top = 123.0
+offset_right = 284.0
+offset_bottom = 176.0
+area = 2
+location = "Sunfall Shores"
+
+[node name="marker3" parent="." instance=ExtResource("1")]
+layout_mode = 0
+offset_left = 275.0
+offset_top = 206.0
+offset_right = 306.0
+offset_bottom = 259.0
+area = 3
+location = "Sunfall Shores"
+
+[node name="marker4" parent="." instance=ExtResource("1")]
+layout_mode = 0
+offset_left = 439.0
+offset_top = 265.0
+offset_right = 470.0
+offset_bottom = 318.0
+area = 4
+location = "Sunfall Shores"

@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://bcgnn5wsd203v"]
+
+[ext_resource type="PackedScene" uid="uid://bx4taj8uus2ov" path="res://scenes/world/base_objects/base_npc.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://b30bs4i4eljd4" path="res://assets/scenes/world/npc/vi_arena_girl.png" id="2"]
+
+[node name="base_npc" instance=ExtResource("1")]
+display_text = "Battle Arena Master"
+npc_dialogue_name = "VI Battle Arena Master"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(2, -58)
+texture = ExtResource("2")
+
+[node name="polygon" parent="." index="1"]
+offset_left = -22.0
+offset_top = -127.0
+offset_right = 25.0
+offset_bottom = 11.0
+
+[node name="target" parent="." index="2"]
+position = Vector2(-28, 18)

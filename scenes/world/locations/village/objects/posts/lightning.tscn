@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3 uid="uid://lgex5sbrjku2"]
+
+[ext_resource type="PackedScene" uid="uid://dfe36tnbgx64p" path="res://scenes/world/base_objects/base_post.tscn" id="1"]
+
+[node name="lightning" instance=ExtResource("1")]
+
+[node name="element" parent="post" index="0"]
+unique_name_in_owner = true
+visible = false
+animation = &"lightning"
+autoplay = "lightning"
+frame_progress = 0.0

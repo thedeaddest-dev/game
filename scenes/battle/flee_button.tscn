@@ -1,0 +1,56 @@
+[gd_scene load_steps=9 format=3 uid="uid://h2rsewxlh1a0"]
+
+[ext_resource type="Script" uid="uid://cy8euoaf4q8s1" path="res://scenes/battle/flee_button.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://2el5i87r04ma" path="res://assets/scenes/battle/v2/runButton.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bpbfvf1t3r3a0" path="res://assets/scenes/battle/v2/iconflee.png" id="3"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jpu26"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jt1lf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_o1bql"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5oy2p"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ka4hx"]
+
+[node name="FleeButton" type="Button"]
+custom_minimum_size = Vector2(48, 64)
+theme_override_styles/focus = SubResource("StyleBoxEmpty_jpu26")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_jt1lf")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_o1bql")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_5oy2p")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ka4hx")
+flat = true
+script = ExtResource("1")
+tooltip = "Run Away"
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -16.0
+offset_top = -21.0
+offset_right = 16.0
+offset_bottom = 21.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3")
+expand_mode = 1
+stretch_mode = 5

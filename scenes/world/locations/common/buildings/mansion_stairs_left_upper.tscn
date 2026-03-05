@@ -1,0 +1,24 @@
+[gd_scene load_steps=3 format=3 uid="uid://b8b1exb1u3c8v"]
+
+[ext_resource type="PackedScene" uid="uid://c5xreyuepkjrc" path="res://scenes/world/base_objects/base_building.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://21mg6jgk5ltk" path="res://assets/scenes/world/locations/common/buildings/mansion_stairs_left.png" id="2"]
+
+[node name="mansion" instance=ExtResource("1")]
+display_text = "1st floor"
+location = "mansion"
+area = 2
+spawn_point = "floor2"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-29, -117)
+texture = ExtResource("2")
+
+[node name="Marker2D" parent="." index="1"]
+position = Vector2(-238, -343)
+
+[node name="capture_mouse" parent="." index="2"]
+offset_left = -284.0
+offset_top = -270.0
+offset_right = -24.0
+offset_bottom = 266.0
+rotation = -0.61919

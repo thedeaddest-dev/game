@@ -1,0 +1,1034 @@
+{
+ "abomino": {
+  "x": 0.0,
+  "y": 6.0
+ },
+ "airyn": {
+  "x": -35.0,
+  "y": 0.0
+ },
+ "alionyx": {
+  "x": 21.0,
+  "y": 8.0
+ },
+ "ancestrike": {
+  "x": -26.0,
+  "y": 0.0
+ },
+ "antennious": {
+  "x": -33.0,
+  "y": 23.0
+ },
+ "aquine": {
+  "x": -35.0,
+  "y": 14.0
+ },
+ "avior": {
+  "x": -10.0,
+  "y": 9.0
+ },
+ "beastle": {
+  "x": 0.0,
+  "y": 12.0
+ },
+ "bezoar": {
+  "x": 20.0,
+  "y": 3.0
+ },
+ "bifurcrystal": {
+  "x": 0.0,
+  "y": 20.0
+ },
+ "blighted_airyn": {
+  "x": -65.0,
+  "y": 0.0
+ },
+ "blighted_fairyblossom": {
+  "x": -45.0,
+  "y": 0.0
+ },
+ "blowhemoth": {
+  "x": -30.0,
+  "y": 0.0
+ },
+ "byakkoma": {
+  "x": 0.0,
+  "y": 14.0
+ },
+ "centaurpede": {
+  "x": 0.0,
+  "y": 8.0
+ },
+ "chaurum": {
+  "x": -19.0,
+  "y": 5.0
+ },
+ "chiroptera": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "clobberilla": {
+  "x": 0.0,
+  "y": 8.0
+ },
+ "convincer": {
+  "x": -5.0,
+  "y": 15.0
+ },
+ "coyver": {
+  "x": 0.0,
+  "y": 6.0
+ },
+ "crinky": {
+  "x": 0.0,
+  "y": 11.0
+ },
+ "cryptile": {
+  "x": -45.0,
+  "y": 0.0
+ },
+ "cyclix": {
+  "x": 0.0,
+  "y": 20.0
+ },
+ "dark_gigantula": {
+  "x": 0.0,
+  "y": 22.0
+ },
+ "dark_incineron": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "dark_obsidiape": {
+  "x": 0.0,
+  "y": 12.0
+ },
+ "dark_scorias": {
+  "x": 0.0,
+  "y": 8.0
+ },
+ "dark_weylani": {
+  "x": -70.0,
+  "y": 0.0
+ },
+ "defender": {
+  "x": -30.0,
+  "y": 0.0
+ },
+ "fortifield": {
+  "x": 6.0,
+  "y": 10.0
+ },
+ "demolasher": {
+  "x": 0.0,
+  "y": 15.0
+ },
+ "dischord": {
+  "x": 0.0,
+  "y": 16.0
+ },
+ "doruden": {
+  "x": -39.0,
+  "y": 0.0
+ },
+ "dynamellow": {
+  "x": 0.0,
+  "y": 8.0
+ },
+ "edison_ray": {
+  "x": -25.0,
+  "y": 0.0
+ },
+ "fangale": {
+  "x": -21.0,
+  "y": 0.0
+ },
+ "fintaur": {
+  "x": 0.0,
+  "y": 11.0
+ },
+ "flameling": {
+  "x": 0.0,
+  "y": 3.0
+ },
+ "flamydosaurus": {
+  "x": 0.0,
+  "y": 22.0
+ },
+ "flotsamo": {
+  "x": -28.0,
+  "y": 3.0
+ },
+ "fonyx": {
+  "x": -28.0,
+  "y": 6.0
+ },
+ "fyrin": {
+  "x": -5.0,
+  "y": 9.0
+ },
+ "gigantula": {
+  "x": 0.0,
+  "y": 22.0
+ },
+ "gorgonthunder": {
+  "x": 0.0,
+  "y": 20.0
+ },
+ "grastodon": {
+  "x": 0.0,
+  "y": 3.0
+ },
+ "growliath": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "hawkogan": {
+  "x": -30.0,
+  "y": 0.0
+ },
+ "incineron": {
+  "x": 0.0,
+  "y": 11.0
+ },
+ "kingly": {
+  "x": -38.0,
+  "y": 8.0
+ },
+ "krakyn": {
+  "x": 0.0,
+  "y": 15.0
+ },
+ "kuruk": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "kvetch": {
+  "x": 0.0,
+  "y": 13.0
+ },
+ "leero": {
+  "x": -60.0,
+  "y": 0.0
+ },
+ "lestrike": {
+  "x": -9.0,
+  "y": 11.0
+ },
+ "liberty": {
+  "x": -70.0,
+  "y": 0.0
+ },
+ "light_leero": {
+  "x": -60.0,
+  "y": 0.0
+ },
+ "magmutt": {
+  "x": -46.0,
+  "y": 9.0
+ },
+ "majestrike": {
+  "x": -20.0,
+  "y": 0.0
+ },
+ "meduzap": {
+  "x": 0.0,
+  "y": 19.0
+ },
+ "michelangelus": {
+  "x": -51.0,
+  "y": 16.0
+ },
+ "miraca": {
+  "x": -10.0,
+  "y": 10.0
+ },
+ "moledozer": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "mongrian": {
+  "x": 6.0,
+  "y": 17.0
+ },
+ "myotis": {
+  "x": 0.0,
+  "y": 13.0
+ },
+ "nessy": {
+  "x": 0.0,
+  "y": 15.0
+ },
+ "nova": {
+  "x": -31.0,
+  "y": 0.0
+ },
+ "obsidiape": {
+  "x": 0.0,
+  "y": 12.0
+ },
+ "panthundra": {
+  "x": -31.0,
+  "y": 0.0
+ },
+ "patriot": {
+  "x": -120.0,
+  "y": 0.0
+ },
+ "pharaohette": {
+  "x": 0.0,
+  "y": 9.0
+ },
+ "picassoar": {
+  "x": 33.0,
+  "y": 27.0
+ },
+ "pillblaze": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "plasmaree": {
+  "x": 0.0,
+  "y": 20.0
+ },
+ "podo": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "poggle": {
+  "x": -47.0,
+  "y": 0.0
+ },
+ "praesul": {
+  "x": -13.0,
+  "y": 10.0
+ },
+ "praze": {
+  "x": 0.0,
+  "y": 22.0
+ },
+ "preliator": {
+  "x": -33.0,
+  "y": 0.0
+ },
+ "prez": {
+  "x": -116.0,
+  "y": 0.0
+ },
+ "primordion": {
+  "x": 0.0,
+  "y": 15.0
+ },
+ "primordius": {
+  "x": -13.0,
+  "y": 8.0
+ },
+ "quarriock": {
+  "x": 0.0,
+  "y": 34.0
+ },
+ "quartzle": {
+  "x": 0.0,
+  "y": 22.0
+ },
+ "reaping_gourd": {
+  "x": -72.0,
+  "y": 0.0
+ },
+ "ribos": {
+  "x": -25.0,
+  "y": 0.0
+ },
+ "rocklodon": {
+  "x": -5.0,
+  "y": 10.0
+ },
+ "rybble": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "scorcharos": {
+  "x": -15.0,
+  "y": 6.0
+ },
+ "scorias": {
+  "x": 0.0,
+  "y": 8.0
+ },
+ "serpasoar": {
+  "x": 0.0,
+  "y": 13.0
+ },
+ "shamar": {
+  "x": -12.0,
+  "y": 11.0
+ },
+ "snapdragon": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "snivels": {
+  "x": 0.0,
+  "y": 6.0
+ },
+ "snowsquatch": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "sparkdle": {
+  "x": -40.0,
+  "y": 0.0
+ },
+ "sparkula": {
+  "x": -19.0,
+  "y": 7.0
+ },
+ "squalrus": {
+  "x": -13.0,
+  "y": 9.0
+ },
+ "srage": {
+  "x": -33.0,
+  "y": 0.0
+ },
+ "stammoth": {
+  "x": 0.0,
+  "y": 9.0
+ },
+ "stomprage": {
+  "x": -13.0,
+  "y": 8.0
+ },
+ "streamsmash": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "sulfurious": {
+  "x": -50.0,
+  "y": 0.0
+ },
+ "tendrex": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "thornaxis": {
+  "x": 0.0,
+  "y": 7.0
+ },
+ "tikki": {
+  "x": -70.0,
+  "y": 0.0
+ },
+ "triceratron": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "tuskalate": {
+  "x": 0.0,
+  "y": 12.0
+ },
+ "valrog": {
+  "x": 12.0,
+  "y": 10.0
+ },
+ "verdauntless": {
+  "x": 25.0,
+  "y": 5.0
+ },
+ "violimp": {
+  "x": -20.0,
+  "y": 10.0
+ },
+ "wachter": {
+  "x": -35.0,
+  "y": 0.0
+ },
+ "warro": {
+  "x": 0.0,
+  "y": 5.0
+ },
+ "weylani": {
+  "x": -90.0,
+  "y": 0.0
+ },
+ "winnebeargo": {
+  "x": 0.0,
+  "y": 12.0
+ },
+ "wriggledon": {
+  "x": -16.0,
+  "y": 5.0
+ },
+ "zephyrgeist": {
+  "x": -41.0,
+  "y": 5.0
+ },
+ "zeusicus": {
+  "x": 0.0,
+  "y": 22.0
+ },
+ "starshow": {
+  "x": 0.0,
+  "y": 20.0
+ },
+ "dark_abomino": {
+  "x": 0.0,
+  "y": 6.0
+ },
+ "light_abomino": {
+  "x": 0.0,
+  "y": 6.0
+ },
+ "dark_alionyx": {
+  "x": 21.0,
+  "y": 8.0
+ },
+ "dark_antennious": {
+  "x": -33.0,
+  "y": 23.0
+ },
+ "dark_aquine": {
+  "x": -35.0,
+  "y": 14.0
+ },
+ "dark_avior": {
+  "x": -10.0,
+  "y": 9.0
+ },
+ "dark_bifurcrystal": {
+  "x": 0.0,
+  "y": 20.0
+ },
+ "dark_centaurpede": {
+  "x": 0.0,
+  "y": 8.0
+ },
+ "light_centaurpede": {
+  "x": 0.0,
+  "y": 8.0
+ },
+ "light_chaurum": {
+  "x": -19.0,
+  "y": 5.0
+ },
+ "light_convincer": {
+  "x": -5.0,
+  "y": 15.0
+ },
+ "light_coyver": {
+  "x": 0.0,
+  "y": 6.0
+ },
+ "dark_cryptile": {
+  "x": -45.0,
+  "y": 0.0
+ },
+ "dark_dynamellow": {
+  "x": 0.0,
+  "y": 8.0
+ },
+ "dark_edison_ray": {
+  "x": -25.0,
+  "y": 0.0
+ },
+ "blighted_edison_ray": {
+  "x": -25.0,
+  "y": 0.0
+ },
+ "dark_fintaur": {
+  "x": 0.0,
+  "y": 11.0
+ },
+ "dark_flameling": {
+  "x": 0.0,
+  "y": 3.0
+ },
+ "dark_fyrin": {
+  "x": -5.0,
+  "y": 9.0
+ },
+ "dark_grastodon": {
+  "x": 0.0,
+  "y": 3.0
+ },
+ "light_hawkogan": {
+  "x": -30.0,
+  "y": 0.0
+ },
+ "light_incineron": {
+  "x": 0.0,
+  "y": 11.0
+ },
+ "light_kvetch": {
+  "x": 0.0,
+  "y": 13.0
+ },
+ "dark_lestrike": {
+  "x": -9.0,
+  "y": 11.0
+ },
+ "dark_nessy": {
+  "x": 0.0,
+  "y": 15.0
+ },
+ "light_panthundra": {
+  "x": -31.0,
+  "y": 0.0
+ },
+ "light_pharaohette": {
+  "x": 0.0,
+  "y": 9.0
+ },
+ "dark_pillblaze": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "light_praesul": {
+  "x": -9.0,
+  "y": 10.0
+ },
+ "light_praze": {
+  "x": 0.0,
+  "y": 22.0
+ },
+ "light_preliator": {
+  "x": -13.0,
+  "y": 0.0
+ },
+ "light_primordius": {
+  "x": -13.0,
+  "y": 8.0
+ },
+ "dark_quartzle": {
+  "x": 0.0,
+  "y": 22.0
+ },
+ "dark_rocklodon": {
+  "x": -5.0,
+  "y": 10.0
+ },
+ "dark_scorcharos": {
+  "x": -15.0,
+  "y": 6.0
+ },
+ "light_serpasoar": {
+  "x": 0.0,
+  "y": 13.0
+ },
+ "light_snivels": {
+  "x": 0.0,
+  "y": 6.0
+ },
+ "dark_snowsquatch": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "light_snowsquatch": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "dark_sparkula": {
+  "x": -19.0,
+  "y": 7.0
+ },
+ "dark_squalrus": {
+  "x": -13.0,
+  "y": 9.0
+ },
+ "dark_stammoth": {
+  "x": 0.0,
+  "y": 9.0
+ },
+ "light_stomprage": {
+  "x": -13.0,
+  "y": 8.0
+ },
+ "dark_tendrex": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "light_thornaxis": {
+  "x": 0.0,
+  "y": 7.0
+ },
+ "light_valrog": {
+  "x": 12.0,
+  "y": 10.0
+ },
+ "dark_warro": {
+  "x": 0.0,
+  "y": 5.0
+ },
+ "dark_wriggledon": {
+  "x": -16.0,
+  "y": 5.0
+ },
+ "dark_spectreus": {
+  "x": -17.0,
+  "y": 5.0
+ },
+ "dark_aethero": {
+  "x": -35.0,
+  "y": 0.0
+ },
+ "dark_zephyrgeist": {
+  "x": -41.0,
+  "y": 5.0
+ },
+ "bannerat": {
+  "x": 0.0,
+  "y": 11.0
+ },
+ "vermince": {
+  "x": 0.0,
+  "y": 23.0
+ },
+ "wicking": {
+  "x": 12.0,
+  "y": 0.0
+ },
+ "citashell": {
+  "x": 0.0,
+  "y": 15.0
+ },
+ "rexie": {
+  "x": 0.0,
+  "y": 8.0
+ },
+ "mech": {
+  "x": 9.0,
+  "y": 15.0
+ },
+ "shellzor": {
+  "x": 0.0,
+  "y": 85.0
+ },
+ "rannos": {
+  "x": 0.0,
+  "y": 26.0
+ },
+ "inhalate": {
+  "x": 14.0,
+  "y": 17.0
+ },
+ "tyrant": {
+  "x": 25.0,
+  "y": 12.0
+ },
+ "destructo": {
+  "x": 6.0,
+  "y": 7.0
+ },
+ "bloomstalker": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "burnboon": {
+  "x": 0.0,
+  "y": 5.0
+ },
+ "palmda": {
+  "x": 30.0,
+  "y": 25.0
+ },
+ "carnagion": {
+  "x": 62.0,
+  "y": 8.0
+ },
+ "crateron": {
+  "x": 40,
+  "y": 52
+ },
+ "yutuluna": {
+  "x": -28,
+  "y": 0
+ },
+ "earth_elementum": {
+  "x": 9,
+  "y": 37
+ },
+ "nature_elementum": {
+  "x": 28,
+  "y": 200
+ },
+ "wind_elementum": {
+  "x": 20,
+  "y": 110
+ },
+ "water_elementum": {
+  "x": -70,
+  "y": 110
+ },
+  "singularitas": {
+  "x": -40,
+  "y": 90
+ },
+  "thundra": {
+  "x": 0,
+  "y": 10
+ },
+  "netherreap": {
+  "x": -25,
+  "y": 25
+ },
+  "boo_minotorch": {
+  "x": -25,
+  "y": 0
+ },
+  "vamp_foetorous": {
+  "x": 0,
+  "y": 8
+ },
+  "scarecrow_regro": {
+  "x": 0,
+  "y": 8
+ },
+  "grimm_luminaire": {
+  "x": 0,
+  "y": 17
+ },
+  "vamp_odion": {
+  "x": 10,
+  "y": 8
+ },
+  "scarecrow_bloomstalker": {
+  "x": 5,
+  "y": 8
+ },
+  "rocker_dischord": {
+  "x": 0,
+  "y": 12
+ },
+  "grimm_edison_ray": {
+  "x": -57,
+  "y": 22
+ },
+  "vamp_sulfurious": {
+  "x": 0,
+  "y": 12
+ },
+  "scarecrow_carnagion": {
+  "x": 11,
+  "y": 6
+ },
+  "zatavol": {
+  "x": -28,
+  "y": 0
+ },
+  "necroslime": {
+  "x": 0,
+  "y": 10
+ },
+ "cithreus": {
+  "x": -55.0,
+  "y": 22.0
+ },
+ "pirate_thorasher": {
+  "x": -20.0,
+  "y": 0.0
+ },
+ "pirate_truncherous": {
+  "x": -32.0,
+  "y": 0.0
+ },
+ "cindergelo": {
+  "x": 5.0,
+  "y": 0.0
+ },
+ "pirate_convincer": {
+  "x": 20.0,
+  "y": 10.0
+ },
+ "lycanimbus": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "mizokami": {
+  "x": 0.0,
+  "y": 50.0
+ },
+ "dark_balaurise": {
+  "x": 0.0,
+  "y": 8.0
+ },
+ "dark_serpasoar": {
+  "x": 0.0,
+  "y": 13.0
+ },
+ "folaviage": {
+  "x": -60.0,
+  "y": 0.0
+ },
+ "toucanaconda": {
+  "x": -50.0,
+  "y": 0.0
+ },
+ "octopuff": {
+  "x": 0.0,
+  "y": 8.0
+ },
+ "flinx": {
+  "x": 0.0,
+  "y": 5.0
+ },
+ "gryndle": {
+  "x": 0.0,
+  "y": 8.0
+ },
+ "priodontes": {
+  "x": 0.0,
+  "y": 12.0
+ },
+ "cactolin": {
+  "x": 0.0,
+  "y": 26.0
+ },
+ "spikrus": {
+  "x": -28.0,
+  "y": 33.0
+ },
+ "foil_pangoleaf": {
+  "x": 5.0,
+  "y": 10.0
+ },
+ "foil_priodontes": {
+  "x": 0.0,
+  "y": 15.0
+ },
+ "foil_cactolin": {
+  "x": -2.0,
+  "y": 26.0
+ },
+ "foil_spikrus": {
+  "x": -28.0,
+  "y": 44.0
+ },
+ "hoghedge": {
+  "x": 0.0,
+  "y": 11.0
+ },
+ "timboar": {
+  "x": 0.0,
+  "y": 8.0
+ },
+ "stumperback": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "dark_hoghedge": {
+  "x": 0.0,
+  "y": 11.0
+ },
+ "dark_timboar": {
+  "x": 0.0,
+  "y": 8.0
+ },
+ "dark_stumperback": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "sharkranha": {
+  "x": 0.0,
+  "y": 12.0
+ },
+ "bloombat": {
+  "x": 0.0,
+  "y": 13.0
+ },
+ "fluttermaus": {
+  "x": 0.0,
+  "y": 13.0
+ },
+ "vampvine": {
+  "x": 0.0,
+  "y": 7.0
+ },
+ "kroukai": {
+  "x": -34.0,
+  "y": 17.0
+ },
+ "kyubigama": {
+  "x": 0.0,
+  "y": 22.0
+ },
+ "invatorres": {
+  "x": 12.0,
+  "y": 10.0
+ },
+ "blowstoll": {
+  "x": -16.0,
+  "y": 7.0
+ },
+ "blargles": {
+  "x": 16.0,
+  "y": 0.0
+ },
+ "pithapillar": {
+  "x": 0.0,
+  "y": 7.0
+ },
+ "dravineth": {
+  "x": 0.0,
+  "y": 23.0
+ },
+ "pitheyaur": {
+  "x": 0.0,
+  "y": 16.0
+ },
+ "tuskertoise": {
+  "x": 0.0,
+  "y": 14.0
+ },
+ "behemammoth": {
+  "x": 0.0,
+  "y": 11.0
+ },
+ "bloomivark": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "perenniax": {
+  "x": 0.0,
+  "y": 8.0
+ },
+ "adinda": {
+  "x": -29.0,
+  "y": 0.0
+ },
+ "mermafox": {
+  "x": 0.0,
+  "y": 7.0
+ },
+ "foil_growliath": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "pyrog": {
+  "x": 0.0,
+  "y": 10.0
+ },
+ "plasmanura": {
+  "x": 0.0,
+  "y": 9.0
+ },
+ "flameron": {
+  "x": 0.0,
+  "y": 28.0
+ },
+ "obsideron": {
+  "x": 0.0,
+  "y": 22.0
+ },
+ "anjog": {
+  "x": -40.0,
+  "y": 0.0
+ },
+ "inunagi": {
+  "x": 0.0,
+  "y": 5.0
+ },
+ "ningyokami": {
+  "x": -24.0,
+  "y": 50.0
+ }
+}

@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://dnwa310mm3tpq"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://olfnemcikxlr" path="res://assets/scenes/world/locations/village/interiors/church-statue-inside.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(4, -51)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(48, -50, 43, -37, 43, -8, 49, 3, 1, 24, -44, -2, -35, -8, -37, -30, -45, -49, -29, -61, -25, -129, -6, -139, 5, -129, 16, -69)

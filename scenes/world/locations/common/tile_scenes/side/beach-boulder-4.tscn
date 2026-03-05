@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://2dhgga6rh7mk"]
+
+[ext_resource type="Texture2D" uid="uid://4bvovkbiqjj8" path="res://assets/scenes/world/tiles/common/borders/beach-boulder-4.png" id="1"]
+
+[node name="object" type="Node2D"]
+
+[node name="sprite" type="Sprite2D" parent="."]
+position = Vector2(0, -11)
+texture = ExtResource("1")

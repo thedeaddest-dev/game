@@ -1,0 +1,26 @@
+[gd_scene load_steps=4 format=3 uid="uid://0uk4cfy8aphq"]
+
+[ext_resource type="Texture2D" uid="uid://xh6yxgu240hs" path="res://assets/scenes/common/elements/fire.png" id="1"]
+[ext_resource type="Script" uid="uid://ddhovb5q8iurq" path="res://scenes/common_ui/element_icon.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://cyiqcnx15vw2m" path="res://assets/scenes/miscripedia/IconContainer.png" id="3"]
+
+[node name="element_icon" type="TextureRect"]
+modulate = Color(1.2, 1.2, 1.2, 1)
+offset_right = 29.0
+offset_bottom = 29.0
+size_flags_horizontal = 4
+texture = ExtResource("1")
+script = ExtResource("2")
+
+[node name="border" type="TextureRect" parent="."]
+modulate = Color(0.752941, 0.498039, 0.305882, 1)
+self_modulate = Color(0.411765, 0.239216, 0.141176, 1)
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3")
+stretch_mode = 2

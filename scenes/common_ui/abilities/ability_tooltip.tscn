@@ -1,0 +1,119 @@
+[gd_scene load_steps=5 format=3 uid="uid://breqkt4eu1ycx"]
+
+[ext_resource type="Texture2D" uid="uid://dsjbc7oey5rcm" path="res://assets/scenes/abilities/TrainingAbilityPopupNormal.png" id="1"]
+[ext_resource type="Script" uid="uid://cu4y8ck3drfnv" path="res://scenes/common_ui/abilities/ability_tooltip.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://deccgamawyub7" path="res://assets/scenes/abilities/ButtonArrowDownLightBlue.png" id="3"]
+[ext_resource type="Script" uid="uid://baffx0iqnp4pl" path="res://singletons/autosizer.gd" id="4"]
+
+[node name="AbilityTooltip" type="TextureRect"]
+texture = ExtResource("1")
+script = ExtResource("2")
+
+[node name="arrow" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -6.0
+offset_top = -5.0
+offset_right = 6.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("3")
+stretch_mode = 2
+
+[node name="click_to_enchant" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 9.0
+offset_top = 145.0
+offset_right = 217.0
+offset_bottom = 165.0
+theme_override_colors/font_color = Color(0.494118, 0.352941, 0.0980392, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 14
+text = "UABILITY_TOOLTIP_CLICK_TO_ENCHANT"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+script = ExtResource("4")
+max_width = 205
+max_height = 15
+max_lines = 1
+metadata/_custom_type_script = "uid://baffx0iqnp4pl"
+
+[node name="description" type="Label" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(212, 64)
+layout_mode = 0
+offset_left = 9.0
+offset_top = 63.0
+offset_right = 221.0
+offset_bottom = 130.0
+theme_override_constants/line_spacing = 0
+theme_override_font_sizes/font_size = 14
+text = "Lower your foe's Physical and Elemental Defense by 5 and also topkek pepega"
+autowrap_mode = 3
+script = ExtResource("4")
+min_font_size = 6
+max_width = 210
+max_height = 64
+max_lines = 5
+curr_alignment = 0
+metadata/_custom_type_script = "uid://baffx0iqnp4pl"
+
+[node name="ap_label" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 109.0
+offset_bottom = 26.0
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 12
+text = "UABILITY_TOOLTIP_AP"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="ap" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 8.0
+offset_top = 29.0
+offset_right = 109.0
+offset_bottom = 47.0
+theme_override_font_sizes/font_size = 16
+text = "69"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="acc_label" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 118.0
+offset_top = 8.0
+offset_right = 221.0
+offset_bottom = 26.0
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 12
+text = "UABILITY_TOOLTIP_ACC"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="acc" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 118.0
+offset_top = 29.0
+offset_right = 221.0
+offset_bottom = 47.0
+theme_override_font_sizes/font_size = 16
+text = "99%"
+horizontal_alignment = 1
+vertical_alignment = 1

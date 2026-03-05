@@ -1,0 +1,199 @@
+[gd_scene load_steps=14 format=3 uid="uid://c2xfp7tctbt76"]
+
+[ext_resource type="Texture2D" uid="uid://dropv5iyls3kg" path="res://assets/scenes/common/ButtonBGDarkLightBlue.png" id="1"]
+[ext_resource type="Script" uid="uid://cxnlitm7u5baj" path="res://scenes/common_ui/quest.gd" id="2"]
+[ext_resource type="FontFile" uid="uid://r44amt0vnwfi" path="res://assets/fonts/329_Miscria-Medium.ttf" id="3"]
+[ext_resource type="Script" uid="uid://baffx0iqnp4pl" path="res://singletons/autosizer.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://b4c6ajv0ti2mw" path="res://assets/achievements/268.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://oafpmiwfu5o3" path="res://assets/scenes/common/currency_gold.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://c7w0ug8reymlo" path="res://assets/scenes/miscripedia/feat_reward_bg.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://d3f7sy22oe68c" path="res://assets/scenes/miscripedia/feat_bar_behind.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://mtmuiog2kfll" path="res://assets/scenes/miscripedia/feat_bar_over_gradient.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://cr2d1uf23wbpk" path="res://assets/scenes/miscripedia/feat_bar_over.png" id="10"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_83t30"]
+bg_color = Color(0.407843, 0.160784, 0.0117647, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[sub_resource type="Gradient" id="Gradient_g5db7"]
+colors = PackedColorArray(1, 0.728742, 0.366668, 1, 0.963688, 0.914634, 0.58397, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_0uevb"]
+gradient = SubResource("Gradient_g5db7")
+
+[node name="quest" type="NinePatchRect"]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(288, 89)
+offset_left = 12.0
+offset_top = 45.0
+offset_right = 301.0
+offset_bottom = 134.0
+mouse_filter = 0
+texture = ExtResource("1")
+patch_margin_left = 5
+patch_margin_top = 7
+patch_margin_right = 6
+patch_margin_bottom = 8
+script = ExtResource("2")
+
+[node name="name" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+offset_left = 79.0
+offset_top = 9.0
+offset_right = 225.0
+offset_bottom = 25.0
+theme_override_colors/font_outline_color = Color(0.407843, 0.160784, 0.0117647, 1)
+theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 13
+text = "Baby Steps"
+vertical_alignment = 2
+script = ExtResource("4")
+max_width = 152
+max_height = 16
+max_lines = 1
+curr_alignment = 0
+metadata/_custom_type_script = ExtResource("4")
+
+[node name="icon_background" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 7.0
+offset_right = 71.0
+offset_bottom = 75.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_83t30")
+
+[node name="icon" type="TextureRect" parent="icon_background"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -31.0
+offset_top = -31.0
+offset_right = 31.0
+offset_bottom = 31.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="description" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 80.0
+offset_top = 40.0
+offset_right = 205.0
+offset_bottom = 73.0
+theme_override_colors/font_color = Color(0.407843, 0.160784, 0.0117647, 1)
+theme_override_constants/line_spacing = -1
+theme_override_constants/outline_size = 0
+theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 12
+text = "Hard very hard very rrrrrr"
+autowrap_mode = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 224.0
+offset_top = 19.0
+offset_right = 296.0
+offset_bottom = 74.0
+
+[node name="reward_text" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.407843, 0.160784, 0.0117647, 1)
+theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 12
+text = "UQUESTS_REWARD"
+horizontal_alignment = 1
+text_overrun_behavior = 1
+
+[node name="reward_container" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+alignment = 1
+
+[node name="reward_icon" type="TextureRect" parent="VBoxContainer/reward_container"]
+unique_name_in_owner = true
+layout_mode = 2
+texture = ExtResource("6")
+
+[node name="circle_bg" type="TextureRect" parent="VBoxContainer/reward_container/reward_icon"]
+layout_mode = 0
+offset_left = 21.0
+offset_top = 10.0
+offset_right = 48.0
+offset_bottom = 39.0
+texture = ExtResource("7")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="reward_count" type="Label" parent="VBoxContainer/reward_container/reward_icon/circle_bg"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -21.5
+offset_top = -9.0
+offset_right = 21.5
+offset_bottom = 9.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(0.363692, 5.68514e-05, 0.0347881, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 12
+text = "555"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="progress_bar" type="TextureProgressBar" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 2
+offset_left = 79.0
+offset_top = 29.0
+offset_right = 215.0
+offset_bottom = 37.0
+step = 0.1
+value = 66.0
+nine_patch_stretch = true
+texture_under = ExtResource("8")
+texture_progress = SubResource("GradientTexture1D_0uevb")
+
+[node name="gradient" type="TextureRect" parent="progress_bar"]
+self_modulate = Color(1, 1, 1, 0.099)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_top = -1.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("9")
+
+[node name="over" type="TextureRect" parent="progress_bar"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_top = -1.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("10")
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

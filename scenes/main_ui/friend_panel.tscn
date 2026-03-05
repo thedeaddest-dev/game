@@ -1,0 +1,151 @@
+[gd_scene load_steps=9 format=3 uid="uid://buehjwadn81ns"]
+
+[ext_resource type="Texture2D" uid="uid://emalg81molmf" path="res://assets/scenes/common/friend_panel.png" id="1"]
+[ext_resource type="Script" uid="uid://4riqobbt450v" path="res://scenes/main_ui/friend_panel.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://8eoskqwn8gwd" path="res://assets/scenes/main_ui/WorldNeighborAvatarBG.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://c2lv1qv7kcr1b" path="res://assets/scenes/main_ui/siloption_2.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://bsx1egk877aj7" path="res://assets/scenes/common/WorldNeighborButtonLevelBG.png" id="5"]
+[ext_resource type="Script" uid="uid://baffx0iqnp4pl" path="res://singletons/autosizer.gd" id="6"]
+[ext_resource type="Texture2D" uid="uid://na3wnuyaip1a" path="res://assets/scenes/main_ui/WorldAddNeighborPlus.png" id="7"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jflw4"]
+bg_color = Color(0.670588, 0.827451, 0.113725, 1)
+border_color = Color(0.00784314, 0.352941, 0.12549, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+shadow_color = Color(0.00784314, 0.352941, 0.12549, 1)
+shadow_size = 2
+
+[node name="friend_panel" type="TextureButton"]
+texture_normal = ExtResource("1")
+script = ExtResource("2")
+
+[node name="online" type="Panel" parent="."]
+unique_name_in_owner = true
+visible = false
+show_behind_parent = true
+layout_mode = 0
+offset_left = 10.0
+offset_top = -15.0
+offset_right = 66.0
+offset_bottom = 1.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_jflw4")
+
+[node name="online_label" type="Label" parent="online"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -2.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(0.00784314, 0.352941, 0.12549, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 8
+text = "ONLINE"
+horizontal_alignment = 1
+vertical_alignment = 2
+text_overrun_behavior = 3
+
+[node name="username" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -33.0
+offset_top = 5.0
+offset_right = 33.0
+offset_bottom = 17.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 10
+text = "UFRIEND_ADD"
+horizontal_alignment = 1
+vertical_alignment = 2
+text_overrun_behavior = 3
+
+[node name="bg" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 17.0
+offset_right = 64.0
+offset_bottom = 72.0
+texture = ExtResource("3")
+
+[node name="avatar" type="TextureRect" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -25.0
+offset_top = -25.0
+offset_right = 25.0
+offset_bottom = 25.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+texture = ExtResource("4")
+expand_mode = 1
+
+[node name="friend_text" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+offset_top = 74.0
+offset_right = 74.0
+offset_bottom = 86.0
+theme_override_font_sizes/font_size = 10
+text = "UFRIEND_FRIEND"
+horizontal_alignment = 1
+text_overrun_behavior = 1
+
+[node name="level" type="TextureRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+offset_left = 45.0
+offset_top = 61.0
+offset_right = 78.0
+offset_bottom = 93.0
+texture = ExtResource("5")
+
+[node name="rank" type="Label" parent="level"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -12.5
+offset_top = -6.0
+offset_right = 12.5
+offset_bottom = 9.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_shadow_color = Color(0.0392157, 0.278431, 0.109804, 1)
+theme_override_constants/shadow_outline_size = 5
+theme_override_font_sizes/font_size = 13
+text = "69"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("6")
+min_font_size = 6
+max_font_size = 13
+max_width = 24
+max_height = 15
+max_lines = 1
+metadata/_custom_type_script = "uid://baffx0iqnp4pl"
+
+[node name="add_icon" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = -11.0
+offset_top = -10.0
+offset_right = 11.0
+offset_bottom = 14.0
+texture = ExtResource("7")

@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://cc765t7mh424o"]
+
+[ext_resource type="Texture2D" uid="uid://bd8t4o267k8l7" path="res://assets/scenes/common/miscripedia.png" id="1"]
+[ext_resource type="Script" uid="uid://ddnc16d0pi0b4" path="res://scenes/common_ui/miscripedia_button.gd" id="2"]
+
+[node name="miscripedia_button" type="TextureButton"]
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -37.0
+offset_top = 5.0
+offset_right = 40.0
+offset_bottom = 89.0
+grow_horizontal = 2
+texture_normal = ExtResource("1")
+script = ExtResource("2")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

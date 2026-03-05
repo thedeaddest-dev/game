@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://cmmbpvnel2j1f"]
+
+[ext_resource type="Texture2D" uid="uid://f2yvwf41wnq6" path="res://assets/scenes/world/locations/vi_town/not_searchable/dock_post_w_rope5.png" id="1"]
+
+[node name="not_searchable" type="Sprite2D"]
+texture = ExtResource("1")
+offset = Vector2(0, -26)

@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://b57dmtk6b37sf"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://b0y2vu5x0py6w" path="res://assets/scenes/world/locations/cave/objects/cart.png" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-5, -18)
+texture = ExtResource("2")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+position = Vector2(-12, -11)
+polygon = PackedVector2Array(-81, 8, -81, -26, 37, -85, 92, -59, 93, -25, 66, 14, 56, 25, 31, 22, -14, 43, -18, 66, -30, 67, -46, 62, -60, 49, -70, 27)

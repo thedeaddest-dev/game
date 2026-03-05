@@ -1,0 +1,515 @@
+[gd_scene load_steps=32 format=3 uid="uid://c7e0ue4hx6yl3"]
+
+[ext_resource type="Script" uid="uid://ck5m5jrdwnvel" path="res://scenes/popup/captured.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cx8guafusb8op" path="res://assets/scenes/battle/capture_frame.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bjl1k2rp6vwkp" path="res://assets/scenes/battle/FightCaptureTextTitle.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://cwcguvmv1lsrt" path="res://assets/scenes/battle/capture_bg.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://n6qmp1l6hqde" path="res://assets/scenes/battle/RenameButton.png" id="5"]
+[ext_resource type="Script" uid="uid://boroxfhyoqnkp" path="res://scenes/common_ui/buttons/default_texture_button.gd" id="6"]
+[ext_resource type="FontFile" uid="uid://bhv8fefp3sdev" path="res://assets/fonts/1_BorisBlackBloxxFont_BorisBlackBloxx.ttf" id="7"]
+[ext_resource type="Texture2D" uid="uid://2dvu8ubncrjk" path="res://assets/scenes/battle/StatPanel.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://b475gnuxfrqak" path="res://assets/scenes/battle/FightCaptureBook.png" id="9"]
+[ext_resource type="PackedScene" uid="uid://bdst5dhrqh7ls" path="res://scenes/battle/miscrit_sprite.tscn" id="10"]
+[ext_resource type="Shader" uid="uid://b3ikrbsm3cmuo" path="res://shaders/battle_effects/battle.gdshader" id="11"]
+[ext_resource type="Texture2D" uid="uid://bnoom8fns2xy5" path="res://assets/scenes/common/stats/hp.png" id="12"]
+[ext_resource type="PackedScene" uid="uid://wlja6x26uuhj" path="res://scenes/common_ui/stat_rating.tscn" id="13"]
+[ext_resource type="Texture2D" uid="uid://bi6mwwquigq3e" path="res://assets/scenes/common/stats/spd.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://diyckho07covr" path="res://assets/scenes/common/stats/ea.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://caisabcsejygl" path="res://assets/scenes/common/stats/ed.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://dke3g27ki8pkt" path="res://assets/scenes/common/stats/pa.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://djgalwnu7tmit" path="res://assets/scenes/common/stats/pd.png" id="18"]
+[ext_resource type="PackedScene" uid="uid://biwfupci7ogut" path="res://scenes/common_ui/buttons/light_green.tscn" id="19"]
+[ext_resource type="Script" uid="uid://ddg051ir4e0ba" path="res://scenes/common_ui/buttons/default_button.gd" id="20"]
+[ext_resource type="Texture2D" uid="uid://c4c31s2xqrtia" path="res://assets/scenes/common/ButtonBGRed.png" id="21"]
+[ext_resource type="Script" uid="uid://dcoqdsgcqobl6" path="res://addons/tattomoosa.spinner/spinner.gd" id="22"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hmmvk"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_kme12"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_gwmm4"]
+shader = ExtResource("11")
+shader_parameter/overlay_image = null
+shader_parameter/transparency = 0.0
+shader_parameter/offset = Vector2(0, 0)
+shader_parameter/rotation = 0.0
+shader_parameter/blurs = Vector2(0.01, 0.01)
+shader_parameter/overlay_scale = Vector2(1, 1)
+shader_parameter/disable_tiling = false
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_t21fx"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_n0d2b"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_lvn3r"]
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4ntf3"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ldc3m"]
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ylxk1"]
+
+[node name="Captured" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.333333)
+
+[node name="popup" type="NinePatchRect" parent="bg"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(482, 250)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -241.0
+offset_top = -125.0
+offset_right = 241.0
+offset_bottom = 125.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+patch_margin_left = 22
+patch_margin_top = 21
+patch_margin_right = 7
+patch_margin_bottom = 9
+
+[node name="title_img" type="TextureRect" parent="bg/popup"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -213.0
+offset_top = -123.0
+offset_right = 215.0
+offset_bottom = -93.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3")
+stretch_mode = 3
+
+[node name="content" type="NinePatchRect" parent="bg/popup"]
+show_behind_parent = true
+custom_minimum_size = Vector2(476, 242)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -238.0
+offset_top = -121.0
+offset_right = 238.0
+offset_bottom = 121.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4")
+
+[node name="rename" type="TextureButton" parent="bg/popup"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 15.0
+offset_top = 46.0
+offset_right = 42.0
+offset_bottom = 73.0
+texture_normal = ExtResource("5")
+script = ExtResource("6")
+tooltip = "Rename Miscrit"
+no_flip = true
+metadata/_custom_type_script = "uid://boroxfhyoqnkp"
+
+[node name="rating" type="Label" parent="bg/popup"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 12.0
+offset_top = 82.0
+offset_right = 471.0
+offset_bottom = 103.0
+theme_override_colors/font_color = Color(0.998407, 0.556454, 0.385721, 1)
+theme_override_colors/font_outline_color = Color(0.403922, 0.0980392, 0, 1)
+theme_override_font_sizes/font_size = 17
+text = "Rating: S+"
+horizontal_alignment = 1
+
+[node name="name" type="LineEdit" parent="bg/popup"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(376, 30)
+layout_mode = 0
+offset_left = 52.0
+offset_top = 43.0
+offset_right = 428.0
+offset_bottom = 81.0
+theme_override_colors/font_outline_color = Color(0.25098, 0.0745098, 0.00784314, 1)
+theme_override_colors/font_uneditable_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_colors/font_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_constants/outline_size = 8
+theme_override_constants/caret_width = 2
+theme_override_fonts/font = ExtResource("7")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/focus = SubResource("StyleBoxEmpty_hmmvk")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_kme12")
+text = "Tripfire"
+placeholder_text = "Enter Name"
+alignment = 1
+max_length = 25
+editable = false
+flat = true
+caret_blink = true
+
+[node name="panel" type="TextureRect" parent="bg/popup"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 120.0
+offset_right = 470.0
+offset_bottom = 228.0
+texture = ExtResource("8")
+stretch_mode = 2
+
+[node name="book" type="Sprite2D" parent="bg/popup/panel"]
+position = Vector2(418, 43.5)
+texture = ExtResource("9")
+region_enabled = true
+region_rect = Rect2(104.894, 157.882, 285.806, 187.413)
+
+[node name="miscrit" parent="bg/popup/panel/book" instance=ExtResource("10")]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_gwmm4")
+position = Vector2(-11, 34)
+texture = null
+offset = Vector2(0, 0)
+skip = true
+max_width = 300
+
+[node name="stats" type="GridContainer" parent="bg/popup/panel"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 20.0
+offset_top = -35.0
+offset_right = 341.0
+offset_bottom = 35.0
+grow_vertical = 2
+mouse_filter = 0
+theme_override_constants/h_separation = 35
+theme_override_constants/v_separation = 20
+columns = 3
+metadata/_edit_group_ = true
+
+[node name="hp_stat" type="HBoxContainer" parent="bg/popup/panel/stats"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="hp" type="TextureRect" parent="bg/popup/panel/stats/hp_stat"]
+layout_mode = 2
+texture = ExtResource("12")
+stretch_mode = 5
+
+[node name="hp_val" type="Label" parent="bg/popup/panel/stats/hp_stat"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+mouse_filter = 1
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 14
+text = "15"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="hp_rating" parent="bg/popup/panel/stats/hp_stat" instance=ExtResource("13")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="spd_stat" type="HBoxContainer" parent="bg/popup/panel/stats"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="spd" type="TextureRect" parent="bg/popup/panel/stats/spd_stat"]
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("14")
+stretch_mode = 2
+
+[node name="spd_val" type="Label" parent="bg/popup/panel/stats/spd_stat"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 14
+text = "5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="spd_rating" parent="bg/popup/panel/stats/spd_stat" instance=ExtResource("13")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="ea_stat" type="HBoxContainer" parent="bg/popup/panel/stats"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="ea" type="TextureRect" parent="bg/popup/panel/stats/ea_stat"]
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("15")
+stretch_mode = 2
+
+[node name="ea_val" type="Label" parent="bg/popup/panel/stats/ea_stat"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 14
+text = "6"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ea_rating" parent="bg/popup/panel/stats/ea_stat" instance=ExtResource("13")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="ed_stat" type="HBoxContainer" parent="bg/popup/panel/stats"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="ed" type="TextureRect" parent="bg/popup/panel/stats/ed_stat"]
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("16")
+stretch_mode = 2
+
+[node name="ed_val" type="Label" parent="bg/popup/panel/stats/ed_stat"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 14
+text = "5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ed_rating" parent="bg/popup/panel/stats/ed_stat" instance=ExtResource("13")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="pa_stat" type="HBoxContainer" parent="bg/popup/panel/stats"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="pa" type="TextureRect" parent="bg/popup/panel/stats/pa_stat"]
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("17")
+stretch_mode = 2
+
+[node name="pa_val" type="Label" parent="bg/popup/panel/stats/pa_stat"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 14
+text = "7"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="pa_rating" parent="bg/popup/panel/stats/pa_stat" instance=ExtResource("13")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="pd_stat" type="HBoxContainer" parent="bg/popup/panel/stats"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="pd" type="TextureRect" parent="bg/popup/panel/stats/pd_stat"]
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("18")
+stretch_mode = 2
+
+[node name="pd_val" type="Label" parent="bg/popup/panel/stats/pd_stat"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 1
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 14
+text = "2"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="pd_rating" parent="bg/popup/panel/stats/pd_stat" instance=ExtResource("13")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="HBoxContainer" type="HBoxContainer" parent="bg/popup"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 5.0
+offset_top = 242.0
+offset_right = 476.0
+offset_bottom = 284.0
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="continue" parent="bg/popup/HBoxContainer" instance=ExtResource("19")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "UNEW_MISCRIT_KEEP"
+text_overrun_behavior = 1
+
+[node name="release" type="Button" parent="bg/popup/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 42)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.4, 0.0117647, 0.0117647, 1)
+theme_override_colors/font_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_font_sizes/font_size = 14
+theme_override_styles/focus = SubResource("StyleBoxEmpty_t21fx")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_n0d2b")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_lvn3r")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_4ntf3")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ldc3m")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ylxk1")
+text = "UNEW_MISCRIT_RELEASE"
+flat = true
+text_overrun_behavior = 1
+script = ExtResource("20")
+metadata/_custom_type_script = "uid://ddg051ir4e0ba"
+
+[node name="NinePatchRect" type="NinePatchRect" parent="bg/popup/HBoxContainer/release"]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("21")
+patch_margin_left = 8
+patch_margin_top = 6
+patch_margin_right = 8
+patch_margin_bottom = 6
+
+[node name="Spinner" type="Range" parent="bg/popup/HBoxContainer/release"]
+_import_path = NodePath("")
+unique_name_in_owner = true
+process_mode = 0
+process_priority = 0
+process_physics_priority = 0
+process_thread_group = 0
+physics_interpolation_mode = 2
+auto_translate_mode = 0
+editor_description = ""
+visible = false
+modulate = Color(1, 1, 1, 1)
+self_modulate = Color(1, 1, 1, 1)
+show_behind_parent = false
+top_level = false
+clip_children = 0
+light_mask = 1
+visibility_layer = 1
+z_index = 0
+z_as_relative = true
+y_sort_enabled = false
+texture_filter = 0
+texture_repeat = 0
+material = null
+use_parent_material = false
+clip_contents = true
+custom_minimum_size = Vector2(24, 24)
+layout_direction = 0
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 8.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 0.0
+scale = Vector2(1, 1)
+pivot_offset = Vector2(0, 0)
+size_flags_horizontal = 1
+size_flags_vertical = 1
+size_flags_stretch_ratio = 1.0
+localize_numeral_system = true
+tooltip_text = ""
+tooltip_auto_translate_mode = 0
+focus_neighbor_left = NodePath("")
+focus_neighbor_top = NodePath("")
+focus_neighbor_right = NodePath("")
+focus_neighbor_bottom = NodePath("")
+focus_next = NodePath("")
+focus_previous = NodePath("")
+focus_mode = 0
+mouse_filter = 2
+mouse_force_pass_scroll_events = true
+mouse_default_cursor_shape = 2
+theme = null
+theme_type_variation = &""
+min_value = 0.0
+max_value = 100.0
+step = 1.0
+value = 0.0
+exp_edit = false
+rounded = false
+allow_greater = false
+allow_lesser = false
+script = ExtResource("22")
+border_width = 0.15
+spin_fill_percent = 0.3
+color_progress = Color(0, 0, 0, 1)
+color_background = Color(0, 0, 0, 0)
+metadata/_custom_type_script = "uid://dcoqdsgcqobl6"
+
+[connection signal="pressed" from="bg/popup/rename" to="." method="_on_rename_pressed"]
+[connection signal="text_changed" from="bg/popup/name" to="." method="_on_name_text_changed"]
+[connection signal="pressed" from="bg/popup/HBoxContainer/continue" to="." method="_on_continue_pressed"]
+[connection signal="pressed" from="bg/popup/HBoxContainer/release" to="." method="_on_release_pressed"]

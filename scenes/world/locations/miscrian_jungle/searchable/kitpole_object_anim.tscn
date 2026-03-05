@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://b171kej06xnda"]
+
+[ext_resource type="PackedScene" uid="uid://d0wqjhej335v5" path="res://scenes/world/base_objects/base_object_searchable_animated.tscn" id="1"]
+[ext_resource type="SpriteFrames" uid="uid://djh6ap2iwwtmp" path="res://scenes/world/locations/miscrian_jungle/sprite_frames.tres" id="2"]
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-1, -27)
+sprite_frames = ExtResource("2")
+animation = &"kitpole_object_anim"
+autoplay = "kitpole_object_anim"
+frame_progress = 0.58079
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+polygon = PackedVector2Array(-28, -59, -1, -67, 32, 11, -8, 15)

@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://cxvwsfrkifbo3"]
+
+[ext_resource type="PackedScene" uid="uid://c5xreyuepkjrc" path="res://scenes/world/base_objects/base_building.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://ci1hj6sc5vxei" path="res://assets/scenes/world/locations/common/exteriors/miscria_map_entrance.png" id="2"]
+
+[node name="miscria_map_entrance" instance=ExtResource("1")]
+clickable = false
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(3, -2)
+texture = ExtResource("2")
+
+[node name="Marker2D" parent="." index="1"]
+position = Vector2(144, 71)

@@ -1,0 +1,126 @@
+[gd_resource type="TileSet" load_steps=31 format=3 uid="uid://bj0u8qaqda0kx"]
+
+[ext_resource type="Texture2D" uid="uid://djb24tsfwdyf8" path="res://assets/scenes/world/locations/common/common_tiles/snow/ground_snow_1.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://j0exwi2dr0gq" path="res://assets/scenes/world/locations/common/common_tiles/snow/ground_snow_2.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://r0iqda3yx4gv" path="res://assets/scenes/world/locations/common/common_tiles/snow/snow_tran_7.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://bq87knd78iuwl" path="res://assets/scenes/world/locations/common/common_tiles/snow/snow_tran_8.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://ch8iahiw86ito" path="res://assets/scenes/world/locations/common/common_tiles/snow/snow_tran_9.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://cxld37o0j1xpu" path="res://assets/scenes/world/locations/common/common_tiles/snow/snow_tran_10.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://673lblxivx7k" path="res://assets/scenes/world/locations/common/common_tiles/snow/ground_snow_with_miscrit.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://fuq0uidlk60w" path="res://assets/scenes/world/locations/common/common_tiles/snow/ground_snow_3.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://rixqo2x0o6hq" path="res://assets/scenes/world/locations/common/common_tiles/snow/ground_snow_4.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://bp5pa7bsehbju" path="res://assets/scenes/world/locations/common/common_tiles/snow/snow_tran_1.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://battu5e8x5l7s" path="res://assets/scenes/world/locations/common/common_tiles/snow/snow_tran_2.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://d0tgkwnsqixen" path="res://assets/scenes/world/locations/common/common_tiles/snow/snow_tran_3.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://by7jdvdxmlid5" path="res://assets/scenes/world/locations/common/common_tiles/snow/snow_tran_4.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://c8rvycmlt6ohx" path="res://assets/scenes/world/locations/common/common_tiles/snow/snow_tran_5.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://bdjugdbhatx1s" path="res://assets/scenes/world/locations/common/common_tiles/snow/snow_tran_6.png" id="15"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_aseav"]
+texture = ExtResource("1")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_32pn3"]
+texture = ExtResource("2")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_71xfy"]
+texture = ExtResource("3")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mg4vr"]
+texture = ExtResource("4")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pfw5d"]
+texture = ExtResource("5")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_k0q2e"]
+texture = ExtResource("6")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fx5m8"]
+texture = ExtResource("7")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_skhrc"]
+texture = ExtResource("8")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ub5rk"]
+texture = ExtResource("9")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tm3f4"]
+texture = ExtResource("10")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wcfi7"]
+texture = ExtResource("11")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_py8gc"]
+texture = ExtResource("12")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8r5mb"]
+texture = ExtResource("13")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_q65o2"]
+texture = ExtResource("14")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_eqoiv"]
+texture = ExtResource("15")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[resource]
+tile_shape = 1
+tile_size = Vector2i(302, 150)
+sources/0 = SubResource("TileSetAtlasSource_aseav")
+sources/1 = SubResource("TileSetAtlasSource_32pn3")
+sources/2 = SubResource("TileSetAtlasSource_skhrc")
+sources/3 = SubResource("TileSetAtlasSource_ub5rk")
+sources/4 = SubResource("TileSetAtlasSource_tm3f4")
+sources/5 = SubResource("TileSetAtlasSource_wcfi7")
+sources/6 = SubResource("TileSetAtlasSource_py8gc")
+sources/7 = SubResource("TileSetAtlasSource_8r5mb")
+sources/8 = SubResource("TileSetAtlasSource_q65o2")
+sources/9 = SubResource("TileSetAtlasSource_eqoiv")
+sources/10 = SubResource("TileSetAtlasSource_71xfy")
+sources/11 = SubResource("TileSetAtlasSource_mg4vr")
+sources/12 = SubResource("TileSetAtlasSource_pfw5d")
+sources/13 = SubResource("TileSetAtlasSource_k0q2e")
+sources/14 = SubResource("TileSetAtlasSource_fx5m8")

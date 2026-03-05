@@ -1,0 +1,178 @@
+[gd_scene load_steps=10 format=3 uid="uid://dtg56sti8icn4"]
+
+[ext_resource type="Script" uid="uid://c2nmti84alhuj" path="res://scenes/popup/stat_hammer.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bqjh0j6pp7xqg" path="res://assets/scenes/common/empty_frame.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bxha6jopsuqb0" path="res://assets/scenes/common/ContentBGDark3Corner.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://beite248074fg" path="res://scenes/popup/hammer_stat.tscn" id="4"]
+[ext_resource type="Texture2D" uid="uid://byf31ayp442j3" path="res://assets/scenes/event/stat_hammer.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://dwk68rre31tht" path="res://assets/scenes/common/hammer_arrow.png" id="6"]
+[ext_resource type="PackedScene" uid="uid://36ptkkvb205f" path="res://scenes/popup/hammer_new_stat.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://d2b8mnyltji7h" path="res://scenes/common_ui/buttons/dark_light_blue.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://drhjoj51kpeqe" path="res://scenes/common_ui/buttons/close_button.tscn" id="9"]
+
+[node name="StatHammer" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.333333)
+
+[node name="popup" type="NinePatchRect" parent="bg"]
+unique_name_in_owner = true
+top_level = true
+custom_minimum_size = Vector2(711, 377)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -355.5
+offset_top = -188.5
+offset_right = 355.5
+offset_bottom = 188.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+
+[node name="title" type="Label" parent="bg/popup"]
+layout_mode = 0
+offset_left = 31.0
+offset_top = 10.0
+offset_right = 684.0
+offset_bottom = 34.0
+text = "Use Stat Hammer"
+horizontal_alignment = 1
+
+[node name="content" type="NinePatchRect" parent="bg/popup"]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -346.5
+offset_top = -179.5
+offset_right = 349.5
+offset_bottom = 179.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3")
+patch_margin_left = 17
+patch_margin_top = 17
+patch_margin_right = 4
+patch_margin_bottom = 6
+
+[node name="header" type="Label" parent="bg/popup/content"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 60.5
+offset_top = 75.0
+offset_right = 643.5
+offset_bottom = 122.0
+theme_override_colors/font_color = Color(0.709804, 0.788235, 0.894118, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 18
+text = "Select which stat you would like to use the Stat Hammer on, and then select the color"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="stat" parent="bg/popup/content" instance=ExtResource("4")]
+unique_name_in_owner = true
+offset_left = 45.5
+offset_top = 200.0
+offset_right = 306.5
+offset_bottom = 246.0
+
+[node name="hammer" type="TextureRect" parent="bg/popup/content"]
+layout_mode = 0
+offset_left = 323.5
+offset_top = 183.0
+offset_right = 402.5
+offset_bottom = 265.0
+texture = ExtResource("5")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="arrow" type="TextureRect" parent="bg/popup/content"]
+layout_mode = 0
+offset_left = 432.5
+offset_top = 205.0
+offset_right = 478.5
+offset_bottom = 247.0
+texture = ExtResource("6")
+
+[node name="new" parent="bg/popup/content" instance=ExtResource("7")]
+unique_name_in_owner = true
+offset_left = 531.5
+offset_top = 202.0
+offset_right = 531.5
+offset_bottom = 202.0
+
+[node name="confirm" parent="bg/popup" instance=ExtResource("8")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 36)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -100.5
+offset_top = -7.0
+offset_right = 100.5
+offset_bottom = 31.0
+grow_horizontal = 2
+grow_vertical = 0
+text = ""
+
+[node name="HBoxContainer" type="HBoxContainer" parent="bg/popup/confirm"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 6.0
+offset_right = -1.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="bg/popup/confirm/HBoxContainer"]
+custom_minimum_size = Vector2(22, 0)
+layout_mode = 2
+texture = ExtResource("5")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="price" type="Label" parent="bg/popup/confirm/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Use Stat Hammer"
+
+[node name="close" parent="bg/popup" instance=ExtResource("9")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 682.5
+offset_top = -17.5
+offset_right = 729.5
+offset_bottom = 33.5
+
+[connection signal="pressed" from="bg/popup/confirm" to="." method="_on_confirm_pressed"]
+[connection signal="pressed" from="bg/popup/close" to="." method="_on_close_pressed"]

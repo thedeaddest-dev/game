@@ -1,0 +1,369 @@
+[gd_scene load_steps=52 format=4 uid="uid://dqyqkvc6froai"]
+
+[ext_resource type="PackedScene" uid="uid://brfhtmdf8spfv" path="res://scenes/world/base_objects/base_location.tscn" id="1"]
+[ext_resource type="TileSet" uid="uid://bj8vmd06aovyi" path="res://scenes/world/tilesets/shack_tiles.tres" id="2"]
+[ext_resource type="Script" uid="uid://cqrk3bo841luf" path="res://scenes/world/locations/searchable_area.gd" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/world/locations/shack/objects/beldame_object.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://bsef7wte48uni" path="res://scenes/world/locations/shack/objects/cobweb_petcage.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://dplo8jl4yeiqi" path="res://scenes/world/base_objects/decorators/up_down_decorator.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/world/locations/shack/objects/damse_object.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://b5nfqgacile4j" path="res://scenes/world/locations/shack/objects/haunted_coffee_table.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://ccsuoetrqh5qe" path="res://scenes/world/locations/shack/objects/haunted_bed02.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://drj1tmrii8y35" path="res://scenes/world/locations/shack/objects/haunted_bookself_animation.tscn" id="10"]
+[ext_resource type="Texture2D" uid="uid://dtsmpevkbxmmm" path="res://assets/scenes/world/locations/shack/not_searchable/web1.png" id="11"]
+[ext_resource type="PackedScene" uid="uid://c2ogac1qflja" path="res://scenes/world/locations/shack/objects/cobweb_trophy3.tscn" id="12"]
+[ext_resource type="PackedScene" uid="uid://bl4f5tpjfokmp" path="res://scenes/world/locations/shack/objects/cobweb_recliner2.tscn" id="13"]
+[ext_resource type="PackedScene" uid="uid://cxpp8o73wiff8" path="res://scenes/world/locations/shack/objects/cobweb_miscritbooktable.tscn" id="14"]
+[ext_resource type="PackedScene" uid="uid://cswu8fsyqokhi" path="res://scenes/world/locations/shack/objects/pumpkin02.tscn" id="15"]
+[ext_resource type="Texture2D" uid="uid://dt7lxul5kj5au" path="res://assets/scenes/world/locations/shack/not_searchable/web6.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://ya3wufxt2odg" path="res://assets/scenes/world/locations/shack/not_searchable/web8.png" id="17"]
+[ext_resource type="PackedScene" uid="uid://btgsmvgyafi55" path="res://scenes/world/locations/shack/not_searchable/glow/pumpkin_glow.tscn" id="18"]
+[ext_resource type="PackedScene" uid="uid://f78lg03757ma" path="res://scenes/world/locations/shack/objects/cobweb_coffeetable.tscn" id="19"]
+[ext_resource type="PackedScene" uid="uid://cgpycyoq5dpi2" path="res://scenes/world/locations/shack/objects/haunted_coatrack.tscn" id="20"]
+[ext_resource type="PackedScene" uid="uid://wtt8urbhjwpb" path="res://scenes/world/locations/shack/objects/cobweb_dresser.tscn" id="21"]
+[ext_resource type="PackedScene" uid="uid://b4uhkeeg030f0" path="res://scenes/world/locations/shack/objects/pumpkin03.tscn" id="22"]
+[ext_resource type="PackedScene" uid="uid://bgwe142m5hut" path="res://scenes/world/locations/shack/objects/haunted_dresser.tscn" id="23"]
+[ext_resource type="PackedScene" uid="uid://bvd1pma1wt51e" path="res://scenes/world/locations/shack/objects/debris1.tscn" id="24"]
+[ext_resource type="PackedScene" uid="uid://ck5ul5w17fikn" path="res://scenes/world/locations/shack/objects/debris4.tscn" id="25"]
+[ext_resource type="PackedScene" uid="uid://clvuy62ovfwtw" path="res://scenes/world/locations/shack/objects/cobweb_bookshelf.tscn" id="26"]
+[ext_resource type="PackedScene" uid="uid://nwrljy8si6km" path="res://scenes/world/locations/shack/objects/cobweb_miscritcage2.tscn" id="27"]
+[ext_resource type="Texture2D" uid="uid://cri1ujubfdke3" path="res://assets/scenes/world/tiles/shack_tiles/woodfloor2.png" id="28"]
+[ext_resource type="PackedScene" uid="uid://blcmsogfbtixp" path="res://scenes/world/locations/shack/not_searchable/walls/wood_wall2.tscn" id="29"]
+[ext_resource type="PackedScene" uid="uid://w34q1igxiilx" path="res://scenes/world/locations/shack/not_searchable/walls/wood_wall4.tscn" id="30"]
+[ext_resource type="Texture2D" uid="uid://bwgrdk181fw4g" path="res://assets/scenes/world/locations/shack/not_searchable/web2.png" id="31"]
+[ext_resource type="SpriteFrames" uid="uid://b5m4jdpt2ple1" path="res://scenes/world/locations/shack/sprite_frames.tres" id="32"]
+[ext_resource type="Texture2D" uid="uid://cdfoosanlxd05" path="res://assets/scenes/world/locations/shack/not_searchable/window1.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://c5i8q4o7pe46y" path="res://assets/scenes/world/locations/shack/not_searchable/window7.png" id="34"]
+[ext_resource type="Texture2D" uid="uid://dw3nm0hqo2y65" path="res://assets/scenes/world/locations/shack/not_searchable/window6.png" id="35"]
+[ext_resource type="PackedScene" uid="uid://cp3q1x4a34pbb" path="res://scenes/world/locations/shack/not_searchable/walls/wood_wall3.tscn" id="36"]
+[ext_resource type="Texture2D" uid="uid://bjmnd1ovrpy5i" path="res://assets/scenes/world/locations/shack/not_searchable/window3.png" id="37"]
+[ext_resource type="Texture2D" uid="uid://c7n2ikxuta6qj" path="res://assets/scenes/world/locations/shack/not_searchable/window4.png" id="38"]
+[ext_resource type="Texture2D" uid="uid://hf7xw6wnfwie" path="res://assets/scenes/world/locations/shack/objects/cobweb_painting.png" id="39"]
+[ext_resource type="PackedScene" uid="uid://b3flhkqs7nhbh" path="res://scenes/world/locations/shack/not_searchable/walls/wood_opendoor1_r.tscn" id="40"]
+[ext_resource type="PackedScene" uid="uid://qij02j36l1ol" path="res://scenes/world/locations/shack/not_searchable/walls/wood_opendoor1.tscn" id="41"]
+[ext_resource type="PackedScene" uid="uid://c0hx7mqb8778g" path="res://scenes/world/locations/shack/not_searchable/walls/wood_opendoor2.tscn" id="42"]
+[ext_resource type="PackedScene" uid="uid://fu62t4jv7kas" path="res://scenes/world/locations/shack/not_searchable/walls/wood_opendoor2_r.tscn" id="43"]
+[ext_resource type="PackedScene" uid="uid://cgecal2kpr0bi" path="res://scenes/world/locations/shack/objects/fireplace.tscn" id="44"]
+[ext_resource type="Script" uid="uid://sl1jyj5cpd3p" path="res://scenes/world/base_objects/queue_free_if_requirement_met.gd" id="45"]
+[ext_resource type="PackedScene" uid="uid://dkjxvic746rw2" path="res://scenes/world/locations/shack/npc/ylil_nosaj.tscn" id="46"]
+[ext_resource type="PackedScene" uid="uid://c57ctn76xo7s" path="res://scenes/world/locations/shack/buildings/stairs_upper.tscn" id="47"]
+[ext_resource type="Script" uid="uid://7li0hjaaf7fc" path="res://scenes/world/base_objects/android_light_enabler.gd" id="48"]
+[ext_resource type="Texture2D" uid="uid://cv3dx573m0aem" path="res://assets/common/RadialGradientBig.png" id="49"]
+[ext_resource type="NavigationPolygon" uid="uid://cxf2jxhqulpvw" path="res://scenes/world/locations/navigation_polygons/final_nav/shack_floor2.tres" id="50"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_ky4w0"]
+blend_mode = 1
+
+[node name="world" instance=ExtResource("1")]
+
+[node name="map" type="TileMapLayer" parent="." index="0"]
+z_index = -2
+tile_map_data = PackedByteArray("AAD//wEAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAP//AAAAAAAAAAABAP7/AQAAAAAAAAABAP3/AAAAAAAAAAACAPz/AAAAAAAAAAD//wAAAQAAAAAAAAD+////AAAAAAAAAAD+//7/AAAAAAAAAAD9//3/AQAAAAAAAAD9//z/AAAAAAAAAAD8//v/AAAAAAAAAAD8//r/AAAAAAAAAAD+//3/AQAAAAAAAAD///7/AAAAAAAAAAD/////AAAAAAAAAAAAAP7/AQAAAAAAAAD///3/AAAAAAAAAAD+//z/AQAAAAAAAAD9//r/AQAAAAAAAAD8//n/AAAAAAAAAAD+//j/AAAAAAAAAAD+//f/AQAAAAAAAAD+//X/AAAAAAAAAAD///b/AAAAAAAAAAD///f/AAAAAAAAAAAAAPj/AAAAAAAAAAAAAPn/AAAAAAAAAAABAPr/AAAAAAAAAAABAPv/AAAAAAAAAAABAPz/AAAAAAAAAAAAAPv/AQAAAAAAAAAAAPr/AQAAAAAAAAD///n/AAAAAAAAAAD///j/AAAAAAAAAAD+//n/AQAAAAAAAAD///r/AQAAAAAAAAD///v/AAAAAAAAAAD///z/AQAAAAAAAAAAAPz/AAAAAAAAAAAAAP3/AAAAAAAAAAD+//v/AAAAAAAAAAD+//r/AQAAAAAAAAD9//n/AQAAAAAAAAD9//v/AAAAAAAAAAD9//f/BAAAAAAAAAD9//j/BAAAAAAAAAA=")
+tile_set = ExtResource("2")
+occlusion_enabled = false
+collision_enabled = false
+navigation_enabled = false
+metadata/_edit_lock_ = true
+
+[node name="searchable" parent="objects" index="0"]
+script = ExtResource("3")
+location = "shack"
+area_id = 2
+
+[node name="BaseObject19" parent="objects/searchable" index="0" instance=ExtResource("4")]
+position = Vector2(185, -525)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject" parent="objects/searchable" index="1" instance=ExtResource("5")]
+position = Vector2(762, -208)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="UpDownDecorator" parent="objects/searchable/BaseObject" index="3" instance=ExtResource("6")]
+
+[node name="BaseObject10" parent="objects/searchable" index="2" instance=ExtResource("7")]
+position = Vector2(-128, 85)
+
+[node name="BaseObject5" parent="objects/searchable" index="3" instance=ExtResource("8")]
+position = Vector2(193, -84)
+
+[node name="BaseObject3" parent="objects/searchable" index="4" instance=ExtResource("9")]
+position = Vector2(242, 11)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="BaseObject18" parent="objects/searchable" index="5" instance=ExtResource("10")]
+position = Vector2(-262, -320)
+rotation = 3.14159
+scale = Vector2(1, -1)
+
+[node name="Web1" type="Sprite2D" parent="objects/searchable/BaseObject18" index="3"]
+position = Vector2(-14, 16)
+rotation = 3.14159
+scale = Vector2(1, -1)
+texture = ExtResource("11")
+
+[node name="BaseObject6" parent="objects/searchable" index="6" instance=ExtResource("12")]
+position = Vector2(-310, -780)
+
+[node name="BaseObject2" parent="objects/searchable" index="7" instance=ExtResource("13")]
+position = Vector2(-123, -254)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject4" parent="objects/searchable" index="8" instance=ExtResource("14")]
+position = Vector2(41, -507)
+
+[node name="BaseObject7" parent="objects/searchable" index="9" instance=ExtResource("15")]
+position = Vector2(-338, -634)
+
+[node name="Web6" type="Sprite2D" parent="objects/searchable/BaseObject7" index="3"]
+position = Vector2(-37, -13)
+texture = ExtResource("16")
+
+[node name="Web8" type="Sprite2D" parent="objects/searchable/BaseObject7" index="4"]
+position = Vector2(31, -20)
+texture = ExtResource("17")
+
+[node name="glow" parent="objects/searchable/BaseObject7" index="5" instance=ExtResource("18")]
+
+[node name="BaseObject8" parent="objects/searchable" index="10" instance=ExtResource("19")]
+position = Vector2(-331, -16)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject9" parent="objects/searchable" index="11" instance=ExtResource("20")]
+position = Vector2(562, -94)
+
+[node name="BaseObject11" parent="objects/searchable" index="12" instance=ExtResource("21")]
+position = Vector2(-1080, -404)
+
+[node name="BaseObject12" parent="objects/searchable" index="13" instance=ExtResource("22")]
+position = Vector2(-854, -309)
+scale = Vector2(-1, 1)
+
+[node name="glow" parent="objects/searchable/BaseObject12" index="3" instance=ExtResource("18")]
+
+[node name="BaseObject13" parent="objects/searchable" index="14" instance=ExtResource("23")]
+position = Vector2(413, -454)
+scale = Vector2(-1, 1)
+
+[node name="BaseObject14" parent="objects/searchable" index="15" instance=ExtResource("24")]
+position = Vector2(115, 109)
+
+[node name="BaseObject15" parent="objects/searchable" index="16" instance=ExtResource("25")]
+position = Vector2(-17, 188)
+
+[node name="BaseObject16" parent="objects/searchable" index="17" instance=ExtResource("26")]
+position = Vector2(-610, -179)
+
+[node name="BaseObject17" parent="objects/searchable" index="18" instance=ExtResource("27")]
+position = Vector2(-872, -462)
+
+[node name="lower_floor" type="Sprite2D" parent="objects/not_searchable" index="0"]
+z_index = -3
+position = Vector2(-454, -679)
+texture = ExtResource("28")
+
+[node name="walls" type="Node2D" parent="objects/not_searchable" index="1"]
+y_sort_enabled = true
+
+[node name="lower2_walls" type="Node2D" parent="objects/not_searchable/walls" index="0"]
+z_index = -3
+
+[node name="object9" parent="objects/not_searchable/walls/lower2_walls" index="0" instance=ExtResource("29")]
+position = Vector2(-304, -836)
+
+[node name="object15" parent="objects/not_searchable/walls/lower2_walls" index="1" instance=ExtResource("30")]
+z_index = -1
+position = Vector2(-678, -402)
+metadata/_edit_lock_ = true
+
+[node name="object16" parent="objects/not_searchable/walls/lower2_walls" index="2" instance=ExtResource("30")]
+z_index = -1
+position = Vector2(-829, -326)
+metadata/_edit_lock_ = true
+
+[node name="object10" parent="objects/not_searchable/walls/lower2_walls" index="3" instance=ExtResource("30")]
+position = Vector2(-529, -725)
+
+[node name="Web2" type="Sprite2D" parent="objects/not_searchable/walls/lower2_walls/object10" index="1"]
+z_index = 1
+position = Vector2(57, -44)
+texture = ExtResource("31")
+
+[node name="picture" type="AnimatedSprite2D" parent="objects/not_searchable/walls/lower2_walls/object10" index="2"]
+position = Vector2(45, -144)
+sprite_frames = ExtResource("32")
+animation = &"haunted_picture1"
+autoplay = "haunted_picture1"
+
+[node name="object11" parent="objects/not_searchable/walls/lower2_walls" index="4" instance=ExtResource("30")]
+position = Vector2(-680, -650)
+
+[node name="object12" parent="objects/not_searchable/walls/lower2_walls" index="5" instance=ExtResource("30")]
+position = Vector2(-831, -574)
+
+[node name="Window1" type="Sprite2D" parent="objects/not_searchable/walls/lower2_walls/object12" index="1"]
+z_index = 1
+position = Vector2(105, -165)
+texture = ExtResource("33")
+flip_h = true
+
+[node name="object13" parent="objects/not_searchable/walls/lower2_walls" index="6" instance=ExtResource("30")]
+position = Vector2(-982, -498)
+
+[node name="Web6" type="Sprite2D" parent="objects/not_searchable/walls/lower2_walls/object13" index="0"]
+z_index = 1
+position = Vector2(-7, 0)
+texture = ExtResource("16")
+
+[node name="Window7" type="Sprite2D" parent="objects/not_searchable/walls/lower2_walls/object13" index="2"]
+position = Vector2(-26, -117)
+texture = ExtResource("34")
+flip_h = true
+
+[node name="Window6" type="Sprite2D" parent="objects/not_searchable/walls/lower2_walls/object13" index="3"]
+position = Vector2(63, -163)
+texture = ExtResource("35")
+flip_h = true
+
+[node name="object14" parent="objects/not_searchable/walls/lower2_walls" index="7" instance=ExtResource("30")]
+position = Vector2(-1132, -422)
+
+[node name="lower_walls" type="Node2D" parent="objects/not_searchable/walls" index="1"]
+z_index = -1
+
+[node name="object7" parent="objects/not_searchable/walls/lower_walls" index="0" instance=ExtResource("36")]
+position = Vector2(-53, -725)
+
+[node name="Window3" type="Sprite2D" parent="objects/not_searchable/walls/lower_walls/object7" index="1"]
+position = Vector2(-58, -135)
+texture = ExtResource("37")
+
+[node name="object6" parent="objects/not_searchable/walls/lower_walls" index="1" instance=ExtResource("36")]
+position = Vector2(97, -650)
+
+[node name="object5" parent="objects/not_searchable/walls/lower_walls" index="2" instance=ExtResource("36")]
+position = Vector2(248, -575)
+
+[node name="object4" parent="objects/not_searchable/walls/lower_walls" index="3" instance=ExtResource("36")]
+position = Vector2(399, -500)
+
+[node name="Window4" type="Sprite2D" parent="objects/not_searchable/walls/lower_walls/object4" index="1"]
+position = Vector2(-119, -175)
+texture = ExtResource("38")
+
+[node name="object3" parent="objects/not_searchable/walls/lower_walls" index="4" instance=ExtResource("36")]
+position = Vector2(551, -424)
+
+[node name="object2" parent="objects/not_searchable/walls/lower_walls" index="5" instance=ExtResource("36")]
+position = Vector2(702, -348)
+metadata/_edit_lock_ = true
+
+[node name="object" parent="objects/not_searchable/walls/lower_walls" index="6" instance=ExtResource("36")]
+position = Vector2(853, -273)
+
+[node name="Window1" type="Sprite2D" parent="objects/not_searchable/walls/lower_walls/object" index="1"]
+position = Vector2(-156, -169)
+texture = ExtResource("33")
+
+[node name="other_walls" type="Node2D" parent="objects/not_searchable/walls" index="2"]
+y_sort_enabled = true
+
+[node name="object15" parent="objects/not_searchable/walls/other_walls" index="0" instance=ExtResource("30")]
+position = Vector2(79, -574)
+
+[node name="object17" parent="objects/not_searchable/walls/other_walls" index="1" instance=ExtResource("30")]
+position = Vector2(-223, -423)
+
+[node name="object18" parent="objects/not_searchable/walls/other_walls" index="2" instance=ExtResource("30")]
+position = Vector2(-72, -499)
+
+[node name="CobwebPainting" type="Sprite2D" parent="objects/not_searchable/walls/other_walls/object18" index="1"]
+position = Vector2(13, -168)
+texture = ExtResource("39")
+flip_h = true
+
+[node name="object8" parent="objects/not_searchable/walls/other_walls" index="3" instance=ExtResource("36")]
+position = Vector2(400, -46)
+
+[node name="object19" parent="objects/not_searchable/walls/other_walls" index="4" instance=ExtResource("36")]
+position = Vector2(249, -121)
+
+[node name="object20" parent="objects/not_searchable/walls/other_walls" index="5" instance=ExtResource("36")]
+position = Vector2(-52, -270)
+
+[node name="object22" parent="objects/not_searchable/walls/other_walls" index="6" instance=ExtResource("29")]
+position = Vector2(-303, -382)
+
+[node name="object23" parent="objects/not_searchable/walls/other_walls" index="7" instance=ExtResource("30")]
+position = Vector2(-678, -197)
+
+[node name="Web2" type="Sprite2D" parent="objects/not_searchable/walls/other_walls/object23" index="1"]
+position = Vector2(-51, -11)
+texture = ExtResource("31")
+
+[node name="object24" parent="objects/not_searchable/walls/other_walls" index="8" instance=ExtResource("40")]
+position = Vector2(-483, -297)
+
+[node name="object25" parent="objects/not_searchable/walls/other_walls" index="9" instance=ExtResource("41")]
+position = Vector2(-586, -246)
+
+[node name="object26" parent="objects/not_searchable/walls/other_walls" index="10" instance=ExtResource("42")]
+position = Vector2(26, -214)
+
+[node name="object27" parent="objects/not_searchable/walls/other_walls" index="11" instance=ExtResource("43")]
+position = Vector2(146, -167)
+
+[node name="rest" type="Node2D" parent="objects/not_searchable" index="2"]
+y_sort_enabled = true
+
+[node name="BaseObject" parent="objects/not_searchable/rest" index="0" instance=ExtResource("44")]
+z_index = -3
+position = Vector2(-448, -725)
+metadata/_edit_lock_ = true
+
+[node name="queue_free_if_requirement_met" type="Node2D" parent="npc" index="0"]
+y_sort_enabled = true
+script = ExtResource("45")
+requirement = "ylil_nosaj"
+only_at_start = true
+
+[node name="ylil_nosaj" parent="npc/queue_free_if_requirement_met" index="0" instance=ExtResource("46")]
+position = Vector2(481, -330)
+
+[node name="stairs" parent="buildings" index="0" instance=ExtResource("47")]
+z_index = -2
+position = Vector2(-681, -335)
+display_text = "Go back"
+location = "shack"
+spawn_point = "stairs"
+metadata/_edit_lock_ = true
+
+[node name="player" parent="." index="9"]
+position = Vector2(-492, -684)
+
+[node name="android_light_enabler" type="Node2D" parent="player" index="6"]
+script = ExtResource("48")
+
+[node name="light" type="PointLight2D" parent="player/android_light_enabler" index="0"]
+position = Vector2(-2, -70)
+scale = Vector2(5, 4)
+energy = 0.54
+texture = ExtResource("49")
+texture_scale = 0.4
+
+[node name="fake_light" type="Sprite2D" parent="player/android_light_enabler" index="1"]
+visible = false
+modulate = Color(0.968627, 0.843137, 0.623529, 0.658824)
+z_index = 1
+material = SubResource("CanvasItemMaterial_ky4w0")
+position = Vector2(1, -61)
+scale = Vector2(1.76953, 1.41797)
+texture = ExtResource("49")
+
+[node name="NavigationRegion2D" parent="." index="10"]
+navigation_polygon = ExtResource("50")
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." index="11"]
+color = Color(0.329158, 0.329158, 0.329158, 1)

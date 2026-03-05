@@ -1,0 +1,27 @@
+[gd_scene load_steps=4 format=3 uid="uid://dsky5ykegn1dc"]
+
+[ext_resource type="PackedScene" uid="uid://c5xreyuepkjrc" path="res://scenes/world/base_objects/base_building.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://lklqrpxxaiai" path="res://assets/scenes/world/locations/gemma/buildings/shack.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://5ffibplysrlj" path="res://assets/scenes/world/locations/gemma/buildings/shack_door.png" id="3"]
+
+[node name="shack" instance=ExtResource("1")]
+display_text = "The Shack"
+location = "shack"
+
+[node name="Sprite2D2" type="Sprite2D" parent="." index="0"]
+unique_name_in_owner = true
+position = Vector2(8, -136)
+texture = ExtResource("2")
+
+[node name="Sprite2D" parent="." index="1"]
+position = Vector2(-45.5, -14.5)
+texture = ExtResource("3")
+
+[node name="Marker2D" parent="." index="2"]
+position = Vector2(-114, 82)
+
+[node name="capture_mouse" parent="." index="3"]
+offset_left = -80.0
+offset_top = -87.0
+offset_right = -5.0
+offset_bottom = 57.0

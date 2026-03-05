@@ -1,0 +1,55 @@
+[gd_scene load_steps=8 format=3 uid="uid://dy3m5188gwoj"]
+
+[ext_resource type="Script" uid="uid://clr7btbmlmoow" path="res://scenes/level/gender.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://brg1nywngu07c" path="res://assets/scenes/common/ButtonBGLightBlue.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bsr7fn4jc8yl1" path="res://assets/scenes/level/IconGenderMale.png" id="3"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_c7ese"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qry6l"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wu2x8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2hsyk"]
+
+[node name="Gender" type="Button"]
+custom_minimum_size = Vector2(32, 30)
+offset_right = 2.0
+offset_bottom = 2.0
+mouse_default_cursor_shape = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_c7ese")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_qry6l")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_wu2x8")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_2hsyk")
+flat = true
+script = ExtResource("1")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(16, 15)
+texture = ExtResource("2")
+patch_margin_left = 5
+patch_margin_top = 7
+patch_margin_right = 5
+patch_margin_bottom = 7
+
+[node name="icon" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 7.0
+offset_top = 4.0
+offset_right = 25.0
+offset_bottom = 25.0
+texture = ExtResource("3")
+stretch_mode = 2
+
+[connection signal="button_down" from="." to="." method="_on_button_down"]
+[connection signal="button_up" from="." to="." method="_on_button_up"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

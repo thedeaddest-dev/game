@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://ol5mctm7lhco"]
+
+[ext_resource type="PackedScene" uid="uid://dfe36tnbgx64p" path="res://scenes/world/base_objects/base_post.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://cr438qq300dk5" path="res://assets/scenes/world/locations/village/exteriors/element-post-fire.png" id="2"]
+
+[node name="fire" instance=ExtResource("1")]
+
+[node name="post" parent="." index="0"]
+texture = ExtResource("2")
+
+[node name="element" parent="post" index="0"]
+unique_name_in_owner = true
+visible = false
+animation = &"fire"
+autoplay = "fire"
+frame_progress = 0.0

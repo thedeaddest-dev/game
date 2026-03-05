@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://dndsn1kqqs303"]
+
+[ext_resource type="Texture2D" uid="uid://d2l7dy0m2jo1r" path="res://assets/scenes/world/locations/vi_common/not_searchable/vi_mnt_1_dark_snow.png" id="1"]
+
+[node name="not_searchable" type="Sprite2D"]
+texture = ExtResource("1")
+offset = Vector2(0, -42)

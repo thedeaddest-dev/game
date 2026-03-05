@@ -1,0 +1,46 @@
+[gd_resource type="TileSet" load_steps=11 format=3 uid="uid://k1fc50d8aui0"]
+
+[ext_resource type="Texture2D" uid="uid://c1y85xgvbeji3" path="res://assets/scenes/world/tiles/vi_tiles/travel_agency_floor/magic-floor-corner1.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://behfug4w056dh" path="res://assets/scenes/world/tiles/vi_tiles/travel_agency_floor/magic-floor-corner2.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://c0laocd4u01df" path="res://assets/scenes/world/tiles/vi_tiles/travel_agency_floor/magic-floor-corner3.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dbumca1e1mel3" path="res://assets/scenes/world/tiles/vi_tiles/travel_agency_floor/magic-floor-corner4.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://qydyk650l6hy" path="res://assets/scenes/world/tiles/vi_tiles/travel_agency_floor/magic-floor-tile.png" id="5"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vjuvu"]
+texture = ExtResource("1")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_thrrt"]
+texture = ExtResource("2")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hyi0e"]
+texture = ExtResource("3")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_iw1nh"]
+texture = ExtResource("4")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_13y6d"]
+texture = ExtResource("5")
+texture_region_size = Vector2i(304, 152)
+0:0/0 = 0
+0:0/0/script = null
+
+[resource]
+tile_shape = 1
+tile_size = Vector2i(302, 150)
+sources/0 = SubResource("TileSetAtlasSource_vjuvu")
+sources/1 = SubResource("TileSetAtlasSource_thrrt")
+sources/2 = SubResource("TileSetAtlasSource_hyi0e")
+sources/3 = SubResource("TileSetAtlasSource_iw1nh")
+sources/4 = SubResource("TileSetAtlasSource_13y6d")

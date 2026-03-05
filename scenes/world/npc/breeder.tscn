@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://bnomg4uof5os7"]
+
+[ext_resource type="PackedScene" uid="uid://bx4taj8uus2ov" path="res://scenes/world/base_objects/base_npc.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://brydxfiknojk" path="res://assets/scenes/world/npc/brash.png" id="2"]
+
+[node name="base_npc" instance=ExtResource("1")]
+display_text = "Miscrian Breeder"
+npc_dialogue_name = "Miscrian Breeder"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-2, -60)
+texture = ExtResource("2")
+
+[node name="target" parent="." index="2"]
+position = Vector2(32, 15)

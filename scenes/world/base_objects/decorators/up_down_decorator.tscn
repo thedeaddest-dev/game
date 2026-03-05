@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dplo8jl4yeiqi"]
+
+[ext_resource type="Script" uid="uid://uq3elqq7ovtl" path="res://scenes/world/base_objects/decorators/up_down_decorator.gd" id="1"]
+
+[node name="UpDownDecorator" type="Node2D"]
+script = ExtResource("1")

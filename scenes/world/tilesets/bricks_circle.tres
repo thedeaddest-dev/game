@@ -1,0 +1,38 @@
+[gd_resource type="TileSet" load_steps=9 format=3 uid="uid://db1ps35kn4u57"]
+
+[ext_resource type="Texture2D" uid="uid://b43tpw76p7ajj" path="res://assets/scenes/world/locations/common/common_tiles/circle1.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://3cangqw8lkat" path="res://assets/scenes/world/locations/common/common_tiles/circle2.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://df4pwincgoikt" path="res://assets/scenes/world/locations/common/common_tiles/circle3.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dh6b0x78x1a1u" path="res://assets/scenes/world/locations/common/common_tiles/circle4.png" id="4"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dac3u"]
+texture = ExtResource("1")
+texture_region_size = Vector2i(532, 266)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3pj4y"]
+texture = ExtResource("2")
+texture_region_size = Vector2i(532, 266)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1d8p7"]
+texture = ExtResource("3")
+texture_region_size = Vector2i(532, 266)
+0:0/0 = 0
+0:0/0/script = null
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_r4a38"]
+texture = ExtResource("4")
+texture_region_size = Vector2i(532, 266)
+0:0/0 = 0
+0:0/0/script = null
+
+[resource]
+tile_shape = 1
+tile_size = Vector2i(532, 266)
+sources/0 = SubResource("TileSetAtlasSource_dac3u")
+sources/1 = SubResource("TileSetAtlasSource_3pj4y")
+sources/2 = SubResource("TileSetAtlasSource_1d8p7")
+sources/3 = SubResource("TileSetAtlasSource_r4a38")

@@ -1,0 +1,68 @@
+[gd_scene load_steps=5 format=3 uid="uid://bxqs0r1xiyn0y"]
+
+[ext_resource type="Texture2D" uid="uid://bvj8i0b1kr5nv" path="res://assets/scenes/train/TrainingPartyBG.png" id="1"]
+[ext_resource type="Script" uid="uid://derlq6j0lq06s" path="res://scenes/train/team_panel.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://crjq5tpp05dhu" path="res://scenes/train/training_miscrit_container.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://ddy62p8tfr3eu" path="res://scenes/train/training_empty_container.tscn" id="4"]
+
+[node name="Team" type="TextureRect"]
+offset_right = 230.0
+offset_bottom = 232.0
+texture = ExtResource("1")
+script = ExtResource("2")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 29.0
+offset_top = 5.0
+offset_right = -9.0
+offset_bottom = 25.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_colors/font_outline_color = Color(0.113725, 0.2, 0.278431, 1)
+theme_override_font_sizes/font_size = 13
+text = "UTRAIN_CHOOSE_A_MISCRIT_TO_TRAIN"
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="team_container" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 26.0
+offset_right = 223.0
+offset_bottom = 224.0
+theme_override_constants/separation = 2
+
+[node name="TrainingMiscritContainer" parent="team_container" instance=ExtResource("3")]
+visible = false
+layout_mode = 2
+
+[node name="TrainingMiscritContainer2" parent="team_container" instance=ExtResource("3")]
+visible = false
+layout_mode = 2
+
+[node name="TrainingMiscritContainer3" parent="team_container" instance=ExtResource("3")]
+visible = false
+layout_mode = 2
+
+[node name="TrainingMiscritContainer4" parent="team_container" instance=ExtResource("3")]
+visible = false
+layout_mode = 2
+
+[node name="TrainingEmptyContainer" parent="team_container" instance=ExtResource("4")]
+visible = false
+layout_mode = 2
+
+[node name="TrainingEmptyContainer2" parent="team_container" instance=ExtResource("4")]
+visible = false
+layout_mode = 2
+
+[node name="TrainingEmptyContainer3" parent="team_container" instance=ExtResource("4")]
+visible = false
+layout_mode = 2
+
+[node name="TrainingEmptyContainer4" parent="team_container" instance=ExtResource("4")]
+visible = false
+layout_mode = 2

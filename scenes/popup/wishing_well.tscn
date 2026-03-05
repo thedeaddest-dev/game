@@ -1,0 +1,189 @@
+[gd_scene load_steps=9 format=3 uid="uid://dle6m05bc3glx"]
+
+[ext_resource type="Script" uid="uid://6pevlgucxebh" path="res://scenes/popup/wishing_well.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b0pbusw3hjdt2" path="res://assets/scenes/common/ButtonBGDarkLightBlue3Corner.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://d0pj7a2ldwul3" path="res://assets/scenes/common/ButtonBGDarkGreen.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://bdlcbinpnodvt" path="res://assets/scenes/common/ContentBGDark.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://dropv5iyls3kg" path="res://assets/scenes/common/ButtonBGDarkLightBlue.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://mfjmrg6fspq4" path="res://assets/scenes/common/ContentBGDarker.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://13fr8iatxykg" path="res://assets/scenes/common/platinum_small.png" id="7"]
+[ext_resource type="PackedScene" uid="uid://drhjoj51kpeqe" path="res://scenes/common_ui/buttons/close_button.tscn" id="8"]
+
+[node name="WishingWell" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.333333)
+
+[node name="popup" type="NinePatchRect" parent="bg"]
+unique_name_in_owner = true
+top_level = true
+custom_minimum_size = Vector2(391, 115)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -195.5
+offset_top = -57.5
+offset_right = 195.5
+offset_bottom = 57.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+patch_margin_left = 26
+patch_margin_top = 21
+patch_margin_right = 10
+patch_margin_bottom = 7
+
+[node name="title" type="NinePatchRect" parent="bg/popup"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 6.0
+offset_top = -34.0
+offset_right = 139.0
+offset_bottom = 26.0
+texture = ExtResource("3")
+patch_margin_left = 6
+patch_margin_top = 7
+patch_margin_right = 6
+patch_margin_bottom = 7
+
+[node name="title_text" type="Label" parent="bg/popup/title"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 131.0
+offset_bottom = 42.0
+theme_override_colors/font_outline_color = Color(0.188235, 0.262745, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 20
+text = "UWISHING_WELL_HEADER"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="content" type="NinePatchRect" parent="bg/popup"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -187.5
+offset_top = -36.5
+offset_right = 187.5
+offset_bottom = 49.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4")
+patch_margin_left = 4
+patch_margin_top = 5
+patch_margin_right = 4
+patch_margin_bottom = 5
+
+[node name="interior" type="NinePatchRect" parent="bg/popup/content"]
+custom_minimum_size = Vector2(365, 72)
+layout_mode = 0
+offset_left = 5.0
+offset_top = 7.0
+offset_right = 370.0
+offset_bottom = 79.0
+texture = ExtResource("5")
+patch_margin_left = 6
+patch_margin_top = 8
+patch_margin_right = 6
+patch_margin_bottom = 8
+
+[node name="iconbg" type="NinePatchRect" parent="bg/popup/content/interior"]
+custom_minimum_size = Vector2(56, 59)
+layout_mode = 0
+offset_left = 7.0
+offset_top = 7.0
+offset_right = 63.0
+offset_bottom = 66.0
+texture = ExtResource("6")
+patch_margin_left = 2
+patch_margin_top = 4
+patch_margin_right = 2
+patch_margin_bottom = 4
+
+[node name="icon" type="TextureRect" parent="bg/popup/content/interior/iconbg"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -25.0
+offset_top = -25.0
+offset_right = 25.0
+offset_bottom = 25.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("7")
+stretch_mode = 2
+
+[node name="message" type="Label" parent="bg/popup/content/interior"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 80.0
+offset_top = 3.0
+offset_right = 354.0
+offset_bottom = 45.0
+theme_override_colors/font_color = Color(0.121569, 0.207843, 0.282353, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 14
+text = "UWISHING_WELL_MESSAGE"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="rewards" type="HBoxContainer" parent="bg/popup/content/interior"]
+layout_mode = 0
+offset_left = 66.0
+offset_top = 37.0
+offset_right = 360.0
+offset_bottom = 77.0
+theme_override_constants/separation = 8
+alignment = 2
+
+[node name="text" type="Label" parent="bg/popup/content/interior/rewards"]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.360784, 0.478431, 0.572549, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 14
+text = "UWISHING_WELL_REWARD"
+text_overrun_behavior = 1
+
+[node name="amount" type="Label" parent="bg/popup/content/interior/rewards"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.121569, 0.207843, 0.282353, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 18
+text = "500 Gold!"
+
+[node name="close" parent="bg/popup" instance=ExtResource("8")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 363.5
+offset_top = -19.5
+offset_right = 410.5
+offset_bottom = 31.5
+
+[connection signal="pressed" from="bg/popup/close" to="." method="_on_exit_pressed"]

@@ -1,0 +1,28 @@
+[gd_scene load_steps=4 format=3 uid="uid://dirwosox5lvka"]
+
+[ext_resource type="PackedScene" uid="uid://c5xreyuepkjrc" path="res://scenes/world/base_objects/base_building.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://2uvybmhjorw5" path="res://assets/scenes/world/locations/village/buildings/backyard.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://0dhpew0ji74y" path="res://assets/scenes/world/locations/village/buildings/house.png" id="3"]
+
+[node name="house" instance=ExtResource("1")]
+display_text = "My House"
+location = "village"
+area = 7
+
+[node name="Sprite2D2" type="Sprite2D" parent="." index="0"]
+show_behind_parent = true
+position = Vector2(-64.8, -227.5)
+texture = ExtResource("2")
+
+[node name="Sprite2D" parent="." index="1"]
+position = Vector2(115.2, -64.5)
+texture = ExtResource("3")
+
+[node name="Marker2D" parent="." index="2"]
+position = Vector2(-75, 111)
+
+[node name="capture_mouse" parent="." index="3"]
+offset_left = -184.0
+offset_top = -219.0
+offset_right = 405.0
+offset_bottom = 63.0

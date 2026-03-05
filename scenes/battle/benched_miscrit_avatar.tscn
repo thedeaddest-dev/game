@@ -1,0 +1,92 @@
+[gd_scene load_steps=9 format=3 uid="uid://s1sgdv7vf3q7"]
+
+[ext_resource type="Texture2D" uid="uid://dhv0ss0pgrttw" path="res://assets/1a.png" id="1"]
+[ext_resource type="Script" uid="uid://bfe8c7e3tgds7" path="res://scenes/battle/benched_miscrit_avatar.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://bmuq3x2573l25" path="res://assets/scenes/common/rarity/Legendary.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://cpje6cryydqx2" path="res://assets/scenes/battle/v2/MiscritFaintedSlash.png" id="4"]
+[ext_resource type="PackedScene" uid="uid://dumbwfbaycjpd" path="res://scenes/common_ui/rating_label.tscn" id="5"]
+[ext_resource type="Texture2D" uid="uid://cgsgfgns3bbl6" path="res://assets/scenes/battle/v2/SwapIconSquare.png" id="6"]
+[ext_resource type="PackedScene" uid="uid://0uk4cfy8aphq" path="res://scenes/common_ui/element_icon.tscn" id="7"]
+[ext_resource type="Texture2D" uid="uid://bnkuhsl8jsady" path="res://assets/scenes/common/elements/large/fire.png" id="8"]
+
+[node name="BenchedMiscritAvatar" type="TextureButton"]
+offset_right = 47.0
+offset_bottom = 47.0
+texture_normal = ExtResource("1")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("2")
+
+[node name="rarity" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3")
+expand_mode = 1
+
+[node name="slash" type="TextureRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -21.5
+offset_top = -21.5
+offset_right = 21.5
+offset_bottom = 21.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4")
+
+[node name="rating" parent="." instance=ExtResource("5")]
+unique_name_in_owner = true
+visible = false
+z_index = 1
+layout_mode = 0
+anchors_preset = 0
+anchor_top = 0.0
+anchor_bottom = 0.0
+offset_left = -2.0
+offset_top = 38.0
+offset_right = 6.0
+offset_bottom = 52.0
+grow_vertical = 1
+
+[node name="swap" type="TextureRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_default_cursor_shape = 2
+texture = ExtResource("6")
+
+[node name="element_icon" parent="." instance=ExtResource("7")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -24.0
+offset_top = -14.0
+offset_right = 4.0
+offset_bottom = 14.0
+grow_vertical = 2
+texture = ExtResource("8")
+expand_mode = 1
+border_modulate = Color(0.113725, 0.2, 0.278431, 1)
+large = true
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
+[connection signal="pressed" from="." to="." method="_on_pressed"]

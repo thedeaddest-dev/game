@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://c6iu7pfn26akl"]
+
+[ext_resource type="PackedScene" uid="uid://dps7x61q82af6" path="res://scenes/world/base_objects/base_explorer.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://smi2spficjqk" path="res://assets/scenes/world/npc/gemma_explorer.png" id="2"]
+
+[node name="gemma_explorer" instance=ExtResource("1")]
+display_text = "Gemma Explorer"
+npc_dialogue_name = "Gemma Explorer"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(12, -60)
+texture = ExtResource("2")
+
+[node name="polygon" parent="." index="1"]
+offset_left = -36.0
+offset_top = -142.0
+offset_right = 32.0
+offset_bottom = 19.0
+
+[node name="target" parent="." index="2"]
+position = Vector2(-29, 20)

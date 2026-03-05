@@ -1,0 +1,48 @@
+[gd_scene load_steps=2 format=3 uid="uid://b8v44she3q4wo"]
+
+[ext_resource type="PackedScene" uid="uid://umk027unnk0o" path="res://scenes/popup/minimap/marker.tscn" id="1"]
+
+[node name="forest" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="marker" parent="." instance=ExtResource("1")]
+layout_mode = 0
+offset_left = 177.0
+offset_top = 205.0
+offset_right = 208.0
+offset_bottom = 258.0
+area = 1
+location = "Forest"
+
+[node name="marker2" parent="." instance=ExtResource("1")]
+layout_mode = 0
+offset_left = 294.0
+offset_top = 261.0
+offset_right = 325.0
+offset_bottom = 314.0
+area = 2
+location = "Forest"
+
+[node name="marker3" parent="." instance=ExtResource("1")]
+layout_mode = 0
+offset_left = 521.0
+offset_top = 162.0
+offset_right = 552.0
+offset_bottom = 215.0
+area = 3
+location = "Forest"
+
+[node name="marker4" parent="." instance=ExtResource("1")]
+layout_mode = 0
+offset_left = 395.0
+offset_top = 112.0
+offset_right = 426.0
+offset_bottom = 165.0
+area = 4
+location = "Forest"

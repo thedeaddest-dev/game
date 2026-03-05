@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://c61y3445wk48b"]
+
+[ext_resource type="PackedScene" uid="uid://c5xreyuepkjrc" path="res://scenes/world/base_objects/base_building.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://d1jlxsjsrg7xy" path="res://assets/scenes/world/locations/rainforest/buildings/temple_entrance.png" id="2"]
+
+[node name="temple_entrance" instance=ExtResource("1")]
+display_text = "Miscrian Temple"
+location = "temple"
+requirement = "water_elementum"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-3, -144)
+texture = ExtResource("2")
+
+[node name="Marker2D" parent="." index="1"]
+position = Vector2(-169, 66)
+
+[node name="capture_mouse" parent="." index="2"]
+offset_left = -237.0
+offset_top = -380.0
+offset_right = 225.0
+offset_bottom = 39.0

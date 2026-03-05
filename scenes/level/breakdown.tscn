@@ -1,0 +1,251 @@
+[gd_scene load_steps=8 format=3 uid="uid://cjsan3miakr6x"]
+
+[ext_resource type="Script" uid="uid://dd1pt1mvwgbtu" path="res://scenes/level/breakdown.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://brg1nywngu07c" path="res://assets/scenes/common/ButtonBGLightBlue.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://beoiwj2fdqsce" path="res://assets/scenes/common/RankBGLarge.png" id="3"]
+[ext_resource type="Script" uid="uid://baffx0iqnp4pl" path="res://singletons/autosizer.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://biu0vdu30mjta" path="res://assets/scenes/common/ContentBG.png" id="5"]
+[ext_resource type="PackedScene" uid="uid://d2b8mnyltji7h" path="res://scenes/common_ui/buttons/dark_light_blue.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://drhjoj51kpeqe" path="res://scenes/common_ui/buttons/close_button.tscn" id="7"]
+
+[node name="Breakdown" type="Control"]
+custom_minimum_size = Vector2(266, 360)
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1")
+
+[node name="bg" type="NinePatchRect" parent="."]
+custom_minimum_size = Vector2(266, 316)
+layout_mode = 0
+offset_top = 44.0
+offset_right = 266.0
+offset_bottom = 360.0
+texture = ExtResource("2")
+patch_margin_left = 6
+patch_margin_top = 8
+patch_margin_right = 6
+patch_margin_bottom = 8
+
+[node name="rankbg" type="TextureRect" parent="bg"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -5.0
+offset_top = -44.0
+offset_right = 84.0
+offset_bottom = 38.0
+grow_horizontal = 2
+texture = ExtResource("3")
+stretch_mode = 2
+metadata/_edit_group_ = true
+
+[node name="rank" type="Label" parent="bg/rankbg"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -32.5
+offset_top = -17.0
+offset_right = 32.5
+offset_bottom = 23.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_shadow_color = Color(0.0392157, 0.278431, 0.109804, 1)
+theme_override_constants/shadow_outline_size = 10
+theme_override_font_sizes/font_size = 29
+text = "69"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("4")
+min_font_size = 15
+max_font_size = 29
+max_width = 60
+max_height = 40
+max_lines = 1
+metadata/_custom_type_script = ExtResource("4")
+
+[node name="evos" type="VBoxContainer" parent="bg"]
+layout_mode = 0
+offset_left = 71.0
+offset_top = 41.0
+offset_right = 254.0
+offset_bottom = 213.0
+theme_override_constants/separation = 7
+
+[node name="evo1" type="NinePatchRect" parent="bg/evos"]
+custom_minimum_size = Vector2(183, 40)
+layout_mode = 2
+texture = ExtResource("5")
+patch_margin_left = 3
+patch_margin_top = 5
+patch_margin_right = 3
+patch_margin_bottom = 5
+
+[node name="text" type="Label" parent="bg/evos/evo1"]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 1.0
+offset_right = 110.0
+offset_bottom = 37.0
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 10
+text = "Evolution 1 Miscrits"
+vertical_alignment = 1
+
+[node name="count1" type="Label" parent="bg/evos/evo1"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 129.0
+offset_top = 1.0
+offset_right = 169.0
+offset_bottom = 38.0
+theme_override_colors/font_outline_color = Color(0.117647, 0.203922, 0.278431, 1)
+theme_override_font_sizes/font_size = 18
+text = "408"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="evo2" type="NinePatchRect" parent="bg/evos"]
+custom_minimum_size = Vector2(183, 40)
+layout_mode = 2
+texture = ExtResource("5")
+patch_margin_left = 3
+patch_margin_top = 5
+patch_margin_right = 3
+patch_margin_bottom = 5
+
+[node name="text" type="Label" parent="bg/evos/evo2"]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 1.0
+offset_right = 110.0
+offset_bottom = 37.0
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 10
+text = "Evolution 2 Miscrits"
+vertical_alignment = 1
+
+[node name="count2" type="Label" parent="bg/evos/evo2"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 129.0
+offset_top = 1.0
+offset_right = 169.0
+offset_bottom = 38.0
+theme_override_colors/font_outline_color = Color(0.117647, 0.203922, 0.278431, 1)
+theme_override_font_sizes/font_size = 18
+text = "408"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="evo3" type="NinePatchRect" parent="bg/evos"]
+custom_minimum_size = Vector2(183, 40)
+layout_mode = 2
+texture = ExtResource("5")
+patch_margin_left = 3
+patch_margin_top = 5
+patch_margin_right = 3
+patch_margin_bottom = 5
+
+[node name="text" type="Label" parent="bg/evos/evo3"]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 1.0
+offset_right = 110.0
+offset_bottom = 37.0
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 10
+text = "Evolution 3 Miscrits"
+vertical_alignment = 1
+
+[node name="count3" type="Label" parent="bg/evos/evo3"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 129.0
+offset_top = 1.0
+offset_right = 169.0
+offset_bottom = 38.0
+theme_override_colors/font_outline_color = Color(0.117647, 0.203922, 0.278431, 1)
+theme_override_font_sizes/font_size = 18
+text = "408"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="evo4" type="NinePatchRect" parent="bg/evos"]
+custom_minimum_size = Vector2(183, 40)
+layout_mode = 2
+texture = ExtResource("5")
+patch_margin_left = 3
+patch_margin_top = 5
+patch_margin_right = 3
+patch_margin_bottom = 5
+
+[node name="text" type="Label" parent="bg/evos/evo4"]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 1.0
+offset_right = 110.0
+offset_bottom = 37.0
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 10
+text = "Evolution 4 Miscrits"
+vertical_alignment = 1
+
+[node name="count4" type="Label" parent="bg/evos/evo4"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 129.0
+offset_top = 1.0
+offset_right = 169.0
+offset_bottom = 38.0
+theme_override_colors/font_outline_color = Color(0.117647, 0.203922, 0.278431, 1)
+theme_override_font_sizes/font_size = 18
+text = "408"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="view" parent="bg" instance=ExtResource("6")]
+show_behind_parent = false
+custom_minimum_size = Vector2(183, 47)
+layout_mode = 0
+offset_left = 71.0
+offset_top = 229.0
+offset_right = 254.0
+offset_bottom = 276.0
+theme_override_colors/font_hover_pressed_color = Color(0.117647, 0.203922, 0.278431, 1)
+theme_override_colors/font_hover_color = Color(0.117647, 0.203922, 0.278431, 1)
+theme_override_colors/font_outline_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_colors/font_color = Color(0.117647, 0.203922, 0.278431, 1)
+theme_override_colors/font_focus_color = Color(0.117647, 0.203922, 0.278431, 1)
+theme_override_colors/font_pressed_color = Color(0.117647, 0.203922, 0.278431, 1)
+theme_override_font_sizes/font_size = 16
+text = "ULEVEL_APPEARANCE_PLAYER_RANK_VIEW_BREAKDOWN"
+text_overrun_behavior = 1
+
+[node name="text" type="Label" parent="bg"]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 283.0
+offset_right = 259.0
+offset_bottom = 310.0
+theme_override_colors/font_color = Color(0.117647, 0.203922, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 10
+text = "ULEVEL_APPEARANCE_PLAYER_RANK_MESSAGE"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="close" parent="bg" instance=ExtResource("7")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 240.0
+offset_top = -22.0
+offset_right = 287.0
+offset_bottom = 29.0
+
+[connection signal="pressed" from="bg/view" to="." method="_on_view_pressed"]
+[connection signal="pressed" from="bg/close" to="." method="_on_close_pressed"]

@@ -1,0 +1,28 @@
+[gd_scene load_steps=3 format=3 uid="uid://bgcacq70rogrm"]
+
+[ext_resource type="Script" uid="uid://cr37u35giiyq4" path="res://scenes/world/movable_npc/movable_npc.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dwvqrysuoyhvc" path="res://scenes/world/base_objects/base_movable_body.tscn" id="2"]
+
+[node name="movable_npc" type="CharacterBody2D"]
+script = ExtResource("1")
+
+[node name="body" parent="." instance=ExtResource("2")]
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="."]
+debug_enabled = true
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+visible = false
+polygon = PackedVector2Array(-6, -17, 33, 7, 2, 28, -37, -2)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+enabled = false
+zoom = Vector2(1.24, 1.24)
+position_smoothing_enabled = true
+position_smoothing_speed = 3.5
+drag_horizontal_enabled = true
+drag_vertical_enabled = true
+drag_left_margin = 0.18
+drag_top_margin = 0.18
+drag_right_margin = 0.18
+drag_bottom_margin = 0.18

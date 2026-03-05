@@ -1,0 +1,161 @@
+[gd_scene load_steps=12 format=3 uid="uid://ckco48iyp58xg"]
+
+[ext_resource type="Script" uid="uid://d1atst0p6ei0a" path="res://scenes/level/level_trait.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cah7f5tlbh11e" path="res://assets/scenes/level/TraitBGUnlearned.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://baot4anbpapgt" path="res://assets/scenes/level/traits/Scholarly.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dsc2bhmovaajs" path="res://assets/scenes/level/DropdownBG.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://byuxvb8k8mwrq" path="res://assets/scenes/common/currency_platinum.png" id="5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8bknr"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_g1xmp"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ukd0f"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6olgc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_uti2a"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_786in"]
+
+[node name="LevelTraitLeft" type="Button"]
+custom_minimum_size = Vector2(189, 58)
+offset_right = 2.0
+offset_bottom = 2.0
+theme_override_styles/focus = SubResource("StyleBoxEmpty_8bknr")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_g1xmp")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_ukd0f")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_6olgc")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_uti2a")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_786in")
+flat = true
+script = ExtResource("1")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(189, 58)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2")
+patch_margin_left = 7
+patch_margin_top = 28
+patch_margin_right = 19
+patch_margin_bottom = 28
+
+[node name="items" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+mouse_default_cursor_shape = 2
+
+[node name="icon" type="TextureRect" parent="items"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 8.0
+offset_top = 7.0
+offset_right = 48.0
+offset_bottom = 51.0
+mouse_filter = 2
+texture = ExtResource("3")
+stretch_mode = 2
+
+[node name="name" type="Label" parent="items"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 53.0
+offset_top = 4.0
+offset_right = 167.0
+offset_bottom = 22.0
+theme_override_colors/font_color = Color(0.117647, 0.203922, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 12
+text = "Inspired"
+vertical_alignment = 2
+justification_flags = 162
+
+[node name="desc" type="Label" parent="items"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 53.0
+offset_top = 23.0
+offset_right = 165.0
+offset_bottom = 51.0
+theme_override_colors/font_color = Color(0.176471, 0.270588, 0.352941, 1)
+theme_override_constants/line_spacing = -1
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 9
+text = "Double your Virtue pool"
+vertical_alignment = 2
+autowrap_mode = 2
+
+[node name="dropdownbg" type="NinePatchRect" parent="."]
+unique_name_in_owner = true
+show_behind_parent = true
+custom_minimum_size = Vector2(100, 24)
+layout_mode = 0
+offset_left = 24.0
+offset_top = 34.0
+offset_right = 164.0
+offset_bottom = 58.0
+texture = ExtResource("4")
+patch_margin_left = 5
+patch_margin_top = 1
+patch_margin_right = 5
+patch_margin_bottom = 5
+
+[node name="dropdown" type="Label" parent="dropdownbg"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -1.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.117647, 0.203922, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 12
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="dropdown_plat" type="HBoxContainer" parent="dropdownbg"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -1.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 1
+alignment = 1
+
+[node name="dropdown" type="Label" parent="dropdownbg/dropdown_plat"]
+custom_minimum_size = Vector2(115, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.117647, 0.203922, 0.278431, 1)
+theme_override_constants/outline_size = 0
+theme_override_font_sizes/font_size = 12
+text = "ULEVEL_TRAITS_PURCHASE_FOR_250"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="TextureRect" type="TextureRect" parent="dropdownbg/dropdown_plat"]
+custom_minimum_size = Vector2(15, 20)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("5")
+expand_mode = 1
+stretch_mode = 5
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

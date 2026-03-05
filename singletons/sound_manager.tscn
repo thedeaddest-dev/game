@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://dkqi7ri2jxdca"]
+
+[ext_resource type="Script" uid="uid://chlxi6a58wuv0" path="res://singletons/sound_manager.gd" id="1"]
+
+[node name="SoundManager" type="AudioStreamPlayer"]
+volume_db = -10.0
+bus = &"Main"
+script = ExtResource("1")

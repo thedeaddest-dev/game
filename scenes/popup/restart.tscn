@@ -1,0 +1,136 @@
+[gd_scene load_steps=6 format=3 uid="uid://cdvlmw74d7acy"]
+
+[ext_resource type="Script" uid="uid://devasbxj67nox" path="res://scenes/popup/restart.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b0pbusw3hjdt2" path="res://assets/scenes/common/ButtonBGDarkLightBlue3Corner.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://d0pj7a2ldwul3" path="res://assets/scenes/common/ButtonBGDarkGreen.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://bxha6jopsuqb0" path="res://assets/scenes/common/ContentBGDark3Corner.png" id="4"]
+[ext_resource type="PackedScene" uid="uid://d2b8mnyltji7h" path="res://scenes/common_ui/buttons/dark_light_blue.tscn" id="5"]
+
+[node name="Restart" type="Control"]
+z_index = 2
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="bg" type="ColorRect" parent="."]
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.333333)
+
+[node name="popup" type="NinePatchRect" parent="bg"]
+unique_name_in_owner = true
+top_level = true
+z_index = 3
+custom_minimum_size = Vector2(332, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -166.0
+offset_top = -60.0
+offset_right = 166.0
+offset_bottom = 60.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+patch_margin_left = 26
+patch_margin_top = 21
+patch_margin_right = 10
+patch_margin_bottom = 7
+
+[node name="title" type="NinePatchRect" parent="bg/popup"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 4.0
+offset_top = -34.0
+offset_right = 174.0
+offset_bottom = 26.0
+texture = ExtResource("3")
+patch_margin_left = 6
+patch_margin_top = 7
+patch_margin_right = 6
+patch_margin_bottom = 7
+
+[node name="title_text" type="Label" parent="bg/popup/title"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 170.0
+offset_bottom = 42.0
+theme_override_colors/font_outline_color = Color(0.188235, 0.262745, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 18
+text = "URESTART_HEADER"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="content" type="NinePatchRect" parent="bg/popup"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -159.0
+offset_top = -52.0
+offset_right = 159.0
+offset_bottom = 52.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4")
+patch_margin_left = 16
+patch_margin_top = 17
+patch_margin_right = 4
+patch_margin_bottom = 6
+
+[node name="message" type="Label" parent="bg/popup/content"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(298, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -152.5
+offset_top = -20.0
+offset_right = 152.5
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 0
+text = "URESTART_MESSAGE"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="buttons" type="HBoxContainer" parent="bg/popup"]
+unique_name_in_owner = true
+show_behind_parent = true
+layout_mode = 0
+offset_left = 7.0
+offset_top = 116.0
+offset_right = 325.0
+offset_bottom = 154.0
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="button1" parent="bg/popup/buttons" instance=ExtResource("5")]
+unique_name_in_owner = true
+layout_mode = 2
+text = "URESTART_QUIT"
+text_overrun_behavior = 1
+
+[connection signal="pressed" from="bg/popup/buttons/button1" to="." method="_on_button_1_pressed"]

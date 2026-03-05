@@ -1,0 +1,145 @@
+[gd_scene load_steps=12 format=3 uid="uid://cm3cr4xt42ggf"]
+
+[ext_resource type="PackedScene" uid="uid://ca1kfvs6axpm7" path="res://scenes/world/base_objects/base_object_searchable.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://c7sg21y3rsnyf" path="res://assets/scenes/world/locations/rainforest/objects/bunaken_object.png" id="2"]
+[ext_resource type="Shader" uid="uid://d1tm4svyl11ui" path="res://shaders/distortion.gdshader" id="3"]
+[ext_resource type="Texture2D" uid="uid://6yl1tnngmwlg" path="res://assets/scenes/world/locations/rainforest/objects/bunaken_object_bubble_1.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://uspeq1vkpt7i" path="res://assets/scenes/world/locations/rainforest/objects/bunaken_object_bubble_2.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://c0sfrig5htbmg" path="res://assets/scenes/world/locations/rainforest/objects/bunaken_object_bubble_3.png" id="6"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_s0tlo"]
+shader = ExtResource("3")
+shader_parameter/wave_amplitude = 0.03
+shader_parameter/wave_frequency = 10.0
+shader_parameter/wave_speed = 2.0
+shader_parameter/pulse_amplitude = 0.05
+shader_parameter/pulse_speed = 2.0
+shader_parameter/fps_rate = 60.0
+shader_parameter/modulate_color = Color(1, 1, 1, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hgro8"]
+shader = ExtResource("3")
+shader_parameter/wave_amplitude = 0.03
+shader_parameter/wave_frequency = 10.0
+shader_parameter/wave_speed = 2.0
+shader_parameter/pulse_amplitude = 0.05
+shader_parameter/pulse_speed = 2.0
+shader_parameter/fps_rate = 60.0
+shader_parameter/modulate_color = Color(1, 1, 1, 1)
+
+[sub_resource type="Animation" id="Animation_6pksy"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D/bubble_1:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(45, -24)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D/bubble_2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(20, -52)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sprite2D/bubble_3:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-7, 3)]
+}
+
+[sub_resource type="Animation" id="Animation_hgro8"]
+resource_name = "idle"
+length = 4.0
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D/bubble_1:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 0,
+"values": [Vector2(45, -22), Vector2(45, -16)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D/bubble_2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(1.3, 3.4),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 0,
+"values": [Vector2(20, -52), Vector2(20, -44)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sprite2D/bubble_3:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.8, 3),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 0,
+"values": [Vector2(-7, 3), Vector2(-7, 8)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_0jv6p"]
+_data = {
+&"RESET": SubResource("Animation_6pksy"),
+&"idle": SubResource("Animation_hgro8")
+}
+
+[node name="BaseObject" instance=ExtResource("1")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(23, -60)
+texture = ExtResource("2")
+
+[node name="bubble_1" type="Sprite2D" parent="Sprite2D" index="0"]
+material = SubResource("ShaderMaterial_s0tlo")
+position = Vector2(45, -24)
+texture = ExtResource("4")
+
+[node name="bubble_2" type="Sprite2D" parent="Sprite2D" index="1"]
+material = SubResource("ShaderMaterial_hgro8")
+position = Vector2(20, -52)
+texture = ExtResource("5")
+
+[node name="bubble_3" type="Sprite2D" parent="Sprite2D" index="2"]
+position = Vector2(-7, 3)
+texture = ExtResource("6")
+
+[node name="CollisionPolygon2D" parent="." index="1"]
+visible = false
+polygon = PackedVector2Array(-39, 9, 68, -140, 82, -132, 25, 17)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." index="3"]
+libraries = {
+&"": SubResource("AnimationLibrary_0jv6p")
+}
+autoplay = "idle"

@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://ehkogufwepf5"]
+
+[ext_resource type="PackedScene" uid="uid://bx4taj8uus2ov" path="res://scenes/world/base_objects/base_npc.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://dej5hd5mtukv5" path="res://assets/scenes/world/npc/vi_miscrits_shop_master.png" id="2"]
+
+[node name="base_npc" instance=ExtResource("1")]
+display_text = "Miscrit Shopkeeper"
+npc_dialogue_name = "VI Miscrit Shopkeeper"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(0, -52)
+texture = ExtResource("2")
+
+[node name="polygon" parent="." index="1"]
+offset_left = -23.0
+offset_top = -110.0
+offset_right = 23.0
+offset_bottom = 10.0
+
+[node name="target" parent="." index="2"]
+position = Vector2(90, 68)

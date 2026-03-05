@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://31am6tas7l1u"]
+
+[ext_resource type="PackedScene" uid="uid://c3lbf0sorwb4s" path="res://scenes/world/base_objects/base_magicite_npc.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://b1wwpx4ko5pbk" path="res://assets/scenes/world/npc/magicite_warden.png" id="2"]
+
+[node name="magicite_warden" instance=ExtResource("1")]
+display_text = "Magicite Warden"
+npc_dialogue_name = "Magicite Warden"
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(0, -52)
+texture = ExtResource("2")
+
+[node name="player_detector" parent="." index="1"]
+position = Vector2(44, -44)
+polygon = PackedVector2Array(-90, 1, 58, 76, 68, 66, -80, -7)
+
+[node name="target" parent="." index="3"]
+position = Vector2(60, -37)

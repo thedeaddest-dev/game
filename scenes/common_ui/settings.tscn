@@ -1,0 +1,44 @@
+[gd_scene load_steps=9 format=3 uid="uid://d2k4kijny2qhl"]
+
+[ext_resource type="Texture2D" uid="uid://pecoedmtc74c" path="res://assets/scenes/common/settings/WorldOptionsButton.png" id="1"]
+[ext_resource type="Script" uid="uid://dp1eaoemalxtk" path="res://scenes/common_ui/settings.gd" id="2"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yqhcn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_21ocv"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ymb3n"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sogq2"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_iitu2"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gncg8"]
+
+[node name="settings" type="TextureButton"]
+offset_right = 24.0
+offset_bottom = 23.0
+scale = Vector2(1.5, 1.5)
+toggle_mode = true
+button_pressed = true
+texture_normal = ExtResource("1")
+script = ExtResource("2")
+
+[node name="touch" type="Button" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = -23.0
+offset_top = -10.0
+offset_right = 24.0
+offset_bottom = 34.0
+theme_override_styles/focus = SubResource("StyleBoxEmpty_yqhcn")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_21ocv")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_ymb3n")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_sogq2")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_iitu2")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_gncg8")
+flat = true
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]
+[connection signal="pressed" from="touch" to="." method="_on_touch_pressed"]

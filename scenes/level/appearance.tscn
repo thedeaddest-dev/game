@@ -1,0 +1,196 @@
+[gd_scene load_steps=13 format=3 uid="uid://ckmdchpi8oxm"]
+
+[ext_resource type="Texture2D" uid="uid://brg1nywngu07c" path="res://assets/scenes/common/ButtonBGLightBlue.png" id="1"]
+[ext_resource type="Script" uid="uid://dt0w2gy1kr6ru" path="res://scenes/level/appearance.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://87q4ahrmhic0" path="res://scenes/level/category_button.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://bp4pvonkcitow" path="res://scenes/level/outfit_panel.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://dcuvfb5q5k37t" path="res://scenes/level/hair_panel.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://8rumxsgu1f5v" path="res://scenes/level/skin_panel.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://bjv1kiu73ccmc" path="res://assets/scenes/common/taparrow_2.png" id="7"]
+[ext_resource type="Script" uid="uid://b2p5js1fxyhh4" path="res://scenes/common_ui/buttons/default_changer.gd" id="8"]
+[ext_resource type="PackedScene" uid="uid://drhjoj51kpeqe" path="res://scenes/common_ui/buttons/close_button.tscn" id="9"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_msla5"]
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qjwiq"]
+content_margin_top = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bj1sy"]
+
+[node name="Appearance" type="NinePatchRect"]
+custom_minimum_size = Vector2(332, 264)
+texture = ExtResource("1")
+patch_margin_left = 5
+patch_margin_top = 7
+patch_margin_right = 5
+patch_margin_bottom = 7
+script = ExtResource("2")
+
+[node name="categories" type="Control" parent="."]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_left = 25.0
+offset_top = 9.0
+offset_right = 314.0
+offset_bottom = 49.0
+
+[node name="outfit" parent="categories" instance=ExtResource("3")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 85.0
+offset_bottom = 35.0
+pivot_offset = Vector2(42.5, 17.5)
+theme_override_colors/font_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_msla5")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_qjwiq")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_bj1sy")
+text = "ULEVEL_APPEARANCE_OUTFIT"
+text_overrun_behavior = 1
+selected = true
+
+[node name="hair" parent="categories" instance=ExtResource("3")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 102.0
+offset_right = 187.0
+offset_bottom = 35.0
+pivot_offset = Vector2(42.5, 17.5)
+theme_override_colors/font_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_msla5")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_qjwiq")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_bj1sy")
+text = "ULEVEL_APPEARANCE_HAIR"
+text_overrun_behavior = 1
+
+[node name="skin" parent="categories" instance=ExtResource("3")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 204.0
+offset_right = 289.0
+offset_bottom = 35.0
+pivot_offset = Vector2(42.5, 17.5)
+theme_override_colors/font_color = Color(0.996078, 0.996078, 0.996078, 1)
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_msla5")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_qjwiq")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_bj1sy")
+text = "ULEVEL_APPEARANCE_SKIN"
+text_overrun_behavior = 1
+
+[node name="outfits" type="HBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 25.0
+offset_top = 60.0
+offset_right = 313.0
+offset_bottom = 237.0
+theme_override_constants/separation = 11
+
+[node name="OutfitPanel" parent="outfits" instance=ExtResource("4")]
+layout_mode = 2
+
+[node name="OutfitPanel2" parent="outfits" instance=ExtResource("4")]
+layout_mode = 2
+
+[node name="OutfitPanel3" parent="outfits" instance=ExtResource("4")]
+layout_mode = 2
+
+[node name="hairs" type="GridContainer" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 25.0
+offset_top = 60.0
+offset_right = 65.0
+offset_bottom = 100.0
+theme_override_constants/h_separation = 25
+theme_override_constants/v_separation = 20
+columns = 3
+
+[node name="HairPanel" parent="hairs" instance=ExtResource("5")]
+layout_mode = 2
+
+[node name="HairPanel2" parent="hairs" instance=ExtResource("5")]
+layout_mode = 2
+
+[node name="HairPanel3" parent="hairs" instance=ExtResource("5")]
+layout_mode = 2
+
+[node name="HairPanel4" parent="hairs" instance=ExtResource("5")]
+layout_mode = 2
+
+[node name="HairPanel5" parent="hairs" instance=ExtResource("5")]
+layout_mode = 2
+
+[node name="HairPanel6" parent="hairs" instance=ExtResource("5")]
+layout_mode = 2
+
+[node name="skins" type="GridContainer" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 25.0
+offset_top = 60.0
+offset_right = 65.0
+offset_bottom = 100.0
+theme_override_constants/h_separation = 25
+theme_override_constants/v_separation = 20
+columns = 3
+
+[node name="SkinPanel" parent="skins" instance=ExtResource("6")]
+layout_mode = 2
+
+[node name="SkinPanel2" parent="skins" instance=ExtResource("6")]
+layout_mode = 2
+
+[node name="SkinPanel3" parent="skins" instance=ExtResource("6")]
+layout_mode = 2
+
+[node name="SkinPanel4" parent="skins" instance=ExtResource("6")]
+layout_mode = 2
+
+[node name="SkinPanel5" parent="skins" instance=ExtResource("6")]
+layout_mode = 2
+
+[node name="SkinPanel6" parent="skins" instance=ExtResource("6")]
+layout_mode = 2
+
+[node name="changers" type="VBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 3.0
+offset_top = -110.0
+offset_right = 52.0
+offset_bottom = 110.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="right" type="TextureButton" parent="changers"]
+unique_name_in_owner = true
+layout_mode = 2
+texture_normal = ExtResource("7")
+script = ExtResource("8")
+metadata/_custom_type_script = ExtResource("8")
+
+[node name="left" type="TextureButton" parent="changers"]
+unique_name_in_owner = true
+layout_mode = 2
+texture_normal = ExtResource("7")
+flip_h = true
+script = ExtResource("8")
+metadata/_custom_type_script = ExtResource("8")
+
+[node name="close" parent="." instance=ExtResource("9")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 309.0
+offset_top = -27.0
+offset_right = 356.0
+offset_bottom = 24.0
+
+[connection signal="pressed" from="close" to="." method="_on_close_pressed"]
